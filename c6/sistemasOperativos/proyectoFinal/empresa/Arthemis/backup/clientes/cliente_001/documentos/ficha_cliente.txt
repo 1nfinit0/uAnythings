@@ -1,0 +1,5 @@
+FICHA DEL CLIENTE
+Codigo: CLI-001
+Nombre: Cliente de prueba Alfa
+Servicio: Consultoria informatica.
+Contacto: contacto@example.com

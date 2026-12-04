@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }mkdir\PYG{+w}{ }\PYGZhy{}p\PYG{+w}{ }empresa/\PYG{o}{\PYGZob{}}finanzas,rrhh,ti\PYG{o}{\PYGZcb{}}
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }touch\PYG{+w}{ }empresa/ti/informe.txt
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }cp\PYG{+w}{ }empresa/ti/informe.txt\PYG{+w}{ }empresa/ti/informe\PYGZus{}copia.txt
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }mv\PYG{+w}{ }empresa/ti/informe\PYGZus{}copia.txt\PYG{+w}{ }empresa/rrhh/
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }find\PYG{+w}{ }empresa\PYG{+w}{ }\PYGZhy{}type\PYG{+w}{ }f
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }rm\PYG{+w}{ }\PYGZhy{}r\PYG{+w}{ }empresa
+\end{MintedVerbatim}

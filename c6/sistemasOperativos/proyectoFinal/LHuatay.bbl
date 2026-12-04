@@ -1,0 +1,279 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{Gonzlez-Rodrguez2024}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=a1a5a2f9307392adb85b37d5c6537223}{%
+           family={González-Rodríguez},
+           familyi={G\bibinithyphendelim R\bibinitperiod},
+           given={Miguel},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c2acae7ee13fbc09ebe4339b4e0e12ff}{%
+           family={Otero-Cerdeira},
+           familyi={O\bibinithyphendelim C\bibinitperiod},
+           given={Lorena},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9ed82f2725264d020ac0dbf1c852d1fd}{%
+           family={González-Rufino},
+           familyi={G\bibinithyphendelim R\bibinitperiod},
+           given={Encarnación},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=24a75c6b71f07beafdb517755cd608a9}{%
+           family={Rodríguez-Martínez},
+           familyi={R\bibinithyphendelim M\bibinitperiod},
+           given={Francisco\bibnamedelima Javier},
+           giveni={F\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ca9cb75f36d3ffc7d2d98f5e2e2bb61f}
+      \strng{fullhash}{160ff8103e6286dae86a35c37313cddd}
+      \strng{fullhashraw}{160ff8103e6286dae86a35c37313cddd}
+      \strng{bibnamehash}{160ff8103e6286dae86a35c37313cddd}
+      \strng{authorbibnamehash}{160ff8103e6286dae86a35c37313cddd}
+      \strng{authornamehash}{ca9cb75f36d3ffc7d2d98f5e2e2bb61f}
+      \strng{authorfullhash}{160ff8103e6286dae86a35c37313cddd}
+      \strng{authorfullhashraw}{160ff8103e6286dae86a35c37313cddd}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{In the teaching of the operating systems course, which is part of computer engineering degrees, a thorough understanding of processor scheduling algorithms is crucial. However, it has been identified that the current knowledge of classical algorithms is insufficient in the present context. Therefore, it is proposed to conduct a review of the state of the art in the field to identify new trends and algorithms that can enhance the teaching of the subject and improve student training. As a result, the state of the art is thoroughly reviewed, and study sheets are designed to facilitate the comprehension of the algorithms. Additionally, a software simulator is developed to compare different algorithms in a controlled environment, allowing for the validation of the most promising ones for classroom teaching.}
+      \field{issn}{2405-8440}
+      \field{journaltitle}{Heliyon}
+      \field{month}{5}
+      \field{title}{Study and evaluation of CPU scheduling algorithms.}
+      \field{volume}{10}
+      \field{year}{2024}
+      \field{pages}{e29959}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1016/j.heliyon.2024.e29959
+      \endverb
+    \endentry
+    \entry{Makka2026}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=2f0f008b82888f1a8d92bd19e06a436b}{%
+           family={Makka},
+           familyi={M\bibinitperiod},
+           given={Hitesh},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=af2db84313b2e28875348a8e8aa7abc7}{%
+           family={Kartikey},
+           familyi={K\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=a35b1ac99220f1dc27683cd3c67e4b4b}{%
+           family={Kaur},
+           familyi={K\bibinitperiod},
+           given={Preeti},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{2}{%
+        {Institute of Electrical}%
+        {Electronics Engineers Inc.}%
+      }
+      \strng{namehash}{7faba5e1f2350c4aabde073c05f06ba7}
+      \strng{fullhash}{caac77e101f2b1d6a302a5666f2965fd}
+      \strng{fullhashraw}{caac77e101f2b1d6a302a5666f2965fd}
+      \strng{bibnamehash}{caac77e101f2b1d6a302a5666f2965fd}
+      \strng{authorbibnamehash}{caac77e101f2b1d6a302a5666f2965fd}
+      \strng{authornamehash}{7faba5e1f2350c4aabde073c05f06ba7}
+      \strng{authorfullhash}{caac77e101f2b1d6a302a5666f2965fd}
+      \strng{authorfullhashraw}{caac77e101f2b1d6a302a5666f2965fd}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of 2026 1st International Conference on Intelligent Computing and Automation for Sustainable Solutions, ICASS 2026}
+      \field{title}{Optimizing Linux Kernel Scheduler Parameters Using Reinforcement Learning}
+      \field{year}{2026}
+      \verb{doi}
+      \verb 10.1109/ICASS69550.2026.11547630
+      \endverb
+    \endentry
+    \entry{Shanbhag2025}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a49aaf5e0ed947c44dcad92913c9286c}{%
+           family={Shanbhag},
+           familyi={S\bibinitperiod},
+           given={Pushkaraksh},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a49aaf5e0ed947c44dcad92913c9286c}
+      \strng{fullhash}{a49aaf5e0ed947c44dcad92913c9286c}
+      \strng{fullhashraw}{a49aaf5e0ed947c44dcad92913c9286c}
+      \strng{bibnamehash}{a49aaf5e0ed947c44dcad92913c9286c}
+      \strng{authorbibnamehash}{a49aaf5e0ed947c44dcad92913c9286c}
+      \strng{authornamehash}{a49aaf5e0ed947c44dcad92913c9286c}
+      \strng{authorfullhash}{a49aaf5e0ed947c44dcad92913c9286c}
+      \strng{authorfullhashraw}{a49aaf5e0ed947c44dcad92913c9286c}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labeldatesource}{nodate}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Future-Ready Enterprise Workloads Begin with a Unified Linux Strategy}
+      \field{type}{techreport}
+      \keyw{Custom Solutions,IDC,Info Snapshot}
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{Gonzlez-Rodrguez2024}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=a1a5a2f9307392adb85b37d5c6537223}{%
+           family={González-Rodríguez},
+           familyi={G\bibinithyphendelim R\bibinitperiod},
+           given={Miguel},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c2acae7ee13fbc09ebe4339b4e0e12ff}{%
+           family={Otero-Cerdeira},
+           familyi={O\bibinithyphendelim C\bibinitperiod},
+           given={Lorena},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9ed82f2725264d020ac0dbf1c852d1fd}{%
+           family={González-Rufino},
+           familyi={G\bibinithyphendelim R\bibinitperiod},
+           given={Encarnación},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=24a75c6b71f07beafdb517755cd608a9}{%
+           family={Rodríguez-Martínez},
+           familyi={R\bibinithyphendelim M\bibinitperiod},
+           given={Francisco\bibnamedelima Javier},
+           giveni={F\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ca9cb75f36d3ffc7d2d98f5e2e2bb61f}
+      \strng{fullhash}{160ff8103e6286dae86a35c37313cddd}
+      \strng{fullhashraw}{160ff8103e6286dae86a35c37313cddd}
+      \strng{bibnamehash}{160ff8103e6286dae86a35c37313cddd}
+      \strng{authorbibnamehash}{160ff8103e6286dae86a35c37313cddd}
+      \strng{authornamehash}{ca9cb75f36d3ffc7d2d98f5e2e2bb61f}
+      \strng{authorfullhash}{160ff8103e6286dae86a35c37313cddd}
+      \strng{authorfullhashraw}{160ff8103e6286dae86a35c37313cddd}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{In the teaching of the operating systems course, which is part of computer engineering degrees, a thorough understanding of processor scheduling algorithms is crucial. However, it has been identified that the current knowledge of classical algorithms is insufficient in the present context. Therefore, it is proposed to conduct a review of the state of the art in the field to identify new trends and algorithms that can enhance the teaching of the subject and improve student training. As a result, the state of the art is thoroughly reviewed, and study sheets are designed to facilitate the comprehension of the algorithms. Additionally, a software simulator is developed to compare different algorithms in a controlled environment, allowing for the validation of the most promising ones for classroom teaching.}
+      \field{issn}{2405-8440}
+      \field{journaltitle}{Heliyon}
+      \field{month}{5}
+      \field{title}{Study and evaluation of CPU scheduling algorithms.}
+      \field{volume}{10}
+      \field{year}{2024}
+      \field{pages}{e29959}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1016/j.heliyon.2024.e29959
+      \endverb
+    \endentry
+    \entry{Makka2026}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=2f0f008b82888f1a8d92bd19e06a436b}{%
+           family={Makka},
+           familyi={M\bibinitperiod},
+           given={Hitesh},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=af2db84313b2e28875348a8e8aa7abc7}{%
+           family={Kartikey},
+           familyi={K\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=a35b1ac99220f1dc27683cd3c67e4b4b}{%
+           family={Kaur},
+           familyi={K\bibinitperiod},
+           given={Preeti},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{2}{%
+        {Institute of Electrical}%
+        {Electronics Engineers Inc.}%
+      }
+      \strng{namehash}{7faba5e1f2350c4aabde073c05f06ba7}
+      \strng{fullhash}{caac77e101f2b1d6a302a5666f2965fd}
+      \strng{fullhashraw}{caac77e101f2b1d6a302a5666f2965fd}
+      \strng{bibnamehash}{caac77e101f2b1d6a302a5666f2965fd}
+      \strng{authorbibnamehash}{caac77e101f2b1d6a302a5666f2965fd}
+      \strng{authornamehash}{7faba5e1f2350c4aabde073c05f06ba7}
+      \strng{authorfullhash}{caac77e101f2b1d6a302a5666f2965fd}
+      \strng{authorfullhashraw}{caac77e101f2b1d6a302a5666f2965fd}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of 2026 1st International Conference on Intelligent Computing and Automation for Sustainable Solutions, ICASS 2026}
+      \field{title}{Optimizing Linux Kernel Scheduler Parameters Using Reinforcement Learning}
+      \field{year}{2026}
+      \verb{doi}
+      \verb 10.1109/ICASS69550.2026.11547630
+      \endverb
+    \endentry
+    \entry{Shanbhag2025}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a49aaf5e0ed947c44dcad92913c9286c}{%
+           family={Shanbhag},
+           familyi={S\bibinitperiod},
+           given={Pushkaraksh},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a49aaf5e0ed947c44dcad92913c9286c}
+      \strng{fullhash}{a49aaf5e0ed947c44dcad92913c9286c}
+      \strng{fullhashraw}{a49aaf5e0ed947c44dcad92913c9286c}
+      \strng{bibnamehash}{a49aaf5e0ed947c44dcad92913c9286c}
+      \strng{authorbibnamehash}{a49aaf5e0ed947c44dcad92913c9286c}
+      \strng{authornamehash}{a49aaf5e0ed947c44dcad92913c9286c}
+      \strng{authorfullhash}{a49aaf5e0ed947c44dcad92913c9286c}
+      \strng{authorfullhashraw}{a49aaf5e0ed947c44dcad92913c9286c}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labeldatesource}{nodate}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Future-Ready Enterprise Workloads Begin with a Unified Linux Strategy}
+      \field{type}{techreport}
+      \keyw{Custom Solutions,IDC,Info Snapshot}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

@@ -1,0 +1,4 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+chmod\PYG{+w}{ }\PYG{l+m}{750}\PYG{+w}{ }Carpeta\PYGZus{}Segura
+ls\PYG{+w}{ }\PYGZhy{}ld\PYG{+w}{ }Carpeta\PYGZus{}Segura
+\end{MintedVerbatim}

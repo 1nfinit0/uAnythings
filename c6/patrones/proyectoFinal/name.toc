@@ -1,0 +1,29 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {section}{}{}{section*.1}%
+\contentsline {section}{\numberline {1}Introducción}{1}{section.1}%
+\contentsline {section}{\numberline {2}Problemática}{2}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Definciencias del código original}{2}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Necesidad de la refactorización}{2}{subsection.2.2}%
+\contentsline {section}{\numberline {3}Propuesta de Solución}{2}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Objetivo puntual de cada refactorizaicón}{3}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Funcionalidad del sistema que se refactoriza}{3}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Arquitectura y organización de clases}{3}{subsection.3.3}%
+\contentsline {subsubsection}{\numberline {3.3.1}Diagrama UML original del sistema}{3}{subsubsection.3.3.1}%
+\contentsline {subsubsection}{\numberline {3.3.2}Diagrama UML refactorizado del sistema}{3}{subsubsection.3.3.2}%
+\contentsline {subsubsection}{\numberline {3.3.3}Diagramas UML de cada patrón}{3}{subsubsection.3.3.3}%
+\contentsline {section}{\numberline {4}Aplicaición de principios SOLID}{3}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Single Responsability Principle}{4}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Open/clone Principle}{4}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}Liskov Substitution Principle}{4}{subsection.4.3}%
+\contentsline {subsection}{\numberline {4.4}Interface Segregation Principle}{4}{subsection.4.4}%
+\contentsline {subsection}{\numberline {4.5}Dependency Inversion Principle}{4}{subsection.4.5}%
+\contentsline {section}{\numberline {5}Implementación de los patrones de diseño}{4}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Factory Method}{4}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Adapter}{4}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Strategy}{4}{subsection.5.3}%
+\contentsline {section}{\numberline {6}Implementación y Funcionamiento}{4}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Descripción de la ejecución}{4}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Resultados}{4}{subsection.6.2}%
+\contentsline {section}{\numberline {7}Comparación}{4}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Modularidad y manteninbilidad}{4}{subsection.7.1}%
+\contentsline {section}{\numberline {8}Conclusiones}{4}{section.8}%

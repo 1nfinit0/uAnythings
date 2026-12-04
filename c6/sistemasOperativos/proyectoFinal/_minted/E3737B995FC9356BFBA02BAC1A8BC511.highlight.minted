@@ -1,0 +1,4 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+mkdir\PYG{+w}{ }\PYGZhy{}p\PYG{+w}{ }Academico/\PYG{o}{\PYGZob{}}Sistemas,Redes,BasesDatos\PYG{o}{\PYGZcb{}}
+ls\PYG{+w}{ }\PYGZhy{}R\PYG{+w}{ }Academico
+\end{MintedVerbatim}

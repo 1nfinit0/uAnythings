@@ -1,0 +1,5 @@
+FICHA DEL CLIENTE
+Codigo: CLI-002
+Nombre: Cliente de prueba Beta
+Servicio: Soporte tecnico.
+Contacto: soporte@example.com

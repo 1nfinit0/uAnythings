@@ -1,0 +1,28 @@
+{
+  "schema": "ppt-master.source_to_md.profile.v1",
+  "converter": "doc_to_md.py",
+  "conversion_type": "tex",
+  "source": {
+    "path": "LHuatay.tex",
+    "name": "LHuatay.tex",
+    "suffix": ".tex",
+    "kind": "file",
+    "exists": true,
+    "size_bytes": 4033
+  },
+  "outputs": {
+    "markdown": "LHuatay.md",
+    "asset_dir": "LHuatay_files",
+    "image_manifest": "LHuatay_files/image_manifest.json",
+    "image_count": 6
+  },
+  "markdown": {
+    "line_count": 938,
+    "char_count": 59759,
+    "heading_count": 54,
+    "table_count": 1,
+    "image_ref_count": 6,
+    "link_count": 0
+  },
+  "warnings": []
+}

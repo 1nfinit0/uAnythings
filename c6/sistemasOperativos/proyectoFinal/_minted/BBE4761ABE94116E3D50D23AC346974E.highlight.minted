@@ -1,0 +1,6 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }tar\PYG{+w}{ }\PYGZhy{}czf\PYG{+w}{ }respaldo\PYGZus{}home.tar.gz\PYG{+w}{ }/home/tobi/documentos
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }mkdir\PYG{+w}{ }restauracion\PYGZus{}prueba
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }tar\PYG{+w}{ }\PYGZhy{}xzf\PYG{+w}{ }respaldo\PYGZus{}home.tar.gz\PYG{+w}{ }\PYGZhy{}C\PYG{+w}{ }restauracion\PYGZus{}prueba
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }ls\PYG{+w}{ }restauracion\PYGZus{}prueba
+\end{MintedVerbatim}

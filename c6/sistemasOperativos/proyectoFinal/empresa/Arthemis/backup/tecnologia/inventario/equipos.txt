@@ -1,0 +1,4 @@
+INVENTARIO DE EQUIPOS
+EQ-001: Computadora de escritorio.
+EQ-002: Computadora portatil.
+EQ-003: Impresora de red.

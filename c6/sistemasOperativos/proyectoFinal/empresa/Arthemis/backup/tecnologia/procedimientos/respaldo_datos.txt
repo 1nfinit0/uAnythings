@@ -1,0 +1,5 @@
+PROCEDIMIENTO DE RESPALDO
+1. Identificar los datos criticos.
+2. Ejecutar una copia de seguridad.
+3. Verificar la integridad del respaldo.
+4. Registrar la fecha de ejecucion.

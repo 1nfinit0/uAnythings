@@ -1,0 +1,135 @@
+
+=== 2026-11-29T23:42:42.533Z NOTE id=aaaeb1d6ec08 ===
+Project initialized: profile=quick; path=/home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/projects/proyecto_presentacion_20261129
+
+=== 2026-11-29T23:42:45.103Z PYTHON run=e4fc3cc0e078 ===
+cwd: /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal
+argv: ["/home/tobi/.local/share/micromamba/envs/ppt-master/bin/python", "/home/tobi/.agents/skills/ppt-master/scripts/project_manager.py", "import-sources", "projects/proyecto_presentacion_20261129", "name.tex", "components/introduccion/introduccion.tex", "components/desarrollo/desarrollo.tex"]
+stdout:
+  [OK] Imported sources into: projects/proyecto_presentacion_20261129
+    - name.tex: document conversion failed ([ERROR] File not found: projects/proyecto_presentacion_20261129/sources/name.tex)
+    - components/introduccion/introduccion.tex: document conversion failed ([ERROR] File not found: projects/proyecto_presentacion_20261129/sources/introduccion.tex)
+    - components/desarrollo/desarrollo.tex: document conversion failed ([ERROR] File not found: projects/proyecto_presentacion_20261129/sources/desarrollo.tex)
+=== 2026-11-29T23:42:46.317Z END run=e4fc3cc0e078 elapsed_ms=1214 output_lines=9 retained=4 omitted=5 ===
+
+=== 2026-11-29T23:43:26.191Z PYTHON run=983972b3c0f7 ===
+cwd: /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal
+argv: ["/home/tobi/.local/share/micromamba/envs/ppt-master/bin/python", "/home/tobi/.agents/skills/ppt-master/scripts/source_to_md.py", "/home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/name.tex", "-o", "/home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/projects/proyecto_presentacion_20261129/sources/name.md"]
+stderr:
+  [>>] doc_to_md.py /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/name.tex -o /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/projects/proyecto_presentacion_20261129/sources/name.md
+
+=== 2026-11-29T23:43:26.389Z PYTHON run=4643b79b68dd ===
+cwd: /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal
+argv: ["/home/tobi/.local/share/micromamba/envs/ppt-master/bin/python", "/home/tobi/.agents/skills/ppt-master/scripts/source_to_md/doc_to_md.py", "/home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/name.tex", "-o", "/home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/projects/proyecto_presentacion_20261129/sources/name.md"]
+stdout:
+  [OK] Saved Markdown to: /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/projects/proyecto_presentacion_20261129/sources/name.md (7 KB)
+=== 2026-11-29T23:43:27.005Z END run=4643b79b68dd elapsed_ms=615 output_lines=4 retained=1 omitted=3 ===
+  [INFO] Converting LaTeX via pandoc: name.tex
+  [OK] Saved Markdown to: /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/projects/proyecto_presentacion_20261129/sources/name.md (7 KB)
+     Extracted 2 media file(s) → /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/projects/proyecto_presentacion_20261129/sources/name_files
+     Wrote conversion profile -> /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/projects/proyecto_presentacion_20261129/sources/name.conversion_profile.json
+=== 2026-11-29T23:43:27.041Z END run=983972b3c0f7 elapsed_ms=849 output_lines=6 retained=5 omitted=1 ===
+
+=== 2026-11-29T23:43:29.566Z PYTHON run=d8140d9852e9 ===
+cwd: /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal
+argv: ["/home/tobi/.local/share/micromamba/envs/ppt-master/bin/python", "/home/tobi/.agents/skills/ppt-master/scripts/source_to_md.py", "/home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/components/introduccion/introduccion.tex", "-o", "/home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/projects/proyecto_presentacion_20261129/sources/introduccion.md"]
+stderr:
+  [>>] doc_to_md.py /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/components/introduccion/introduccion.tex -o /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/projects/proyecto_presentacion_20261129/sources/introduccion.md
+
+=== 2026-11-29T23:43:29.776Z PYTHON run=36554f297c1f ===
+cwd: /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal
+argv: ["/home/tobi/.local/share/micromamba/envs/ppt-master/bin/python", "/home/tobi/.agents/skills/ppt-master/scripts/source_to_md/doc_to_md.py", "/home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/components/introduccion/introduccion.tex", "-o", "/home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/projects/proyecto_presentacion_20261129/sources/introduccion.md"]
+stdout:
+  [OK] Saved Markdown to: /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/projects/proyecto_presentacion_20261129/sources/introduccion.md (1 KB)
+=== 2026-11-29T23:43:29.810Z END run=36554f297c1f elapsed_ms=34 output_lines=3 retained=1 omitted=2 ===
+  [INFO] Converting LaTeX via pandoc: introduccion.tex
+  [OK] Saved Markdown to: /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/projects/proyecto_presentacion_20261129/sources/introduccion.md (1 KB)
+     Wrote conversion profile -> /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/projects/proyecto_presentacion_20261129/sources/introduccion.conversion_profile.json
+=== 2026-11-29T23:43:29.843Z END run=d8140d9852e9 elapsed_ms=276 output_lines=5 retained=4 omitted=1 ===
+
+=== 2026-11-29T23:43:30.421Z PYTHON run=7a0ec2428815 ===
+cwd: /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal
+argv: ["/home/tobi/.local/share/micromamba/envs/ppt-master/bin/python", "/home/tobi/.agents/skills/ppt-master/scripts/source_to_md.py", "/home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/components/desarrollo/desarrollo.tex", "-o", "/home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/projects/proyecto_presentacion_20261129/sources/desarrollo.md"]
+stderr:
+  [>>] doc_to_md.py /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/components/desarrollo/desarrollo.tex -o /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/projects/proyecto_presentacion_20261129/sources/desarrollo.md
+
+=== 2026-11-29T23:43:30.694Z PYTHON run=f31afa36dc82 ===
+cwd: /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal
+argv: ["/home/tobi/.local/share/micromamba/envs/ppt-master/bin/python", "/home/tobi/.agents/skills/ppt-master/scripts/source_to_md/doc_to_md.py", "/home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/components/desarrollo/desarrollo.tex", "-o", "/home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/projects/proyecto_presentacion_20261129/sources/desarrollo.md"]
+stdout:
+  [OK] Saved Markdown to: /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/projects/proyecto_presentacion_20261129/sources/desarrollo.md (5 KB)
+=== 2026-11-29T23:43:30.770Z END run=f31afa36dc82 elapsed_ms=76 output_lines=3 retained=1 omitted=2 ===
+  [INFO] Converting LaTeX via pandoc: desarrollo.tex
+  [OK] Saved Markdown to: /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/projects/proyecto_presentacion_20261129/sources/desarrollo.md (5 KB)
+     Wrote conversion profile -> /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/projects/proyecto_presentacion_20261129/sources/desarrollo.conversion_profile.json
+=== 2026-11-29T23:43:30.794Z END run=7a0ec2428815 elapsed_ms=372 output_lines=5 retained=4 omitted=1 ===
+
+=== 2026-11-29T23:46:28.278Z PYTHON run=7e15a4e13f50 ===
+cwd: /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal
+argv: ["/home/tobi/.local/share/micromamba/envs/ppt-master/bin/python", "/home/tobi/.agents/skills/ppt-master/scripts/svg_quality_checker.py", "projects/proyecto_presentacion_20261129", "--quick-generate", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [ERROR] 01_cover.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <text> uses unsupported text attribute 'width'; native PPTX export would ignore it
+     [ERROR] <text> (x=100, y=340; text='REFACTORIZACIÓN DE C…') exceeds the root viewBox on the horizontal axis: content (100.0, 306.0)-(1317.8, 409.0), canvas (0.0, 0.0)-(1280.0, 720.0), overflow horizontal 3.0%, vertical 0.0%; move or reflow the text until its estimated bounds stay on-page; ≈28.3 px per mixed char at 40px without headroom; ≈45 chars fit in 1280 px
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): svg[1]:font-family None -> 'Arial, sans-serif'; text[3]:font-family 'Arial, sans-serif' -> None; text[4]:font-family 'Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Quick roster declares no deck language: put lang="<BCP-47>" (vi-VN, he-IL, ...) on the first page's root <svg>; export reads it for run proofing language, right-to-left defaults, theme script slots and docProps (advisory)
+     [WARN] 5 ungrouped top-level Slide-local element(s) in svg_output (<text> #2, <text> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [WARN] 02_introduccion.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): svg[1]:font-family None -> 'Arial, sans-serif'; text[4]:font-family 'Arial, sans-serif' -> None; text[6]:font-family 'Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] 8 ungrouped top-level Slide-local element(s) in svg_output (<rect> #2, <text> #3, <rect> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 7
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 6 (85%)
+    [ERROR] With errors: 1 (14%)
+  Provenance categories:
+    blocking: 2          hard findings; gate also requires exit 0
+    introduced: 23       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 7 | text: 44 | images: 0 | icons: 0
+    Geometry: SVG elements 27 | native presets 0 | page-frame elements 0 | marker uses 0
+  [REPORT] JSON quality report exported: projects/proyecto_presentacion_20261129/validation/svg_quality_report.json
+=== 2026-11-29T23:46:29.816Z END run=7e15a4e13f50 elapsed_ms=1538 output_lines=69 retained=26 omitted=43 ===
+
+=== 2026-11-29T23:47:09.226Z PYTHON run=8d96fce3550c ===
+cwd: /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal
+argv: ["/home/tobi/.local/share/micromamba/envs/ppt-master/bin/python", "/home/tobi/.agents/skills/ppt-master/scripts/svg_quality_checker.py", "projects/proyecto_presentacion_20261129", "--quick-generate", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_cover.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): svg[1]:font-family None -> 'Arial, sans-serif'; text[3]:font-family 'Arial, sans-serif' -> None; text[4]:font-family 'Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Quick roster declares no deck language: put lang="<BCP-47>" (vi-VN, he-IL, ...) on the first page's root <svg>; export reads it for run proofing language, right-to-left defaults, theme script slots and docProps (advisory)
+  [SUMMARY] Check Summary
+  Total files: 7
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 7 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 23       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 7 | text: 44 | images: 0 | icons: 0
+    Geometry: SVG elements 27 | native presets 0 | page-frame elements 0 | marker uses 0
+  [REPORT] JSON quality report exported: projects/proyecto_presentacion_20261129/validation/svg_quality_report.json
+=== 2026-11-29T23:47:10.519Z END run=8d96fce3550c elapsed_ms=1293 output_lines=64 retained=18 omitted=46 ===
+
+=== 2026-11-29T23:47:13.022Z PYTHON run=3a0d54bec3e7 ===
+cwd: /home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal
+argv: ["/home/tobi/.local/share/micromamba/envs/ppt-master/bin/python", "/home/tobi/.agents/skills/ppt-master/scripts/svg_to_pptx.py", "projects/proyecto_presentacion_20261129", "--quick-generate", "--no-notes"]
+stderr:
+  Warning: no deck language declared (root <svg lang="..."> on the first page, or --primary-language); using legacy per-run language detection.
+stdout:
+  [Done] Saved: projects/proyecto_presentacion_20261129/exports/proyecto_presentacion_20261129_184714.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=7 warning_categories=2
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=23
+    [POSTFLIGHT][WARNING] unsafe_exported_font_faces=1
+    [PPTX] projects/proyecto_presentacion_20261129/exports/proyecto_presentacion_20261129_184714.pptx
+    [REPORT] projects/proyecto_presentacion_20261129/validation/proyecto_presentacion_20261129_184714.report.json
+=== 2026-11-29T23:47:14.765Z END run=3a0d54bec3e7 elapsed_ms=1743 output_lines=47 retained=7 omitted=40 ===

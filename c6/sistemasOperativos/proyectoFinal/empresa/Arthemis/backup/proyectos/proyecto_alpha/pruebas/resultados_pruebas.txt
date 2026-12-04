@@ -1,0 +1,4 @@
+RESULTADOS DE PRUEBAS
+Prueba de inicio de sesion: APROBADA.
+Prueba de gestion de usuarios: PENDIENTE.
+Prueba de informes: PENDIENTE.

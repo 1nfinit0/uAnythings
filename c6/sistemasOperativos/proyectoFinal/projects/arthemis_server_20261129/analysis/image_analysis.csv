@@ -1,0 +1,40 @@
+No,Filename,Width,Height,AspectRatio,PixelAspectRatio,SourceDisplayRatio,RatioSource,Format,HasTransparentPixels,UsageCount,DisplayRatioVariants,AssetKind,SvgRenderable,PptxNativeSupported,SizeKB,Category
+1,Chlorophyll A.png,250,625,0.40,0.40,,native,PNG,True,1,,bitmap,True,True,12.7,Portrait
+2,Sentinel2Sat.png,2136,1919,1.11,1.11,,native,PNG,True,1,,bitmap,True,True,166.1,Near square
+3,absorcion.png,1189,440,2.70,2.70,,native,PNG,False,1,,bitmap,True,True,60.0,Ultra-wide
+4,agua.png,493,529,0.93,0.93,,native,PNG,False,1,,bitmap,True,True,335.3,Near square
+5,arrow.png,183,65,2.82,2.82,,native,PNG,False,1,,bitmap,True,True,2.7,Ultra-wide
+6,captura-sat.png,630,422,1.49,1.49,,native,PNG,False,1,,bitmap,True,True,43.8,Standard landscape
+7,cisco.png,929,559,1.66,1.66,,native,PNG,False,1,,bitmap,True,True,24.8,Wide landscape
+8,compartido.png,659,164,4.02,4.02,,native,PNG,False,1,,bitmap,True,True,77.8,Ultra-wide
+9,escala.png,419,423,0.99,0.99,,native,PNG,False,1,,bitmap,True,True,6.0,Near square
+10,etiquetado.png,1110,872,1.27,1.27,,native,PNG,False,1,,bitmap,True,True,97.3,Standard landscape
+11,fastfetch.png,1158,557,2.08,2.08,,native,PNG,False,1,,bitmap,True,True,432.8,Ultra-wide
+12,fcfs.png,1540,512,3.01,3.01,,native,PNG,False,1,,bitmap,True,True,65.5,Ultra-wide
+13,flujo-sesnor.png,759,108,7.03,7.03,,native,PNG,False,1,,bitmap,True,True,39.6,Ultra-wide
+14,flujo.png,733,728,1.01,1.01,,native,PNG,False,1,,bitmap,True,True,56.6,Near square
+15,isotipo.jpg,900,900,1.00,1.00,,native,JPEG,False,1,,bitmap,True,True,44.3,Near square
+16,land.png,166,160,1.04,1.04,,native,PNG,False,1,,bitmap,True,True,5.8,Near square
+17,logo-utp.png,2048,492,4.16,4.16,,native,PNG,True,1,,bitmap,True,True,38.3,Ultra-wide
+18,logo.png,600,600,1.00,1.00,,native,PNG,False,1,,bitmap,True,True,15.3,Near square
+19,mapaClasificacion.png,673,688,0.98,0.98,,native,PNG,False,1,,bitmap,True,True,546.7,Near square
+20,mapaDeUbicacion.png,3507,2480,1.41,1.41,,native,PNG,False,1,,bitmap,True,True,426.2,Standard landscape
+21,model.png,1198,640,1.87,1.87,,native,PNG,False,1,,bitmap,True,True,1120.9,Wide landscape
+22,natural.png,509,484,1.05,1.05,,native,PNG,False,1,,bitmap,True,True,290.8,Near square
+23,no_agua.png,496,526,0.94,0.94,,native,PNG,False,1,,bitmap,True,True,270.0,Near square
+24,no_natura.png,453,466,0.97,0.97,,native,PNG,False,1,,bitmap,True,True,194.6,Near square
+25,no_nubes_cl.png,603,668,0.90,0.90,,native,PNG,False,1,,bitmap,True,True,337.6,Near square
+26,no_nubes_cuadro.png,628,642,0.98,0.98,,native,PNG,False,1,,bitmap,True,True,480.0,Near square
+27,nubes_cl.png,651,686,0.95,0.95,,native,PNG,False,1,,bitmap,True,True,490.1,Near square
+28,nubes_cuadro.png,567,622,0.91,0.91,,native,PNG,False,1,,bitmap,True,True,508.4,Near square
+29,poligonizacion.png,1610,877,1.84,1.84,,native,PNG,False,1,,bitmap,True,True,1665.2,Wide landscape
+30,recoleccion-sat.png,670,224,2.99,2.99,,native,PNG,False,1,,bitmap,True,True,112.6,Ultra-wide
+31,referencia.png,784,859,0.91,0.91,,native,PNG,False,1,,bitmap,True,True,833.4,Near square
+32,sample-terreno.png,205,205,1.00,1.00,,native,PNG,False,1,,bitmap,True,True,2.4,Near square
+33,sat.png,1197,647,1.85,1.85,,native,PNG,False,1,,bitmap,True,True,1295.8,Wide landscape
+34,subida.png,584,888,0.66,0.66,,native,PNG,False,1,,bitmap,True,True,90.8,Portrait
+35,subido.png,985,696,1.42,1.42,,native,PNG,False,1,,bitmap,True,True,94.6,Standard landscape
+36,subiendo.png,790,242,3.26,3.26,,native,PNG,False,1,,bitmap,True,True,51.6,Ultra-wide
+37,tree.png,503,1004,0.50,0.50,,native,PNG,False,1,,bitmap,True,True,370.2,Portrait
+38,trees.png,373,1004,0.37,0.37,,native,PNG,False,1,,bitmap,True,True,285.3,Portrait
+39,world.png,1196,644,1.86,1.86,,native,PNG,False,1,,bitmap,True,True,1181.0,Wide landscape

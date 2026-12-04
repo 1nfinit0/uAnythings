@@ -1,0 +1,5 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+su\PYG{+w}{ }\PYGZhy{}\PYG{+w}{ }estudiante1
+touch\PYG{+w}{ }Carpeta\PYGZus{}Segura/prueba.txt
+ls\PYG{+w}{ }\PYGZhy{}l\PYG{+w}{ }Carpeta\PYGZus{}Segura
+\end{MintedVerbatim}

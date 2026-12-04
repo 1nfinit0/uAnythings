@@ -1,0 +1,28 @@
+{
+  "schema": "ppt-master.source_to_md.profile.v1",
+  "converter": "doc_to_md.py",
+  "conversion_type": "tex",
+  "source": {
+    "path": "/home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/name.tex",
+    "name": "name.tex",
+    "suffix": ".tex",
+    "kind": "file",
+    "exists": true,
+    "size_bytes": 3517
+  },
+  "outputs": {
+    "markdown": "name.md",
+    "asset_dir": "name_files",
+    "image_manifest": "name_files/image_manifest.json",
+    "image_count": 1
+  },
+  "markdown": {
+    "line_count": 110,
+    "char_count": 7092,
+    "heading_count": 27,
+    "table_count": 0,
+    "image_ref_count": 0,
+    "link_count": 0
+  },
+  "warnings": []
+}

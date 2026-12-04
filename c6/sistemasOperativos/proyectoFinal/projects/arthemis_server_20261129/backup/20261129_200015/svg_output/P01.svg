@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" data-pptx-page-role="content">
+  <!-- Background -->
+  <rect width="1920" height="1080" fill="#F8FAFC"/>
+
+  <!-- Header Accent Bar -->
+  <rect x="80" y="60" width="8" height="64" fill="#2563EB" rx="4"/>
+
+  <!-- Header Text -->
+  <text x="108" y="95" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#0F172A">Implementación de un Servidor Linux Seguro</text>
+  <text x="108" y="125" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#64748B">Administración de Recursos, Usuarios y Archivos en Arthemis SAC</text>
+
+  <!-- Divider line -->
+  <line x1="80" y1="150" x2="1840" y2="150" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- Cover Card -->
+  <rect x="200" y="220" width="1520" height="700" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" rx="12"/>
+  <rect x="200" y="220" width="1520" height="12" fill="#2563EB"/>
+  
+  <text x="280" y="320" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#0F172A">Implementación de un Servidor Linux Seguro</text>
+  <text x="280" y="375" font-family="Arial, sans-serif" font-size="20" font-weight="500" fill="#2563EB">Administración de Recursos, Usuarios y Archivos en Arthemis SAC</text>
+  
+  <line x1="280" y1="420" x2="1640" y2="420" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="280" y="480" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#334155">🔹 Curso: Sistemas Operativos</text>
+  <text x="280" y="540" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#334155">🔹 Integrante: Huatay Salcedo, Luis Elías (U24218809@utp.edu.pe)</text>
+  <text x="280" y="600" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#334155">🔹 Docente: Ing. José Antonio Espinal Teves</text>
+  <text x="280" y="660" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#334155">🔹 Institución: Universidad Tecnológica del Perú | 2026</text>
+  <image href="../images/logo-utp.png" data-pptx-image-key="logo-utp" x="1350" y="700" width="300" height="120" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- Footer -->
+  <text x="80" y="1030" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#64748B">Arthemis SAC — Proyecto Final de Sistemas Operativos (2026)</text>
+  <text x="1800" y="1030" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#64748B" text-anchor="end">P01</text>
+</svg>

@@ -1,0 +1,25 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }\PYG{n+nb}{pwd}
+\PYG{+w}{      }\PYGZti{}/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/empresa/Arthemis
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }\PYG{n+nb}{cd}\PYG{+w}{ }administracion
+\PYG{+w}{    }nix@tobi:\PYGZti{}/Administracion\PYGZdl{}\PYG{+w}{ }ls
+\PYG{+w}{      }Permissions\PYG{+w}{ }Size\PYG{+w}{ }User\PYG{+w}{ }Date\PYG{+w}{ }Modified\PYG{+w}{ }Name
+\PYG{+w}{      }drwxr\PYGZhy{}xr\PYGZhy{}x\PYG{+w}{     }\PYGZhy{}\PYG{+w}{ }tobi\PYG{+w}{ }\PYG{l+m}{11}\PYG{+w}{ }Oct\PYG{+w}{ }\PYG{l+m}{13}:15\PYG{+w}{   }documentos\PYGZus{}legales
+\PYG{+w}{      }drwxr\PYGZhy{}xr\PYGZhy{}x\PYG{+w}{     }\PYGZhy{}\PYG{+w}{ }tobi\PYG{+w}{ }\PYG{l+m}{11}\PYG{+w}{ }Oct\PYG{+w}{ }\PYG{l+m}{13}:15\PYG{+w}{   }contratos
+\PYG{+w}{      }drwxr\PYGZhy{}xr\PYGZhy{}x\PYG{+w}{     }\PYGZhy{}\PYG{+w}{ }tobi\PYG{+w}{ }\PYG{l+m}{11}\PYG{+w}{ }Oct\PYG{+w}{ }\PYG{l+m}{13}:15\PYG{+w}{   }politicas
+\PYG{+w}{    }nix@tobi:\PYGZti{}/Administracion\PYGZdl{}\PYG{+w}{ }cat\PYG{+w}{ }documentos\PYGZus{}legales/acta\PYGZus{}constitucion.txt
+\PYG{+w}{      }ACTA\PYG{+w}{ }DE\PYG{+w}{ }CONSTITUCION
+\PYG{+w}{      }Empresa:\PYG{+w}{ }Empresa\PYG{+w}{ }Demo\PYG{+w}{ }S.A.C.
+\PYG{+w}{      }Tipo:\PYG{+w}{ }Documento\PYG{+w}{ }de\PYG{+w}{ }prueba.
+\PYG{+w}{      }Estado:\PYG{+w}{ }Borrador.
+\PYG{+w}{    }nix@tobi:\PYGZti{}/Administracion\PYGZdl{}\PYG{+w}{ }more\PYG{+w}{ }contratos/contrato\PYGZus{}venta.txt
+\PYG{+w}{      }CONTRATO\PYG{+w}{ }DE\PYG{+w}{ }VENTA
+\PYG{+w}{      }Empresa:\PYG{+w}{ }Empresa\PYG{+w}{ }Demo\PYG{+w}{ }S.A.C.
+\PYG{+w}{      }Tipo:\PYG{+w}{ }Documento\PYG{+w}{ }de\PYG{+w}{ }prueba.
+\PYG{+w}{      }Estado:\PYG{+w}{ }Borrador.
+\PYG{+w}{    }nix@tobi:\PYGZti{}/Administracion\PYGZdl{}\PYG{+w}{ }less\PYG{+w}{ }politicas/politica\PYGZus{}privacidad.txt
+\PYG{+w}{      }POLITICA\PYG{+w}{ }DE\PYG{+w}{ }PRIVACIDAD
+\PYG{+w}{      }Empresa:\PYG{+w}{ }Empresa\PYG{+w}{ }Demo\PYG{+w}{ }S.A.C.
+\PYG{+w}{      }Tipo:\PYG{+w}{ }Documento\PYG{+w}{ }de\PYG{+w}{ }prueba.
+\PYG{+w}{      }Estado:\PYG{+w}{ }Borrador.
+\end{MintedVerbatim}

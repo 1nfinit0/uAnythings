@@ -1,0 +1,33 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {section}{}{}{section*.1}%
+\contentsline {section}{\numberline {1}\centering INTRODUCCIÓN}{1}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Datos Generales}{2}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}Resumen}{2}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}Problematización}{2}{subsection.1.3}%
+\contentsline {subsection}{\numberline {1.4}Problema General}{2}{subsection.1.4}%
+\contentsline {subsection}{\numberline {1.5}Objetivo General}{3}{subsection.1.5}%
+\contentsline {subsection}{\numberline {1.6}Objetivos específicos}{3}{subsection.1.6}%
+\contentsline {subsection}{\numberline {1.7}Justificación}{3}{subsection.1.7}%
+\contentsline {section}{\numberline {2}\centering ALCANCE DEL PRIMER AVANCE}{4}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Máquina Linux instalada y funcionando.}{4}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Creación de 3 usuarios y 2 grupos}{5}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Estructura inicial de carpetas por áreas de la empresa.}{5}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Evidencia del uso de comandos básicos Linux: pwd, cd, ls, cat, more, less.}{7}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}Monitoreo y administración de procesos usando ps, top, nice, renice, nohup y kill.}{7}{subsection.2.5}%
+\contentsline {subsection}{\numberline {2.6}Evidencia del estado de memoria con vmstat.}{8}{subsection.2.6}%
+\contentsline {subsection}{\numberline {2.7} Configuración o comprobación de memoria swap mediante swapon y swapoff. }{8}{subsection.2.7}%
+\contentsline {subsection}{\numberline {2.8}Explicación breve de al menos un algoritmo de planificación First Come First Served (FCFS)}{9}{subsection.2.8}%
+\contentsline {subsection}{\numberline {2.9} Creación o gestión de sistema de archivos con mkfs. }{9}{subsection.2.9}%
+\contentsline {subsection}{\numberline {2.10}Uso de df, du, dd, cp, mv, rm, mkdir y rmdir.}{10}{subsection.2.10}%
+\contentsline {section}{\numberline {3}\centering ALCANCE DEL SEGUNDO AVANCE}{11}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Topología de Red e Inventario de Equipos}{11}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Gestión completa de archivos y directorios}{12}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Configuración de permisos con chmod, chown y chgrp}{12}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}Implementación de archivos compartidos}{12}{subsection.3.4}%
+\contentsline {subsection}{\numberline {3.5}Backup y restauración de datos}{13}{subsection.3.5}%
+\contentsline {subsection}{\numberline {3.6}Segundo disco virtual, montaje/desmontaje y verificación con fsck}{13}{subsection.3.6}%
+\contentsline {subsection}{\numberline {3.7}Administración de entrada/salida y almacenamiento}{13}{subsection.3.7}%
+\contentsline {subsection}{\numberline {3.8}Explicación de la virtualización utilizada}{14}{subsection.3.8}%
+\contentsline {section}{\numberline {4}\centering ADJUNTO DE GUÍAS DE LABORATORIO}{15}{section.4}%
+\contentsline {section}{\numberline {5}Conclusiones}{23}{section.5}%
+\contentsline {section}{\numberline {6}Recomendaciones}{23}{section.6}%

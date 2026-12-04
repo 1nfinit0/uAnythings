@@ -1,0 +1,25 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }cat\PYG{+w}{ }/etc/os\PYGZhy{}release
+\PYG{+w}{      }\PYG{n+nv}{ANSI\PYGZus{}COLOR}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}0;38;2;126;186;228\PYGZdq{}}
+\PYG{+w}{      }\PYG{n+nv}{BUG\PYGZus{}REPORT\PYGZus{}URL}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}https://github.com/NixOS/nixpkgs/issues\PYGZdq{}}
+\PYG{+w}{      }\PYG{n+nv}{BUILD\PYGZus{}ID}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}26.05.20260515.d233902\PYGZdq{}}
+\PYG{+w}{      }\PYG{n+nv}{CPE\PYGZus{}NAME}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}cpe:/o:nixos:nixos:26.05\PYGZdq{}}
+\PYG{+w}{      }\PYG{n+nv}{DEFAULT\PYGZus{}HOSTNAME}\PYG{o}{=}nixos
+\PYG{+w}{      }\PYG{n+nv}{DOCUMENTATION\PYGZus{}URL}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}https://nixos.org/learn.html\PYGZdq{}}
+\PYG{+w}{      }\PYG{n+nv}{HOME\PYGZus{}URL}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}https://nixos.org/\PYGZdq{}}
+\PYG{+w}{      }\PYG{n+nv}{ID}\PYG{o}{=}nixos
+\PYG{+w}{      }\PYG{n+nv}{ID\PYGZus{}LIKE}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}\PYGZdq{}}
+\PYG{+w}{      }\PYG{n+nv}{IMAGE\PYGZus{}ID}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}\PYGZdq{}}
+\PYG{+w}{      }\PYG{n+nv}{IMAGE\PYGZus{}VERSION}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}\PYGZdq{}}
+\PYG{+w}{      }\PYG{n+nv}{LOGO}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}nix\PYGZhy{}snowflake\PYGZdq{}}
+\PYG{+w}{      }\PYG{n+nv}{NAME}\PYG{o}{=}NixOS
+\PYG{+w}{      }\PYG{n+nv}{PRETTY\PYGZus{}NAME}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}NixOS 26.05 (Yarara)\PYGZdq{}}
+\PYG{+w}{      }\PYG{n+nv}{SUPPORT\PYGZus{}URL}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}https://nixos.org/community.html\PYGZdq{}}
+\PYG{+w}{      }\PYG{n+nv}{VARIANT}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}\PYGZdq{}}
+\PYG{+w}{      }\PYG{n+nv}{VARIANT\PYGZus{}ID}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}\PYGZdq{}}
+\PYG{+w}{      }\PYG{n+nv}{VENDOR\PYGZus{}NAME}\PYG{o}{=}NixOS
+\PYG{+w}{      }\PYG{n+nv}{VENDOR\PYGZus{}URL}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}https://nixos.org/\PYGZdq{}}
+\PYG{+w}{      }\PYG{n+nv}{VERSION}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}26.05 (Yarara)\PYGZdq{}}
+\PYG{+w}{      }\PYG{n+nv}{VERSION\PYGZus{}CODENAME}\PYG{o}{=}yarara
+\PYG{+w}{      }\PYG{n+nv}{VERSION\PYGZus{}ID}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}26.05\PYGZdq{}}
+\end{MintedVerbatim}

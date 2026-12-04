@@ -1,0 +1,6 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }sudo\PYG{+w}{ }mkdir\PYG{+w}{ }\PYGZhy{}p\PYG{+w}{ }/srv/compartido
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }sudo\PYG{+w}{ }chown\PYG{+w}{ }root:desarrollo\PYG{+w}{ }/srv/compartido
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }sudo\PYG{+w}{ }chmod\PYG{+w}{ }\PYG{l+m}{2770}\PYG{+w}{ }/srv/compartido
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }ls\PYG{+w}{ }\PYGZhy{}ld\PYG{+w}{ }/srv/compartido
+\end{MintedVerbatim}

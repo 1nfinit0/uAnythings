@@ -1,0 +1,228 @@
+
+=== 2026-12-01T18:46:19.501Z NOTE id=cbea7b7ad87a ===
+Project initialized: profile=quick; path=/home/tobi/Desktop/repos/uAnythings/c6/algoritmos/final/projects/video_game_algorithm_20261201
+
+=== 2026-12-01T18:48:02.352Z PYTHON run=a9cf651a2146 ===
+cwd: /home/tobi/Desktop/repos/uAnythings/c6/algoritmos/final
+argv: ["/home/tobi/.local/share/micromamba/envs/ppt-master/bin/python", "/home/tobi/.agents/skills/ppt-master/scripts/svg_quality_checker.py", "projects/video_game_algorithm_20261201", "--quick-generate", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [ERROR] 01_cover.svg - Failed
+     [ERROR] Invalid XML: not well-formed (invalid token): line 15, column 110 — SVG must be well-formed XML. Use raw Unicode for typography (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; (see references/shared-standards-core.md §1).
+  [ERROR] 02_company.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <text> (x=48, y=24; text='Specialized in emerg…') exceeds <g> data-pptx-bounds on the horizontal axis: content (188.0, 325.3)-(1207.6, 351.7), container (140.0, 220.0)-(1140.0, 640.0), overflow horizontal 6.8%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈12.1 px per Latin char at 22px incl. headroom; ≈82 chars fit in 1000 px
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): svg[1]:font-family None -> 'Arial'; text[5]:font-family 'Arial' -> None; text[6]:font-family 'Arial' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains safely compactable page-space metadata (4 attribute(s)); examples: g[9]:transform 'translate(140, 240)' -> 'translate(140 240)'; g[12]:transform 'translate(140, 320)' -> 'translate(140 320)'; g[15]:transform 'translate(140, 400)' -> 'translate(140 400)' (advisory; normalize with `python3 scripts/compact_svg_coordinates.py <svg_output> --inplace --keep-native-frames`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Top-level visible <g> #3 has no id; object-level animation config cannot reference it
+     [WARN] Top-level visible <g> #5 has no id; object-level animation config cannot reference it
+     [WARN] 2 ungrouped top-level Slide-local element(s) in svg_output (<rect> #2, <rect> #4); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+     [WARN] page SVG is missing root data-pptx-page-role
+  [ERROR] 03_problem.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <text> (x=48, y=24; text='When a player alters…') exceeds the root viewBox on the horizontal axis: content (188.0, 405.3)-(1328.9, 431.7), canvas (0.0, 0.0)-(1280.0, 720.0), overflow horizontal 3.8%, vertical 0.0%; move or reflow the text until its estimated bounds stay on-page; ≈11.8 px per Latin char at 22px without headroom; ≈108 chars fit in 1280 px
+     [ERROR] <text> (x=48, y=24; text='In modern sandbox ga…') exceeds <g> data-pptx-bounds on the horizontal axis: content (188.0, 245.3)-(1315.2, 271.7), container (140.0, 220.0)-(1140.0, 640.0), overflow horizontal 17.5%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈11.9 px per Latin char at 22px incl. headroom; ≈84 chars fit in 1000 px
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): svg[1]:font-family None -> 'Arial'; text[5]:font-family 'Arial' -> None; text[6]:font-family 'Arial' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains safely compactable page-space metadata (4 attribute(s)); examples: g[9]:transform 'translate(140, 240)' -> 'translate(140 240)'; g[12]:transform 'translate(140, 320)' -> 'translate(140 320)'; g[15]:transform 'translate(140, 400)' -> 'translate(140 400)' (advisory; normalize with `python3 scripts/compact_svg_coordinates.py <svg_output> --inplace --keep-native-frames`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Top-level visible <g> #3 has no id; object-level animation config cannot reference it
+     [WARN] Top-level visible <g> #5 has no id; object-level animation config cannot reference it
+  [ERROR] 04_objectives.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <text> (x=48, y=24; text='3. Incremental Graph…') exceeds the root viewBox on the horizontal axis: content (188.0, 405.3)-(1298.5, 431.7), canvas (0.0, 0.0)-(1280.0, 720.0), overflow horizontal 1.4%, vertical 0.0%; move or reflow the text until its estimated bounds stay on-page; ≈11.3 px per Latin char at 22px without headroom; ≈112 chars fit in 1280 px
+     [ERROR] <text> (x=48, y=24; text='2. Solution Path Cac…') exceeds <g> data-pptx-bounds on the horizontal axis: content (188.0, 325.3)-(1218.8, 351.7), container (140.0, 220.0)-(1140.0, 640.0), overflow horizontal 7.9%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈12.0 px per Latin char at 22px incl. headroom; ≈83 chars fit in 1000 px
+     [ERROR] <text> (x=48, y=24; text='4. Sub-millisecond N…') exceeds <g> data-pptx-bounds on the horizontal axis: content (188.0, 485.3)-(1279.6, 511.7), container (140.0, 220.0)-(1140.0, 640.0), overflow horizontal 14.0%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈12.4 px per Latin char at 22px incl. headroom; ≈80 chars fit in 1000 px
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): svg[1]:font-family None -> 'Arial'; text[5]:font-family 'Arial' -> None; text[6]:font-family 'Arial' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains safely compactable page-space metadata (4 attribute(s)); examples: g[9]:transform 'translate(140, 240)' -> 'translate(140 240)'; g[12]:transform 'translate(140, 320)' -> 'translate(140 320)'; g[15]:transform 'translate(140, 400)' -> 'translate(140 400)' (advisory; normalize with `python3 scripts/compact_svg_coordinates.py <svg_output> --inplace --keep-native-frames`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Top-level visible <g> #3 has no id; object-level animation config cannot reference it
+  [ERROR] 05_classes.svg - Failed
+     [ERROR] Invalid XML: not well-formed (invalid token): line 6, column 107 — SVG must be well-formed XML. Use raw Unicode for typography (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; (see references/shared-standards-core.md §1).
+  [ERROR] 06_execution_steps.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <text> (x=48, y=24; text='Step 3 (Graph Patchi…') exceeds <g> data-pptx-bounds on the horizontal axis: content (188.0, 405.3)-(1223.6, 431.7), container (140.0, 220.0)-(1140.0, 640.0), overflow horizontal 8.4%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈12.2 px per Latin char at 22px incl. headroom; ≈82 chars fit in 1000 px
+     [ERROR] <text> (x=48, y=24; text='Step 4 (Cache Lookup…') exceeds <g> data-pptx-bounds on the horizontal axis: content (188.0, 485.3)-(1278.7, 511.7), container (140.0, 220.0)-(1140.0, 640.0), overflow horizontal 13.9%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈12.1 px per Latin char at 22px incl. headroom; ≈82 chars fit in 1000 px
+     [ERROR] <text> (x=48, y=24; text='Step 5 (Agent Dispat…') exceeds <g> data-pptx-bounds on the horizontal axis: content (188.0, 565.3)-(1216.3, 591.7), container (140.0, 220.0)-(1140.0, 640.0), overflow horizontal 7.6%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈12.0 px per Latin char at 22px incl. headroom; ≈83 chars fit in 1000 px
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (10 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): svg[1]:font-family None -> 'Arial'; text[5]:font-family 'Arial' -> None; text[6]:font-family 'Arial' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains safely compactable page-space metadata (5 attribute(s)); examples: g[9]:transform 'translate(140, 240)' -> 'translate(140 240)'; g[12]:transform 'translate(140, 320)' -> 'translate(140 320)'; g[15]:transform 'translate(140, 400)' -> 'translate(140 400)' (advisory; normalize with `python3 scripts/compact_svg_coordinates.py <svg_output> --inplace --keep-native-frames`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] <text> (x=48, y=24; text='Step 2 (Event Interc…') exceeds <g> data-pptx-bounds on the horizontal axis: content (188.0, 325.3)-(1184.5, 351.7), container (140.0, 220.0)-(1140.0, 640.0), overflow horizontal 4.5%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈11.9 px per Latin char at 22px incl. headroom; ≈84 chars fit in 1000 px
+  [ERROR] 07_results.svg - Failed
+     [ERROR] Invalid XML: not well-formed (invalid token): line 6, column 102 — SVG must be well-formed XML. Use raw Unicode for typography (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; (see references/shared-standards-core.md §1).
+  [ERROR] 08_conclusion.svg - Failed
+     [ERROR] Invalid XML: not well-formed (invalid token): line 6, column 105 — SVG must be well-formed XML. Use raw Unicode for typography (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; (see references/shared-standards-core.md §1).
+  [SUMMARY] Check Summary
+  Total files: 8
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 9 (100%)
+  Provenance categories:
+    blocking: 14         hard findings; gate also requires exit 0
+    introduced: 29       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 4 | text: 25 | images: 0 | icons: 0
+    Geometry: SVG elements 29 | native presets 0 | page-frame elements 0 | marker uses 0
+    Effects: inline emphasis 0 (pages 0) | gradients 0 (pages 0) | filters 0 (pages 0) | text effects 0 (pages 0)
+    Native objects: charts 0 | tables 0 | formulas 0
+    Presets: (none)
+    Pages carrying a preset or connector: 0
+    [ERROR] 01_cover.svg: unable to inspect SVG Layout metadata: not well-formed (invalid token): line 15, column 110
+    1. XML well-formedness: write typography as raw Unicode (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; — never use HTML named entities like &nbsp; &mdash; &copy;
+    2. viewBox issues: root viewBox is the canvas authority (see references/canvas-formats.md)
+    3. Paint recommendation: generated SVG prefers uppercase #RRGGBB plus channel-specific opacity; compatible alternatives remain non-blocking
+    4. foreignObject: Use <text> + <tspan> for manual line breaks
+  [REPORT] JSON quality report exported: projects/video_game_algorithm_20261201/validation/svg_quality_report.json
+=== 2026-12-01T18:48:04.378Z END run=a9cf651a2146 elapsed_ms=2026 output_lines=88 retained=68 omitted=20 ===
+
+=== 2026-12-01T18:48:16.799Z PYTHON run=f2bd44a14a13 ===
+cwd: /home/tobi/Desktop/repos/uAnythings/c6/algoritmos/final
+argv: ["/home/tobi/.local/share/micromamba/envs/ppt-master/bin/python", "/home/tobi/.agents/skills/ppt-master/scripts/svg_quality_checker.py", "projects/video_game_algorithm_20261201", "--quick-generate", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [ERROR] 01_cover.svg - Failed
+     [ERROR] Invalid XML: not well-formed (invalid token): line 15, column 110 — SVG must be well-formed XML. Use raw Unicode for typography (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; (see references/shared-standards-core.md §1).
+  [ERROR] 02_company.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <rect> with data-pptx-role requires a stable id
+     [ERROR] <rect> with data-pptx-role requires a stable id
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): svg[1]:font-family None -> 'Arial'; text[5]:font-family 'Arial' -> None; text[6]:font-family 'Arial' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains safely compactable page-space metadata (4 attribute(s)); examples: item_0:transform 'translate(80, 220)' -> 'translate(80 220)'; item_1:transform 'translate(80, 315)' -> 'translate(80 315)'; item_2:transform 'translate(80, 410)' -> 'translate(80 410)' (advisory; normalize with `python3 scripts/compact_svg_coordinates.py <svg_output> --inplace --keep-native-frames`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [ERROR] 03_problem.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <rect> with data-pptx-role requires a stable id
+     [ERROR] <rect> with data-pptx-role requires a stable id
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): svg[1]:font-family None -> 'Arial'; text[5]:font-family 'Arial' -> None; text[6]:font-family 'Arial' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains safely compactable page-space metadata (4 attribute(s)); examples: item_0:transform 'translate(80, 220)' -> 'translate(80 220)'; item_1:transform 'translate(80, 315)' -> 'translate(80 315)'; item_2:transform 'translate(80, 410)' -> 'translate(80 410)' (advisory; normalize with `python3 scripts/compact_svg_coordinates.py <svg_output> --inplace --keep-native-frames`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [ERROR] 04_objectives.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <rect> with data-pptx-role requires a stable id
+     [ERROR] <rect> with data-pptx-role requires a stable id
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): svg[1]:font-family None -> 'Arial'; text[5]:font-family 'Arial' -> None; text[6]:font-family 'Arial' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains safely compactable page-space metadata (4 attribute(s)); examples: item_0:transform 'translate(80, 220)' -> 'translate(80 220)'; item_1:transform 'translate(80, 315)' -> 'translate(80 315)'; item_2:transform 'translate(80, 410)' -> 'translate(80 410)' (advisory; normalize with `python3 scripts/compact_svg_coordinates.py <svg_output> --inplace --keep-native-frames`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [ERROR] 05_classes.svg - Failed
+     [ERROR] Invalid XML: not well-formed (invalid token): line 6, column 107 — SVG must be well-formed XML. Use raw Unicode for typography (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; (see references/shared-standards-core.md §1).
+  [ERROR] 06_execution_steps.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <rect> with data-pptx-role requires a stable id
+     [ERROR] <rect> with data-pptx-role requires a stable id
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (10 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): svg[1]:font-family None -> 'Arial'; text[5]:font-family 'Arial' -> None; text[6]:font-family 'Arial' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains safely compactable page-space metadata (5 attribute(s)); examples: item_0:transform 'translate(80, 220)' -> 'translate(80 220)'; item_1:transform 'translate(80, 315)' -> 'translate(80 315)'; item_2:transform 'translate(80, 410)' -> 'translate(80 410)' (advisory; normalize with `python3 scripts/compact_svg_coordinates.py <svg_output> --inplace --keep-native-frames`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [ERROR] 07_results.svg - Failed
+     [ERROR] Invalid XML: not well-formed (invalid token): line 6, column 102 — SVG must be well-formed XML. Use raw Unicode for typography (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; (see references/shared-standards-core.md §1).
+  [ERROR] 08_conclusion.svg - Failed
+     [ERROR] Invalid XML: not well-formed (invalid token): line 6, column 105 — SVG must be well-formed XML. Use raw Unicode for typography (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; (see references/shared-standards-core.md §1).
+  [SUMMARY] Check Summary
+  Total files: 8
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 9 (100%)
+  Provenance categories:
+    blocking: 13         hard findings; gate also requires exit 0
+    introduced: 12       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 4 | text: 25 | images: 0 | icons: 0
+    Geometry: SVG elements 42 | native presets 0 | page-frame elements 4 | marker uses 0
+    Effects: inline emphasis 0 (pages 0) | gradients 0 (pages 0) | filters 0 (pages 0) | text effects 0 (pages 0)
+    Native objects: charts 0 | tables 0 | formulas 0
+    Presets: (none)
+    Pages carrying a preset or connector: 0
+    [ERROR] 01_cover.svg: unable to inspect SVG Layout metadata: not well-formed (invalid token): line 15, column 110
+    1. XML well-formedness: write typography as raw Unicode (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; — never use HTML named entities like &nbsp; &mdash; &copy;
+    2. viewBox issues: root viewBox is the canvas authority (see references/canvas-formats.md)
+    3. Paint recommendation: generated SVG prefers uppercase #RRGGBB plus channel-specific opacity; compatible alternatives remain non-blocking
+    4. foreignObject: Use <text> + <tspan> for manual line breaks
+  [REPORT] JSON quality report exported: projects/video_game_algorithm_20261201/validation/svg_quality_report.json
+=== 2026-12-01T18:48:18.791Z END run=f2bd44a14a13 elapsed_ms=1992 output_lines=69 retained=59 omitted=10 ===
+
+=== 2026-12-01T18:51:55.564Z PYTHON run=bc767173a975 ===
+cwd: /home/tobi/Desktop/repos/uAnythings/c6/algoritmos/final
+argv: ["/home/tobi/.local/share/micromamba/envs/ppt-master/bin/python", "/home/tobi/.agents/skills/ppt-master/scripts/svg_quality_checker.py", "projects/video_game_algorithm_20261201", "--quick-generate", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [ERROR] 01_cover.svg - Failed
+     [ERROR] Invalid XML: not well-formed (invalid token): line 15, column 110 — SVG must be well-formed XML. Use raw Unicode for typography (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; (see references/shared-standards-core.md §1).
+  [WARN] 02_company.svg - Passed (with warnings)
+     viewBox: 0 0 1280 720
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): svg[1]:font-family None -> 'Arial'; text[5]:font-family 'Arial' -> None; text[6]:font-family 'Arial' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains safely compactable page-space metadata (4 attribute(s)); examples: item_0:transform 'translate(80, 220)' -> 'translate(80 220)'; item_1:transform 'translate(80, 315)' -> 'translate(80 315)'; item_2:transform 'translate(80, 410)' -> 'translate(80 410)' (advisory; normalize with `python3 scripts/compact_svg_coordinates.py <svg_output> --inplace --keep-native-frames`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [WARN] 03_problem.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): svg[1]:font-family None -> 'Arial'; text[5]:font-family 'Arial' -> None; text[6]:font-family 'Arial' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [ERROR] 05_classes.svg - Failed
+     [ERROR] Invalid XML: not well-formed (invalid token): line 6, column 107 — SVG must be well-formed XML. Use raw Unicode for typography (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; (see references/shared-standards-core.md §1).
+  [WARN] 06_execution_steps.svg - Passed (with warnings)
+     viewBox: 0 0 1280 720
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (10 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): svg[1]:font-family None -> 'Arial'; text[5]:font-family 'Arial' -> None; text[6]:font-family 'Arial' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [ERROR] 07_results.svg - Failed
+     [ERROR] Invalid XML: not well-formed (invalid token): line 6, column 102 — SVG must be well-formed XML. Use raw Unicode for typography (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; (see references/shared-standards-core.md §1).
+  [ERROR] 08_conclusion.svg - Failed
+     [ERROR] Invalid XML: not well-formed (invalid token): line 6, column 105 — SVG must be well-formed XML. Use raw Unicode for typography (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; (see references/shared-standards-core.md §1).
+  [SUMMARY] Check Summary
+  Total files: 8
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 4 (50%)
+    [ERROR] With errors: 5 (62%)
+  Provenance categories:
+    blocking: 5          hard findings; gate also requires exit 0
+    introduced: 12       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 4 | text: 25 | images: 0 | icons: 0
+    Geometry: SVG elements 42 | native presets 0 | page-frame elements 4 | marker uses 0
+    Effects: inline emphasis 0 (pages 0) | gradients 0 (pages 0) | filters 0 (pages 0) | text effects 0 (pages 0)
+    Native objects: charts 0 | tables 0 | formulas 0
+    Presets: (none)
+    Pages carrying a preset or connector: 0
+    [ERROR] 01_cover.svg: unable to inspect SVG Layout metadata: not well-formed (invalid token): line 15, column 110
+    1. XML well-formedness: write typography as raw Unicode (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; — never use HTML named entities like &nbsp; &mdash; &copy;
+    2. viewBox issues: root viewBox is the canvas authority (see references/canvas-formats.md)
+    3. Paint recommendation: generated SVG prefers uppercase #RRGGBB plus channel-specific opacity; compatible alternatives remain non-blocking
+    4. foreignObject: Use <text> + <tspan> for manual line breaks
+  [REPORT] JSON quality report exported: projects/video_game_algorithm_20261201/validation/svg_quality_report.json
+=== 2026-12-01T18:51:57.538Z END run=bc767173a975 elapsed_ms=1973 output_lines=60 retained=43 omitted=17 ===
+
+=== 2026-12-01T18:52:55.215Z PYTHON run=74d9a9fe041c ===
+cwd: /home/tobi/Desktop/repos/uAnythings/c6/algoritmos/final
+argv: ["/home/tobi/.local/share/micromamba/envs/ppt-master/bin/python", "/home/tobi/.agents/skills/ppt-master/scripts/svg_quality_checker.py", "projects/video_game_algorithm_20261201", "--quick-generate", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [WARN] 01_cover.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): svg[1]:font-family None -> 'Arial'; text[9]:font-family 'Arial' -> None; text[10]:font-family 'Arial' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Quick roster declares no deck language: put lang="<BCP-47>" (vi-VN, he-IL, ...) on the first page's root <svg>; export reads it for run proofing language, right-to-left defaults, theme script slots and docProps (advisory)
+  [SUMMARY] Check Summary
+  Total files: 8
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 8 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 24       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 8 | text: 45 | images: 0 | icons: 0
+    Geometry: SVG elements 73 | native presets 0 | page-frame elements 9 | marker uses 0
+  [REPORT] JSON quality report exported: projects/video_game_algorithm_20261201/validation/svg_quality_report.json
+=== 2026-12-01T18:52:57.399Z END run=74d9a9fe041c elapsed_ms=2184 output_lines=67 retained=18 omitted=49 ===
+
+=== 2026-12-01T18:53:04.156Z PYTHON run=cef1872dbcca ===
+cwd: /home/tobi/Desktop/repos/uAnythings/c6/algoritmos/final
+argv: ["/home/tobi/.local/share/micromamba/envs/ppt-master/bin/python", "/home/tobi/.agents/skills/ppt-master/scripts/svg_to_pptx.py", "projects/video_game_algorithm_20261201", "--quick-generate", "--no-notes"]
+stderr:
+  Warning: no deck language declared (root <svg lang="..."> on the first page, or --primary-language); using legacy per-run language detection.
+stdout:
+  [Done] Saved: projects/video_game_algorithm_20261201/exports/video_game_algorithm_20261201_135306.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=8 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=24
+    [PPTX] projects/video_game_algorithm_20261201/exports/video_game_algorithm_20261201_135306.pptx
+    [REPORT] projects/video_game_algorithm_20261201/validation/video_game_algorithm_20261201_135306.report.json
+=== 2026-12-01T18:53:06.835Z END run=cef1872dbcca elapsed_ms=2678 output_lines=41 retained=6 omitted=35 ===

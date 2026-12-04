@@ -1,0 +1,10 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }swapon\PYG{+w}{ }\PYGZhy{}s
+\PYG{+w}{      }Filename\PYG{+w}{                                }Type\PYG{+w}{            }Size\PYG{+w}{    }Used\PYG{+w}{    }Priority
+\PYG{+w}{      }/swapfile\PYG{+w}{                               }file\PYG{+w}{            }\PYG{l+m}{2097148}\PYG{+w}{ }\PYG{l+m}{0}\PYG{+w}{       }\PYGZhy{}2
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }swapoff\PYG{+w}{ }/swapfile
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }swapon\PYG{+w}{ }/swapfile
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }swapon\PYG{+w}{ }\PYGZhy{}s
+\PYG{+w}{      }Filename\PYG{+w}{                                }Type\PYG{+w}{            }Size\PYG{+w}{    }Used\PYG{+w}{    }Priority
+\PYG{+w}{      }/swapfile\PYG{+w}{                               }file\PYG{+w}{            }\PYG{l+m}{2097148}\PYG{+w}{ }\PYG{l+m}{0}\PYG{+w}{       }\PYGZhy{}2
+\end{MintedVerbatim}

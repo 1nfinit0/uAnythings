@@ -1,0 +1,173 @@
+\documentclass{article}
+
+%===============================
+%
+%          📦 Paquetes
+%
+%===============================
+
+% === Configuración del documento y tipografía ===
+\usepackage[a4paper, top=3cm, bottom=2.5cm, left=3cm, right=2.5cm]{geometry}
+\usepackage[spanish,es-noshorthands]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+
+
+% === Gráficos y representaciones visuales ===
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning, shapes, calc, decorations.pathmorphing, shapes.geometric}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{chemfig}
+
+
+
+
+% === Estilo y personalización ===
+\usepackage{titling}
+\usepackage{titlesec}
+\usepackage{tocloft}
+\usepackage{fancyhdr}
+\usepackage{setspace}
+\usepackage{caption}
+
+% === Matemáticas y símbolos ===
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{cancel}
+
+% === Estructura y disposición del contenido ===
+\usepackage{array}
+\usepackage{multicol}
+\usepackage{float}
+\usepackage{indentfirst}
+\usepackage{pdflscape}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{minted}
+
+
+% === Hipervínculos y referencias ===
+\usepackage{tocbibind}
+\usepackage[colorlinks=true, linkcolor=black]{hyperref}
+
+%===============================
+%
+%          ⬆️⬇️ Cabeceras
+%
+%===============================
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\includegraphics[width=3cm]{assets/logo-utp.png}}
+\vspace{1mm}\fancyhead[R]{\textit{Huatay Salcedo, Luis Elías}\vspace{1mm}}
+\fancyfoot[R]{\thepage}
+\setlength{\headheight}{24.104pt}
+\addtolength{\topmargin}{-1.18521pt}
+
+%======================================
+%
+%          📑 Espaciado de Párrafos
+%
+%======================================
+
+\titlespacing*{\section}{0pt}{0.2ex}{0.2ex}
+\titlespacing*{\subsection}{0pt}{0.1ex}{0.1ex}
+\titlespacing*{\subsubsection}{0pt}{0.1ex}{0.1ex}
+\setlength{\parskip}{1.5em}
+\setlength{\parindent}{0pt}
+\usepackage{ragged2e}
+
+%======================================
+%
+%          📕 Estrucura del título
+%
+\title{
+  \pagenumbering{gobble}
+  \vspace{1cm}
+  \includegraphics[width=10cm,clip,trim=1cm 1cm 25cm 1cm]{./assets/logo-utp.png} \\
+  \vspace{0.5cm}
+  \textbf{Universidad Tecnológica del Perú} \\
+  \vspace{0.5cm}
+  \text{Avance de Proyecto Final} \\
+  \vspace{1cm}
+  \textbf{IMPLEMENTACIÓN DE UN SERVIDOR LINUX SEGURO PARA LA ADMINISTRACIÓN DE RECURSOS, USUARIOS, ARCHIVOS EN LA EMPRESA ARTHEMIS SAC} \\
+  \vspace{1cm}
+  \large \textbf{Para el curso de Sistemas Operativos} \\
+}
+
+\author{
+  \begin{tabular}{ll}
+    \textbf{Huatay Salcedo, Luis Elías}\\
+  \end{tabular} \\
+  \texttt{U24218809@utp.edu.pe}\\
+}
+
+\date{\today}
+
+% ===============================
+%
+%          📚 Bibliografía
+%
+% ===============================
+
+\usepackage{csquotes}
+\usepackage[backend=biber,style=apa]{biblatex}
+\AtEveryBibitem{\clearfield{keywords}\clearfield{file}\clearfield{abstract}}
+\addbibresource{AlphaEarthF.bib}
+\renewcommand*{\bibfont}{\small}
+
+
+\begin{document}
+\maketitle
+
+%======================================
+%
+%          📚 Inicio del documento
+%
+%======================================
+
+\newpage
+
+\vspace*{0.45\textheight}
+
+\begin{flushright}
+\begin{minipage}{0.45\textwidth}
+\begin{spacing}{1.1}
+Dedico este trabajo a los compañeros entusiastas del sistema operativo GNU/Linux que fui encontrando en la universidad, con quienes nos emociona compartir información y experiencias sobre estos temas.
+\end{spacing}
+\end{minipage}
+\end{flushright}
+
+\newpage
+
+\begin{center}
+\Large\bfseries ÍNDICE
+\end{center}
+\begingroup
+\let\clearpage\relax
+\renewcommand{\contentsname}{} % evita que salga "Índice" de nuevo
+\tableofcontents
+\endgroup
+
+
+\newpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+\include{components/introduccion/introduccion}
+
+% \include{components/fundamentosTeoricos/fundamentosTeoricos}
+
+\include{components/aplicacionPractica/aplicacionPractica}
+
+\begin{multicols}{2}
+\begingroup
+\small
+\printbibliography
+\endgroup
+\end{multicols}
+
+\end{document}

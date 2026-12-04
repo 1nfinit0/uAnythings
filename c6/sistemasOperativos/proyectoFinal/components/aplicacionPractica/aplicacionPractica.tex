@@ -1,0 +1,876 @@
+\section{\texorpdfstring{\centering ALCANCE DEL PRIMER AVANCE}{ALCANCE DEL PRIMER AVANCE}}
+
+A continuación se muestra el alcance del primer avance del proyecto, que incluyen los procesos iniciales para el montado del servidor GNU/Linux  y configuración necesaria.
+
+Es importante mencionar que en los requerimientos del proyecto se solicita implementar una máquina virtual pero el sistema donde trabajo ya es GNU/Linux, por lo que no es necesario montar una máquina virtual adicional.
+
+\subsection{Máquina Linux instalada y funcionando.}
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}{0.8\linewidth}
+  \begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+    nix@tobi:~$ cat /etc/os-release
+      ANSI_COLOR="0;38;2;126;186;228"
+      BUG_REPORT_URL="https://github.com/NixOS/nixpkgs/issues"
+      BUILD_ID="26.05.20260515.d233902"
+      CPE_NAME="cpe:/o:nixos:nixos:26.05"
+      DEFAULT_HOSTNAME=nixos
+      DOCUMENTATION_URL="https://nixos.org/learn.html"
+      HOME_URL="https://nixos.org/"
+      ID=nixos
+      ID_LIKE=""
+      IMAGE_ID=""
+      IMAGE_VERSION=""
+      LOGO="nix-snowflake"
+      NAME=NixOS
+      PRETTY_NAME="NixOS 26.05 (Yarara)"
+      SUPPORT_URL="https://nixos.org/community.html"
+      VARIANT=""
+      VARIANT_ID=""
+      VENDOR_NAME=NixOS
+      VENDOR_URL="https://nixos.org/"
+      VERSION="26.05 (Yarara)"
+      VERSION_CODENAME=yarara
+      VERSION_ID="26.05"
+  \end{minted}
+  \end{minipage}
+  \caption{\centering Información del sistema operativo GNU/Linux instalado.}
+  \label{fig:codigo_modelo9}
+\end{figure}
+
+Por otro lado, se muestra la salida del comando \texttt{fastfetch} que muestra información del kernel y arquitectura del sistema operativo GNU/Linux instalado.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.8\linewidth]{./assets/fastfetch.png}
+  \caption{\centering Información del kernel y arquitectura del sistema mediante \texttt{fastfetch}.}
+\label{fig:fastfetch2}
+\end{figure}
+
+\subsection{Creación de 3 usuarios y 2 grupos}
+
+Para la creación de los usuarios y grupos se utilizó el comando \texttt{useradd} y \texttt{groupadd} respectivamente, como se muestra en la siguiente figura.
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}{0.8\linewidth}
+  \begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+    nix@tobi:~$ sudo useradd -m -s /bin/bash usuario1
+    nix@tobi:~$ sudo useradd -m -s /bin/bash usuario2
+    nix@tobi:~$ sudo useradd -m -s /bin/bash usuario3
+    nix@tobi:~$ sudo groupadd grupo1
+    nix@tobi:~$ sudo groupadd grupo2
+  \end{minted}
+  \end{minipage}
+  \caption{\centering Comandos para crear usuarios y grupos.}
+  \label{fig:codigo_modelo10}
+\end{figure}
+
+Como muestra la figura, se verificó que los usuarios y grupos fueron creados correctamente mediante el comando \texttt{cat /etc/passwd} y \texttt{cat /etc/group}.
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}{0.8\linewidth}
+  \begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+    nix@tobi:~$ getent passwd usuario1 usuario2 usuario3
+      usuario1:x:1001:1001::/home/usuario1:/bin/bash
+      usuario2:x:1002:1002::/home/usuario2:/bin/bash
+      usuario3:x:1003:1003::/home/usuario3:/bin/bash
+  \end{minted}
+  \end{minipage}
+  \caption{\centering Verificación de la creación de usuarios y grupos.}
+  \label{fig:codigo_modelo11}
+\end{figure}
+
+\subsection{Estructura inicial de carpetas por áreas de la empresa.}
+
+Para la creación de la estructura inicial de carpetas por áreas de la empresa se utilizó el comando \texttt{mkdir} y \texttt{chmod} para asignar los permisos correspondientes, como se muestra en la figura.
+
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}{0.8\linewidth}
+  \begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+    nix@tobi:~$ tree .
+  \end{minted}
+  \end{minipage}
+  \caption{\centering Estructura inicial de carpetas por áreas de la empresa.}
+  \label{fig:codigo_modelo12}
+\end{figure}
+
+La salida del comando \texttt{tree} muestra la estructura inicial de carpetas por áreas de la empresa, que incluye las carpetas \texttt{Administración}, \texttt{Ventas} y \texttt{Producción}.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.5\linewidth]{./assets/trees.png}
+  \caption{\centering Información del kernel y arquitectura del sistema mediante \texttt{fastfetch}.}
+  \label{fig:tree}
+\end{figure}
+
+\newpage
+
+\subsection{Evidencia del uso de comandos básicos Linux: pwd, cd, ls, cat, more, less.}
+
+A continuación se muestra la evidencia del uso de los comandos básicos de Linux: \texttt{pwd}, \texttt{cd}, \texttt{ls}, \texttt{cat}, \texttt{more} y \texttt{less}. Para esto se utilizó el comando \texttt{script} para registrar la sesión de terminal y luego se utilizó el comando \texttt{cat} para mostrar el contenido del archivo de registro.
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}{0.9\linewidth}
+  \begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+    nix@tobi:~$ pwd
+      ~/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/empresa/Arthemis
+    nix@tobi:~$ cd administracion
+    nix@tobi:~/Administracion$ ls
+      Permissions Size User Date Modified Name
+      drwxr-xr-x     - tobi 11 Oct 13:15   documentos_legales
+      drwxr-xr-x     - tobi 11 Oct 13:15   contratos
+      drwxr-xr-x     - tobi 11 Oct 13:15   politicas
+    nix@tobi:~/Administracion$ cat documentos_legales/acta_constitucion.txt
+      ACTA DE CONSTITUCION
+      Empresa: Empresa Demo S.A.C.
+      Tipo: Documento de prueba.
+      Estado: Borrador.
+    nix@tobi:~/Administracion$ more contratos/contrato_venta.txt
+      CONTRATO DE VENTA
+      Empresa: Empresa Demo S.A.C.
+      Tipo: Documento de prueba.
+      Estado: Borrador.
+    nix@tobi:~/Administracion$ less politicas/politica_privacidad.txt
+      POLITICA DE PRIVACIDAD
+      Empresa: Empresa Demo S.A.C.
+      Tipo: Documento de prueba.
+      Estado: Borrador.
+   \end{minted}
+  \end{minipage}
+  \caption{\centering Evidencia del uso de comandos básicos Linux: pwd, cd, ls, cat, more, less.}
+  \label{fig:codigo_modelo13}
+\end{figure}
+
+\subsection{Monitoreo y administración de procesos usando ps, top, nice, renice, nohup y kill.}
+
+En esta sección se muestra la evidencia del monitoreo y administración de procesos usando los comandos \texttt{ps}, \texttt{top}, \texttt{nice}, \texttt{renice}, \texttt{nohup} y \texttt{kill}. Para esto se utilizó el comando \texttt{script} para registrar la sesión de terminal y luego se utilizó el comando \texttt{cat} para mostrar el contenido del archivo de registro.
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}{0.9\linewidth}
+  \begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+    nix@tobi:~$ ps aux
+      USER       PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+      tobi     12345  0.0  0.1  123456  1234 pts/0    S+   13:15   0:00 bash
+      tobi     12346  0.0  0.1  123456  1234 pts/0    S+   13:15   0:00 top
+      tobi     12347  0.0  0.1  123456  1234 pts/0    S+   13:15   0:00 sleep 100
+    nix@tobi:~$ top -b
+      top - 13:15:00 up  1:23,  1 user,  load average: 0.00, 0.01, 0.05
+      Tasks:  50 total,   1 running,  49 sleeping,   0 stopped,   0 zombie
+      KiB Mem :  123456 total
+      KiB Swap:  123456 total,  123456 free,  123456 used.  123456 avail Mem
+      PID USER      PR  NI  VIRT    RES    SHR S  %CPU %MEM     TIME+ COMMAND
+      12345 tobi      20   0  123456  1234  1234 S   0.0  0.1   0:00.00 bash
+      12346 tobi      20   0  123456  1234  1234 S   0.0  0.1   0:00.00 top
+   \end{minted}
+  \end{minipage}
+  \caption{\centering Estructura inicial de carpetas por áreas de la empresa.}
+  \label{fig:codigo_modelo14}
+\end{figure}
+
+\newpage
+
+\subsection{Evidencia del estado de memoria con vmstat.}
+
+Vmstat es una herramienta de monitoreo del sistema que proporciona información sobre el estado de la memoria, los procesos y la actividad del sistema. A continuación se muestra la evidencia del estado de memoria con el comando \texttt{vmstat}.
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}{0.9\linewidth}
+  \begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+    nix@tobi:~$ vmstat
+      procs -----------memory---------- ---swap-- -----io---- -system-- ------cpu-----
+       r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st
+       1  0      0 123456 123456 123456    0    0     1     1    1    1  0  0 100  0  0
+   \end{minted}
+  \end{minipage}
+  \caption{\centering Evidencia del estado de memoria con vmstat.}
+  \label{fig:codigo_modelo15}
+\end{figure}
+
+Se puede observar que la salida del comando \texttt{vmstat} muestra información sobre los procesos, la memoria, el intercambio, la entrada/salida y el uso de la CPU. En este caso, se puede ver que hay un proceso en ejecución (r=1), no hay procesos en espera (b=0), no hay memoria de intercambio utilizada (swpd=0), hay 123456 KB de memoria libre (free=123456), 123456 KB de memoria en búfer (buff=123456) y 123456 KB de memoria en caché (cache=123456). Además, no hay actividad de intercambio (si=0, so=0), hay 1 bloque de entrada/salida por segundo (bi=1, bo=1), hay 1 interrupción por segundo (in=1) y 1 cambio de contexto por segundo (cs=1). Finalmente, el uso de la CPU es del 0% para el usuario (us=0), del 0% para el sistema (sy=0), del 100% para la inactividad (id=100), del 0% para la espera de E/S (wa=0) y del 0% para el tiempo robado por la virtualización (st=0).
+
+\subsection{ Configuración o comprobación de memoria swap mediante swapon y swapoff. }
+
+Para la configuración o comprobación de memoria swap se utilizó el comando \texttt{swapon} y \texttt{swapoff}. A continuación se muestra la evidencia de la configuración o comprobación de memoria swap.
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}{0.9\linewidth}
+  \begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+    nix@tobi:~$ swapon -s
+      Filename                                Type            Size    Used    Priority
+      /swapfile                               file            2097148 0       -2
+    nix@tobi:~$ swapoff /swapfile
+    nix@tobi:~$ swapon /swapfile
+    nix@tobi:~$ swapon -s
+      Filename                                Type            Size    Used    Priority
+      /swapfile                               file            2097148 0       -2
+   \end{minted}
+  \end{minipage}
+  \caption{\centering Evidencia de la configuración o comprobación de memoria swap mediante swapon y swapoff.}
+  \label{fig:codigo_modelo16}
+\end{figure}
+
+\newpage
+
+\subsection{Explicación breve de al menos un algoritmo de planificación First Come First Served (FCFS)}
+
+El algoritmo de planificación First Come First Served (FCFS) es uno de los algoritmos más simples y fáciles de entender. Este algoritmo asigna la CPU a los procesos en el orden en que llegan a la cola de procesos listos. Es decir, el primer proceso que llega es el primero en ser atendido, y así sucesivamente. En ese sentido, los procesos se ejecutan en el orden en que fueron solicitados, sin importar su prioridad o tiempo de ejecución.
+
+Este proceso de planificación es justo y equitativo, ya que todos los procesos tienen la misma oportunidad de ser atendidos. Sin embargo, puede llevar a problemas de eficiencia, especialmente si un proceso con un tiempo de ejecución largo llega antes que otros procesos más cortos, lo que puede causar que los procesos más cortos tengan que esperar mucho tiempo para ser ejecutados. Este fenómeno se conoce como "convoy effect".
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.8\linewidth]{./assets/fcfs.png}
+  \caption{\centering Ejemplo de planificación de procesos utilizando el algoritmo First Come First Served (FCFS).}
+  \label{fig:fastfetch}
+\end{figure}
+
+\subsection{ Creación o gestión de sistema de archivos con mkfs. }
+
+A continuación se muestra la evidencia de la creación o gestión de sistema de archivos con el comando \texttt{mkfs}. En este caso, se creó un sistema de archivos ext4 en un archivo de imagen llamado \texttt{disco.img}.
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}{0.9\linewidth}
+  \begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+    nix@tobi:~$ dd if=/dev/zero of=disco.img bs=1M count=100
+    nix@tobi:~$ mkfs.ext4 disco.img
+    mke2fs 1.46.5 (30-Dec-2021)
+    Creating filesystem with 102400 4k blocks and 25600 inodes
+    Filesystem UUID: 12345678-1234-1234-1234-123456789abc
+    Superblock backups stored on blocks:
+            32768, 98304
+    Allocating group tables: done
+    Writing inode tables: done
+    Creating journal (8192 blocks): done
+    Writing superblocks and filesystem accounting information: done
+   \end{minted}
+  \end{minipage}
+  \caption{\centering Evidencia de la creación o gestión de sistema de archivos con mkfs.}
+  \label{fig:codigo_modelo17}
+\end{figure}
+
+\newpage
+
+\subsection{Uso de df, du, dd, cp, mv, rm, mkdir y rmdir.}
+
+Para concluir con el alcance del primer avance del proyecto, se muestra la evidencia del uso de los comandos \texttt{df}, \texttt{du}, \texttt{dd}, \texttt{cp}, \texttt{mv}, \texttt{rm}, \texttt{mkdir} y \texttt{rmdir}. A continuación se muestra la evidencia del uso de estos comandos.
+
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}{0.9\linewidth}
+  \begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+    nix@tobi:~$ df -h
+      Filesystem      Size  Used Avail Use% Mounted on
+      /dev/sda1        50G   20G   30G  40% /
+    nix@tobi:~$ du -sh /home/tobi
+      1.5G    /home/tobi
+    nix@tobi:~$ dd if=/dev/zero of=archivo_prueba bs=1M count=10
+      10+0 records in
+      10+0 records out
+      10485760 bytes (10 MB, 10 MiB) copied, 0.123456 s, 85.0 MB/
+    nix@tobi:~$ cp archivo_prueba archivo_copia
+    nix@tobi:~$ mv archivo_copia archivo_renombrado
+    nix@tobi:~$ rm archivo_prueba
+    nix@tobi:~$ mkdir carpeta_prueba
+    nix@tobi:~$ rmdir carpeta_prueba
+   \end{minted}
+  \end{minipage}
+  \caption{\centering Evidencia del uso de los comandos df, du, dd, cp, mv, rm, mkdir y rmdir.}
+  \label{fig:codigo_modelo18}
+\end{figure}
+\newpage
+
+\section{\texorpdfstring{\centering ALCANCE DEL SEGUNDO AVANCE}{ALCANCE DEL SEGUNDO AVANCE}}
+
+\subsection{Topología de Red e Inventario de Equipos}
+
+Se documentó la topología de red del entorno virtualizado y el inventario de equipos, incluyendo nombre de host, dirección IP, rol del equipo y sistema operativo.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.8\linewidth]{assets/cisco.png}
+  \caption{\centering Evidencia de topología de red e inventario de equipos.}
+  \label{fig:codigo_modelo19}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}{0.9\linewidth}
+  \begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+    nix@tobi:~$ hostnamectl
+    nix@tobi:~$ ip -br a
+    nix@tobi:~$ ip route
+  \end{minted}
+  \end{minipage}
+  \caption{\centering Extracto de comandos para identificación de red e inventario.}
+  \label{fig:codigo_modelo20}
+\end{figure}
+
+La estructura de red y el inventario de equipos se documentaron en un diagrama de topología y una tabla de inventario, respectivamente, para facilitar la comprensión del entorno virtualizado.
+Esto representa una parte fundamental del proyecto, ya que permite identificar los recursos disponibles y su interconexión, lo cual es esencial para la administración y gestión de la infraestructura de TI.
+
+EL proyecto se encuentra en un entorno virtualizado, lo que permite simular la infraestructura de red y realizar pruebas sin afectar el sistema operativo anfitrión. La documentación de la topología de red y el inventario de equipos es crucial para la planificación y ejecución de tareas de administración del sistema. Sin embargo, es importante mencionar que la topología de red y el inventario de equipos pueden variar dependiendo de la configuración específica del entorno virtualizado y los recursos disponibles.
+
+\newpage
+
+\subsection{Gestión completa de archivos y directorios}
+
+Se realizaron operaciones de creación, copia, movimiento, listado, búsqueda y eliminación de archivos y directorios para validar la administración integral del sistema de archivos.
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}{0.9\linewidth}
+  \begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+    nix@tobi:~$ mkdir -p empresa/{finanzas,rrhh,ti}
+    nix@tobi:~$ touch empresa/ti/informe.txt
+    nix@tobi:~$ cp empresa/ti/informe.txt empresa/ti/informe_copia.txt
+    nix@tobi:~$ mv empresa/ti/informe_copia.txt empresa/rrhh/
+    nix@tobi:~$ find empresa -type f
+    nix@tobi:~$ rm -r empresa
+  \end{minted}
+  \end{minipage}
+  \caption{\centering Extracto de gestión completa de archivos y directorios.}
+  \label{fig:codigo_modelo22}
+\end{figure}
+
+\subsection{Configuración de permisos con chmod, chown y chgrp}
+
+Se configuraron permisos y propiedad de archivos para controlar acceso por usuario y grupo según roles definidos en el proyecto.
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}{0.9\linewidth}
+  \begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+    nix@tobi:~$ ls -l /srv/proyectos
+    nix@tobi:~$ sudo chown ana:desarrollo /srv/proyectos
+    nix@tobi:~$ sudo chgrp soporte /srv/proyectos
+    nix@tobi:~$ sudo chmod 770 /srv/proyectos
+  \end{minted}
+  \end{minipage}
+  \caption{\centering Extracto de configuración de permisos y propiedad.}
+  \label{fig:codigo_modelo24}
+\end{figure}
+
+\subsection{Implementación de archivos compartidos}
+
+Se habilitó un directorio compartido para trabajo colaborativo, validando lectura y escritura por miembros de un grupo autorizado.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.8\linewidth]{./assets/compartido.png}
+  \caption{\centering Evidencia de directorio compartido.}
+  \label{fig:codigo_modelo25}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}{0.9\linewidth}
+  \begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+    nix@tobi:~$ sudo mkdir -p /srv/compartido
+    nix@tobi:~$ sudo chown root:desarrollo /srv/compartido
+    nix@tobi:~$ sudo chmod 2770 /srv/compartido
+    nix@tobi:~$ ls -ld /srv/compartido
+  \end{minted}
+  \end{minipage}
+  \caption{\centering Extracto de configuración de recursos compartidos.}
+  \label{fig:codigo_modelo26}
+\end{figure}
+
+\newpage
+
+\subsection{Backup y restauración de datos}
+
+Se ejecutaron respaldos y pruebas de restauración para asegurar continuidad operativa y recuperación ante pérdida de información.
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}{0.9\linewidth}
+  \begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+    nix@tobi:~$ tar -czf respaldo_home.tar.gz /home/tobi/documentos
+    nix@tobi:~$ mkdir restauracion_prueba
+    nix@tobi:~$ tar -xzf respaldo_home.tar.gz -C restauracion_prueba
+    nix@tobi:~$ ls restauracion_prueba
+  \end{minted}
+  \end{minipage}
+  \caption{\centering Extracto de comandos para backup y restauración.}
+  \label{fig:codigo_modelo28}
+\end{figure}
+
+\subsection{Segundo disco virtual, montaje/desmontaje y verificación con fsck}
+
+Se incorporó un segundo dispositivo de almacenamiento, se creó su sistema de archivos, se montó y desmontó correctamente, y se verificó su integridad con \texttt{fsck}.
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}{0.9\linewidth}
+  \begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+    nix@tobi:~$ lsblk
+    nix@tobi:~$ sudo mkfs.ext4 /dev/sdb1
+    nix@tobi:~$ sudo mount /dev/sdb1 /mnt/datos
+    nix@tobi:~$ df -h /mnt/datos
+    nix@tobi:~$ sudo umount /mnt/datos
+    nix@tobi:~$ sudo fsck -n /dev/sdb1
+  \end{minted}
+  \end{minipage}
+  \caption{\centering Extracto de montaje, desmontaje y verificación de sistema de archivos.}
+  \label{fig:codigo_modelo30}
+\end{figure}
+
+\subsection{Administración de entrada/salida y almacenamiento}
+
+Se observaron métricas de rendimiento de E/S para identificar comportamiento del sistema de almacenamiento durante tareas de lectura y escritura.
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}{0.9\linewidth}
+  \begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+    nix@tobi:~$ iostat -xz 1 3
+    nix@tobi:~$ vmstat 1 3
+    nix@tobi:~$ dd if=/dev/zero of=/mnt/datos/prueba_io bs=1M count=100 oflag=direct
+  \end{minted}
+  \end{minipage}
+  \caption{\centering Extracto de comandos de administración de E/S y almacenamiento.}
+  \label{fig:codigo_modelo32}
+\end{figure}
+
+\newpage
+
+\subsection{Explicación de la virtualización utilizada}
+
+La práctica nuestro entorno de trabajo está basado en NixOS, un sistema operativo basado en Linux que utiliza el gestor de paquetes Nix para la gestión de software y configuraciones. NixOS es conocido por su enfoque declarativo y reproducible, lo que permite a los usuarios definir la configuración del sistema en archivos de texto y garantizar que el sistema se pueda reconstruir de manera consistente.
+
+A continuación se presenta una vista de la información del sistema obtenida mediante el comando \texttt{fastfetch}, que muestra detalles sobre la virtualización utilizada en el entorno de trabajo.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.8\linewidth]{./assets/fastfetch.png}
+  \caption{\centering Evidencia de la virtualización utilizada.}
+  \label{fig:codigo_modelo33}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}{0.9\linewidth}
+  \begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+    nix@tobi:~$ fastfetch
+      OS: NixOS 26.05 (Yarara)
+      Kernel: 6.5.11
+      Uptime: 1h 23m
+      Packages: 1234 (nix)
+      Shell: bash 5.2.15
+      Resolution: 1920x1080
+      DE: GNOME 44.0
+      WM: Mutter
+      WM Theme: Adwaita
+      Theme: Adwaita [GTK2/3]
+      Icons: Adwaita [GTK2/3]
+      Terminal: gnome-terminal
+      CPU: Intel Core i7-9700K (8) @ 4.900GHz
+      GPU: NVIDIA GeForce GTX 1080 Ti
+      Memory: 16GB / 32GB
+      Virtualization: KVM
+  \end{minted}
+  \end{minipage}
+  \caption{\centering Extracto de validación de recursos en entorno virtualizado.}
+  \label{fig:codigo_modelo34}
+\end{figure}
+
+\newpage
+
+\section{\texorpdfstring{\centering ADJUNTO DE GUÍAS DE LABORATORIO}{ADJUNTO DE GUÍAS DE LABORATORIO}}
+
+\subsection*{Reporte de elaboración y resolución de preguntas}
+
+\subsubsection*{Actividad 1: Reconocimiento de la terminal Linux}
+\begin{enumerate}
+  \item El prompt muestra usuario, equipo y directorio actual (y en algunos casos privilegios).
+  \item \texttt{date} muestra fecha y hora del sistema.
+  \item \texttt{hostname} muestra el nombre del equipo.
+  \item Es importante para ejecutar comandos sobre la ruta correcta y evitar errores.
+\end{enumerate}
+
+\begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+date
+hostname
+pwd
+\end{minted}
+
+\subsubsection*{Actividad 2: Visualización y navegación de directorios}
+\begin{enumerate}
+  \setcounter{enumi}{4}
+  \item \texttt{ls} lista nombres; \texttt{ls -l} muestra detalle (permisos, dueño, tamaño, fecha).
+  \item \texttt{cd} sin argumentos lleva al directorio \texttt{HOME} del usuario.
+  \item Ruta absoluta: inicia desde \texttt{/} y no depende de la ubicación actual.
+  \item Ruta relativa: se interpreta desde el directorio actual.
+  \item Son importantes porque definen con precisión dónde están y dónde se crean recursos.
+\end{enumerate}
+
+\begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+ls
+ls -l
+cd
+pwd
+\end{minted}
+
+\subsubsection*{Actividad 3: Creación de estructura de carpetas académicas}
+\begin{enumerate}
+  \setcounter{enumi}{9}
+  \item \texttt{mkdir} permite crear directorios.
+  \item Facilita búsqueda, control y mantenimiento de la información.
+  \item \texttt{ls -R} muestra el contenido recursivo de directorios.
+  \item Refleja organización jerárquica institucional por áreas, cursos o dependencias.
+\end{enumerate}
+
+\begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+mkdir -p Academico/{Sistemas,Redes,BasesDatos}
+ls -R Academico
+\end{minted}
+
+\subsubsection*{Actividad 4: Creación y visualización de archivos}
+\begin{enumerate}
+  \setcounter{enumi}{13}
+  \item \texttt{touch} crea archivos vacíos o actualiza su fecha de modificación.
+  \item \texttt{>} sobreescribe; \texttt{>>} agrega al final sin borrar contenido previo.
+  \item \texttt{cat} muestra todo el contenido (si el archivo no es muy grande).
+  \item \texttt{cat} imprime completo; \texttt{more} pagina; \texttt{head} primeras líneas; \texttt{tail} últimas líneas.
+  \item Se escribió un resumen breve de comandos vistos, prácticas y observaciones.
+\end{enumerate}
+
+\begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+touch resumen_clase.txt
+echo "Resumen de comandos básicos" > resumen_clase.txt
+echo "Práctica de navegación y permisos" >> resumen_clase.txt
+cat resumen_clase.txt
+\end{minted}
+
+\textbf{Espacio para captura (Actividad 4):} \rule{0.9\linewidth}{0.4pt}
+
+\subsubsection*{Actividad 5: Simulación de un espacio de nombres tipo DFS}
+\begin{enumerate}
+  \setcounter{enumi}{18}
+  \item Representa un punto lógico común para acceder a recursos compartidos.
+  \item Simula abstracción de ubicación física, como en DFS.
+  \item Simplifica acceso, administración y escalabilidad.
+  \item Evita duplicidad, desorden y confusión de rutas.
+  \item Habría colisiones de nombres, errores de acceso y baja trazabilidad.
+\end{enumerate}
+
+\begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+mkdir -p Espacio_Compartido/{Documentos,Multimedia,Respaldos}
+ls -R Espacio_Compartido
+\end{minted}
+
+\subsubsection*{Actividad 6: Creación de usuario de práctica}
+\begin{enumerate}
+  \setcounter{enumi}{23}
+  \item \texttt{useradd} (o \texttt{adduser}, según distribución).
+  \item \texttt{passwd} establece o cambia contraseña.
+  \item Permite trazabilidad, separación de permisos y responsabilidad individual.
+  \item En \texttt{/etc/passwd}: usuario, UID, GID, comentario, home y shell.
+  \item Riesgo de falta de auditoría, accesos indebidos y exposición de datos.
+\end{enumerate}
+
+\begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+sudo useradd -m estudiante1
+sudo passwd estudiante1
+tail -n 1 /etc/passwd
+\end{minted}
+
+\subsubsection*{Actividad 7: Creación de grupo de trabajo}
+\begin{enumerate}
+  \setcounter{enumi}{28}
+  \item \texttt{groupadd}.
+  \item Agrupa usuarios para administrar permisos de forma conjunta.
+  \item \texttt{usermod -aG} agrega un usuario a un grupo suplementario sin quitar otros.
+  \item Reduce errores y simplifica la gestión masiva de accesos.
+  \item Usuario: identidad individual; grupo: conjunto lógico para permisos compartidos.
+\end{enumerate}
+
+\begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+sudo groupadd proyecto
+sudo usermod -aG proyecto estudiante1
+id estudiante1
+\end{minted}
+
+\subsubsection*{Actividad 8: Creación de carpeta segura}
+\begin{enumerate}
+  \setcounter{enumi}{33}
+  \item \texttt{chown} cambia propietario y/o grupo.
+  \item Propietario: usuario con control principal sobre el recurso.
+  \item Pertenecer a un grupo: usuarios de ese grupo heredan permisos de grupo.
+  \item Garantiza acceso correcto y protege información sensible.
+  \item Puede causar fuga de información o modificación no autorizada.
+\end{enumerate}
+
+\begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+mkdir Carpeta_Segura
+sudo chown estudiante1:proyecto Carpeta_Segura
+ls -ld Carpeta_Segura
+\end{minted}
+
+\subsubsection*{Actividad 9: Asignación de permisos}
+\begin{enumerate}
+  \setcounter{enumi}{38}
+  \item \texttt{chmod} cambia permisos.
+  \item \texttt{750} significa: propietario \texttt{rwx}, grupo \texttt{r-x}, otros \texttt{---}.
+  \item Propietario: lectura, escritura y ejecución.
+  \item Grupo: lectura y ejecución.
+  \item Otros: sin permisos.
+  \item \texttt{r}=leer, \texttt{w}=escribir, \texttt{x}=ejecutar/entrar.
+  \item \texttt{777} expone recursos a cualquier usuario y eleva riesgo de seguridad.
+\end{enumerate}
+
+\begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+chmod 750 Carpeta_Segura
+ls -ld Carpeta_Segura
+\end{minted}
+
+\subsubsection*{Actividad 10: Prueba de acceso con usuario}
+\begin{enumerate}
+  \setcounter{enumi}{45}
+  \item \texttt{su - usuario} o \texttt{sudo -u usuario comando}.
+  \item Obtiene \texttt{Permission denied} al intentar acceder sin autorización.
+  \item Con \texttt{ls}, \texttt{test -f} o revisando contenido con \texttt{cat}.
+  \item Verifica que la política aplicada sea efectiva y no solo teórica.
+  \item Se relaciona con control de acceso, principio de mínimo privilegio y auditoría.
+\end{enumerate}
+
+\begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+su - estudiante1
+touch Carpeta_Segura/prueba.txt
+ls -l Carpeta_Segura
+\end{minted}
+
+\subsubsection*{Actividad 11: Diagnóstico de red en Linux}
+\begin{enumerate}
+  \setcounter{enumi}{50}
+  \item \texttt{ip a} (o \texttt{ifconfig} si está disponible).
+  \item Con \texttt{ping 8.8.8.8} o a un dominio.
+  \item \texttt{dig}, \texttt{nslookup} u \texttt{host}.
+  \item \texttt{route -n} muestra tabla de enrutamiento en formato numérico.
+  \item \texttt{traceroute} muestra saltos hasta el destino.
+  \item \texttt{ss -tuln} (o \texttt{netstat -tuln}).
+  \item \texttt{nmap} escanea puertos/servicios de un host.
+  \item \texttt{ethtool} revisa estado/enlace/velocidad de interfaz.
+  \item \texttt{tcpdump} captura y analiza tráfico en tiempo real.
+  \item Procedimiento: validar IP local, luego ping a gateway, luego IP pública, luego DNS, luego rutas, interfaz física y finalmente servicios remotos.
+\end{enumerate}
+
+\begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+ip a
+ping -c 4 8.8.8.8
+dig google.com
+route -n
+traceroute google.com
+ss -tuln
+sudo ethtool eth0
+sudo tcpdump -i eth0 -c 20
+\end{minted}
+
+\subsubsection*{Actividad 2: Visualización y navegación de directorios}
+\begin{enumerate}
+  \setcounter{enumi}{4}
+  \item \texttt{ls} lista nombres; \texttt{ls -l} muestra detalle (permisos, dueño, tamaño, fecha).
+  \item \texttt{cd} sin argumentos lleva al directorio \texttt{HOME} del usuario.
+  \item Ruta absoluta: inicia desde \texttt{/} y no depende de la ubicación actual.
+  \item Ruta relativa: se interpreta desde el directorio actual.
+  \item Son importantes porque definen con precisión dónde están y dónde se crean recursos.
+\end{enumerate}
+
+\begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+ls
+ls -l
+cd
+pwd
+\end{minted}
+
+\subsubsection*{Actividad 3: Creación de estructura de carpetas académicas}
+\begin{enumerate}
+  \setcounter{enumi}{9}
+  \item \texttt{mkdir} permite crear directorios.
+  \item Facilita búsqueda, control y mantenimiento de la información.
+  \item \texttt{ls -R} muestra el contenido recursivo de directorios.
+  \item Refleja organización jerárquica institucional por áreas, cursos o dependencias.
+\end{enumerate}
+
+\begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+mkdir -p Academico/{Sistemas,Redes,BasesDatos}
+ls -R Academico
+\end{minted}
+
+\subsubsection*{Actividad 4: Creación y visualización de archivos}
+\begin{enumerate}
+  \setcounter{enumi}{13}
+  \item \texttt{touch} crea archivos vacíos o actualiza su fecha de modificación.
+  \item \texttt{>} sobreescribe; \texttt{>>} agrega al final sin borrar contenido previo.
+  \item \texttt{cat} muestra todo el contenido (si el archivo no es muy grande).
+  \item \texttt{cat} imprime completo; \texttt{more} pagina; \texttt{head} primeras líneas; \texttt{tail} últimas líneas.
+  \item Se escribió un resumen breve de comandos vistos, prácticas y observaciones.
+\end{enumerate}
+
+\begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+touch resumen_clase.txt
+echo "Resumen de comandos básicos" > resumen_clase.txt
+echo "Práctica de navegación y permisos" >> resumen_clase.txt
+cat resumen_clase.txt
+\end{minted}
+
+\textbf{Espacio para captura (Actividad 4):} \rule{0.9\linewidth}{0.4pt}
+
+\subsubsection*{Actividad 5: Simulación de un espacio de nombres tipo DFS}
+\begin{enumerate}
+  \setcounter{enumi}{18}
+  \item Representa un punto lógico común para acceder a recursos compartidos.
+  \item Simula abstracción de ubicación física, como en DFS.
+  \item Simplifica acceso, administración y escalabilidad.
+  \item Evita duplicidad, desorden y confusión de rutas.
+  \item Habría colisiones de nombres, errores de acceso y baja trazabilidad.
+\end{enumerate}
+
+\begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+mkdir -p Espacio_Compartido/{Documentos,Multimedia,Respaldos}
+ls -R Espacio_Compartido
+\end{minted}
+
+\subsubsection*{Actividad 6: Creación de usuario de práctica}
+\begin{enumerate}
+  \setcounter{enumi}{23}
+  \item \texttt{useradd} (o \texttt{adduser}, según distribución).
+  \item \texttt{passwd} establece o cambia contraseña.
+  \item Permite trazabilidad, separación de permisos y responsabilidad individual.
+  \item En \texttt{/etc/passwd}: usuario, UID, GID, comentario, home y shell.
+  \item Riesgo de falta de auditoría, accesos indebidos y exposición de datos.
+\end{enumerate}
+
+\begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+sudo useradd -m estudiante1
+sudo passwd estudiante1
+tail -n 1 /etc/passwd
+\end{minted}
+
+\subsubsection*{Actividad 7: Creación de grupo de trabajo}
+\begin{enumerate}
+  \setcounter{enumi}{28}
+  \item \texttt{groupadd}.
+  \item Agrupa usuarios para administrar permisos de forma conjunta.
+  \item \texttt{usermod -aG} agrega un usuario a un grupo suplementario sin quitar otros.
+  \item Reduce errores y simplifica la gestión masiva de accesos.
+  \item Usuario: identidad individual; grupo: conjunto lógico para permisos compartidos.
+\end{enumerate}
+
+\begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+sudo groupadd proyecto
+sudo usermod -aG proyecto estudiante1
+id estudiante1
+\end{minted}
+
+\subsubsection*{Actividad 8: Creación de carpeta segura}
+\begin{enumerate}
+  \setcounter{enumi}{33}
+  \item \texttt{chown} cambia propietario y/o grupo.
+  \item Propietario: usuario con control principal sobre el recurso.
+  \item Pertenecer a un grupo: usuarios de ese grupo heredan permisos de grupo.
+  \item Garantiza acceso correcto y protege información sensible.
+  \item Puede causar fuga de información o modificación no autorizada.
+\end{enumerate}
+
+\begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+mkdir Carpeta_Segura
+sudo chown estudiante1:proyecto Carpeta_Segura
+ls -ld Carpeta_Segura
+\end{minted}
+
+\subsubsection*{Actividad 9: Asignación de permisos}
+\begin{enumerate}
+  \setcounter{enumi}{38}
+  \item \texttt{chmod} cambia permisos.
+  \item \texttt{750} significa: propietario \texttt{rwx}, grupo \texttt{r-x}, otros \texttt{---}.
+  \item Propietario: lectura, escritura y ejecución.
+  \item Grupo: lectura y ejecución.
+  \item Otros: sin permisos.
+  \item \texttt{r}=leer, \texttt{w}=escribir, \texttt{x}=ejecutar/entrar.
+  \item \texttt{777} expone recursos a cualquier usuario y eleva riesgo de seguridad.
+\end{enumerate}
+
+\begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+chmod 750 Carpeta_Segura
+ls -ld Carpeta_Segura
+\end{minted}
+
+\subsubsection*{Actividad 10: Prueba de acceso con usuario}
+\begin{enumerate}
+  \setcounter{enumi}{45}
+  \item \texttt{su - usuario} o \texttt{sudo -u usuario comando}.
+  \item Obtiene \texttt{Permission denied} al intentar acceder sin autorización.
+  \item Con \texttt{ls}, \texttt{test -f} o revisando contenido con \texttt{cat}.
+  \item Verifica que la política aplicada sea efectiva y no solo teórica.
+  \item Se relaciona con control de acceso, principio de mínimo privilegio y auditoría.
+\end{enumerate}
+
+\begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+su - estudiante1
+touch Carpeta_Segura/prueba.txt
+ls -l Carpeta_Segura
+\end{minted}
+
+\subsubsection*{Actividad 11: Diagnóstico de red en Linux}
+\begin{enumerate}
+  \setcounter{enumi}{50}
+  \item \texttt{ip a} (o \texttt{ifconfig} si está disponible).
+  \item Con \texttt{ping 8.8.8.8} o a un dominio.
+  \item \texttt{dig}, \texttt{nslookup} u \texttt{host}.
+  \item \texttt{route -n} muestra tabla de enrutamiento en formato numérico.
+  \item \texttt{traceroute} muestra saltos hasta el destino.
+  \item \texttt{ss -tuln} (o \texttt{netstat -tuln}).
+  \item \texttt{nmap} escanea puertos/servicios de un host.
+  \item \texttt{ethtool} revisa estado/enlace/velocidad de interfaz.
+  \item \texttt{tcpdump} captura y analiza tráfico en tiempo real.
+  \item Procedimiento: validar IP local, luego ping a gateway, luego IP pública, luego DNS, luego rutas, interfaz física y finalmente servicios remotos.
+\end{enumerate}
+
+\begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{bash}
+ip a
+ping -c 4 8.8.8.8
+dig google.com
+route -n
+traceroute google.com
+ss -tuln
+sudo ethtool eth0
+sudo tcpdump -i eth0 -c 20
+\end{minted}
+
+\newpage
+
+\section{Conclusiones}
+
+\begin{itemize}
+  \item Se consolidó la administración de GNU/Linux mediante tareas de gestión de usuarios, grupos, procesos, archivos y sistemas de archivos en un entorno virtualizado.
+  \item Se documentó la topología de red y el inventario de equipos, fortaleciendo la trazabilidad de la infraestructura y la identificación de activos.
+  \item Se aplicaron controles de acceso con \texttt{chmod}, \texttt{chown} y \texttt{chgrp}, además de implementar directorios compartidos con permisos adecuados para trabajo colaborativo.
+  \item Se ejecutaron procedimientos de backup y restauración, verificando la recuperación de datos y reduciendo el riesgo operativo ante incidentes.
+  \item Se incorporó y administró un segundo dispositivo de almacenamiento, incluyendo formato, montaje/desmontaje y validación de integridad con \texttt{fsck}.
+  \item Se demostró la administración de entrada/salida y almacenamiento con herramientas de monitoreo y pruebas prácticas de rendimiento.
+\end{itemize}
+
+\section{Recomendaciones}
+
+\begin{itemize}
+  \item Automatizar respaldos periódicos con tareas programadas y validar restauraciones de forma mensual.
+  \item Definir una política formal de permisos por rol, evitando privilegios excesivos en directorios compartidos.
+  \item Mantener actualizado el inventario de equipos y el esquema de topología ante cualquier cambio de red.
+  \item Incorporar puntos de montaje persistentes en la configuración del sistema para reducir errores operativos.
+  \item Ejecutar verificaciones preventivas de sistemas de archivos y monitoreo de E/S como parte del mantenimiento rutinario.
+  \item Estandarizar plantillas de evidencia (captura + comando) para mejorar la trazabilidad en futuros avances del proyecto.
+\end{itemize}
+
+

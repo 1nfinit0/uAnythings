@@ -1,0 +1,4 @@
+FACTURA DE PRUEBA
+Codigo: FAC-001
+Concepto: Servicio informatico.
+Importe ficticio: S/ 500.00

@@ -1,0 +1,10 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+ip\PYG{+w}{ }a
+ping\PYG{+w}{ }\PYGZhy{}c\PYG{+w}{ }\PYG{l+m}{4}\PYG{+w}{ }\PYG{l+m}{8}.8.8.8
+dig\PYG{+w}{ }google.com
+route\PYG{+w}{ }\PYGZhy{}n
+traceroute\PYG{+w}{ }google.com
+ss\PYG{+w}{ }\PYGZhy{}tuln
+sudo\PYG{+w}{ }ethtool\PYG{+w}{ }eth0
+sudo\PYG{+w}{ }tcpdump\PYG{+w}{ }\PYGZhy{}i\PYG{+w}{ }eth0\PYG{+w}{ }\PYGZhy{}c\PYG{+w}{ }\PYG{l+m}{20}
+\end{MintedVerbatim}

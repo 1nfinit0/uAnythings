@@ -1,0 +1,6 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }getent\PYG{+w}{ }passwd\PYG{+w}{ }usuario1\PYG{+w}{ }usuario2\PYG{+w}{ }usuario3
+\PYG{+w}{      }usuario1:x:1001:1001::/home/usuario1:/bin/bash
+\PYG{+w}{      }usuario2:x:1002:1002::/home/usuario2:/bin/bash
+\PYG{+w}{      }usuario3:x:1003:1003::/home/usuario3:/bin/bash
+\end{MintedVerbatim}

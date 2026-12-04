@@ -1,0 +1,5 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+sudo\PYG{+w}{ }groupadd\PYG{+w}{ }proyecto
+sudo\PYG{+w}{ }usermod\PYG{+w}{ }\PYGZhy{}aG\PYG{+w}{ }proyecto\PYG{+w}{ }estudiante1
+id\PYG{+w}{ }estudiante1
+\end{MintedVerbatim}

@@ -1,0 +1,6 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }ls\PYG{+w}{ }\PYGZhy{}l\PYG{+w}{ }/srv/proyectos
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }sudo\PYG{+w}{ }chown\PYG{+w}{ }ana:desarrollo\PYG{+w}{ }/srv/proyectos
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }sudo\PYG{+w}{ }chgrp\PYG{+w}{ }soporte\PYG{+w}{ }/srv/proyectos
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }sudo\PYG{+w}{ }chmod\PYG{+w}{ }\PYG{l+m}{770}\PYG{+w}{ }/srv/proyectos
+\end{MintedVerbatim}

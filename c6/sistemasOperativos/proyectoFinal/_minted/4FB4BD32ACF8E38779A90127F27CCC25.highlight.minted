@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }dd\PYG{+w}{ }\PYG{k}{if}\PYG{o}{=}/dev/zero\PYG{+w}{ }\PYG{n+nv}{of}\PYG{o}{=}disco.img\PYG{+w}{ }\PYG{n+nv}{bs}\PYG{o}{=}1M\PYG{+w}{ }\PYG{n+nv}{count}\PYG{o}{=}\PYG{l+m}{100}
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }mkfs.ext4\PYG{+w}{ }disco.img
+\PYG{+w}{    }mke2fs\PYG{+w}{ }\PYG{l+m}{1}.46.5\PYG{+w}{ }\PYG{o}{(}\PYG{l+m}{30}\PYGZhy{}Dec\PYGZhy{}2021\PYG{o}{)}
+\PYG{+w}{    }Creating\PYG{+w}{ }filesystem\PYG{+w}{ }with\PYG{+w}{ }\PYG{l+m}{102400}\PYG{+w}{ }4k\PYG{+w}{ }blocks\PYG{+w}{ }and\PYG{+w}{ }\PYG{l+m}{25600}\PYG{+w}{ }inodes
+\PYG{+w}{    }Filesystem\PYG{+w}{ }UUID:\PYG{+w}{ }\PYG{l+m}{12345678}\PYGZhy{}1234\PYGZhy{}1234\PYGZhy{}1234\PYGZhy{}123456789abc
+\PYG{+w}{    }Superblock\PYG{+w}{ }backups\PYG{+w}{ }stored\PYG{+w}{ }on\PYG{+w}{ }blocks:
+\PYG{+w}{            }\PYG{l+m}{32768},\PYG{+w}{ }\PYG{l+m}{98304}
+\PYG{+w}{    }Allocating\PYG{+w}{ }group\PYG{+w}{ }tables:\PYG{+w}{ }\PYG{k}{done}
+\PYG{+w}{    }Writing\PYG{+w}{ }inode\PYG{+w}{ }tables:\PYG{+w}{ }\PYG{k}{done}
+\PYG{+w}{    }Creating\PYG{+w}{ }journal\PYG{+w}{ }\PYG{o}{(}\PYG{l+m}{8192}\PYG{+w}{ }blocks\PYG{o}{)}:\PYG{+w}{ }\PYG{k}{done}
+\PYG{+w}{    }Writing\PYG{+w}{ }superblocks\PYG{+w}{ }and\PYG{+w}{ }filesystem\PYG{+w}{ }accounting\PYG{+w}{ }information:\PYG{+w}{ }\PYG{k}{done}
+\end{MintedVerbatim}

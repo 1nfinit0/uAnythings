@@ -1,0 +1,17 @@
+[0] Config.pm:324> INFO - This is Biber 2.21 (beta)
+[0] Config.pm:327> INFO - Logfile is 'name.blg'
+[86] biber:342> INFO - === Fri Dec  4, 2026, 12:16:04
+[110] Biber.pm:421> INFO - Reading 'name.bcf'
+[221] Biber.pm:1002> INFO - Found 1 citekeys in bib section 0
+[249] Biber.pm:4487> INFO - Processing section 0
+[261] Biber.pm:4678> INFO - Looking for bibtex file 'export.bib' for section 0
+[262] bibtex.pm:1713> INFO - LaTeX decoding ...
+[265] bibtex.pm:1519> INFO - Found BibTeX data source 'export.bib'
+[316] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[317] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[317] Biber.pm:4307> INFO - Sorting list 'apa/apasortcite//global/global/global' of type 'entry' with template 'apa' and locale 'es-ES'
+[329] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[329] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[329] Biber.pm:4307> INFO - Sorting list 'apa/global//global/global/global' of type 'entry' with template 'apa' and locale 'es-ES'
+[332] bbl.pm:676> INFO - Writing 'name.bbl' with encoding 'UTF-8'
+[333] bbl.pm:779> INFO - Output to name.bbl

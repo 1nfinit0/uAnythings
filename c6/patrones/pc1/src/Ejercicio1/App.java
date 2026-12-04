@@ -7,5 +7,9 @@ public class App {
         TopicoGeneral topicoGeneral = new TopicoGeneral();
         topicoGeneral.inyectar(40.0);
         topicoGeneral.trasladarMuestra("Hospital A", "Laboratorio B");
+
+
+
+
     }
 }

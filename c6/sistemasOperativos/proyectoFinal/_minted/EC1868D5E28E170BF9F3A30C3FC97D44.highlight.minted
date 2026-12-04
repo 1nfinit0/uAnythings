@@ -1,0 +1,6 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+touch\PYG{+w}{ }resumen\PYGZus{}clase.txt
+\PYG{n+nb}{echo}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}Resumen de comandos básicos\PYGZdq{}}\PYG{+w}{ }\PYGZgt{}\PYG{+w}{ }resumen\PYGZus{}clase.txt
+\PYG{n+nb}{echo}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}Práctica de navegación y permisos\PYGZdq{}}\PYG{+w}{ }\PYGZgt{}\PYGZgt{}\PYG{+w}{ }resumen\PYGZus{}clase.txt
+cat\PYG{+w}{ }resumen\PYGZus{}clase.txt
+\end{MintedVerbatim}

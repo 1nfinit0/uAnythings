@@ -1,0 +1,5 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+sudo\PYG{+w}{ }useradd\PYG{+w}{ }\PYGZhy{}m\PYG{+w}{ }estudiante1
+sudo\PYG{+w}{ }passwd\PYG{+w}{ }estudiante1
+tail\PYG{+w}{ }\PYGZhy{}n\PYG{+w}{ }\PYG{l+m}{1}\PYG{+w}{ }/etc/passwd
+\end{MintedVerbatim}

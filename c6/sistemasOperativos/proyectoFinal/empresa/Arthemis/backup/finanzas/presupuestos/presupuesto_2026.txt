@@ -1,0 +1,5 @@
+PRESUPUESTO 2026
+Desarrollo: S/ 5000
+Infraestructura: S/ 2000
+Soporte: S/ 1000
+Nota: Importes ficticios para pruebas.

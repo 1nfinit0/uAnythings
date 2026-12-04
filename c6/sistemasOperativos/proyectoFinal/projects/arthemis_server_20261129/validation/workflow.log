@@ -1,0 +1,299 @@
+
+=== 2026-11-30T00:46:59.981Z NOTE id=26ecb8070700 ===
+Project initialized: profile=default; path=/home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/projects/arthemis_server_20261129
+
+=== 2026-11-30T00:47:02.692Z PYTHON run=985a1f75a521 ===
+cwd: /home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal
+argv: ["/home/tobi/.local/share/micromamba/envs/ppt-master/bin/python", "/home/tobi/.agents/skills/ppt-master/scripts/project_manager.py", "import-sources", "/home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/projects/arthemis_server_20261129", "/home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/LHuatay.md", "/home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/LHuatay.conversion_profile.json", "/home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/LHuatay_files"]
+stdout:
+  [WARN] Image manifest item 0 has no safe bare filename: /home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/projects/arthemis_server_20261129/sources/LHuatay_files/image_manifest.json
+  [OK] Imported sources into: /home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/projects/arthemis_server_20261129
+=== 2026-11-30T00:47:03.309Z END run=985a1f75a521 elapsed_ms=617 output_lines=15 retained=2 omitted=13 ===
+
+=== 2026-11-30T00:47:08.487Z PYTHON run=6820eaf8bed3 ===
+cwd: /home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal
+argv: ["/home/tobi/.local/share/micromamba/envs/ppt-master/bin/python", "/home/tobi/.agents/skills/ppt-master/scripts/analyze_images.py", "/home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/projects/arthemis_server_20261129/images"]
+stdout:
+  [REPORT] Image analysis CSV: /home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/projects/arthemis_server_20261129/analysis/image_analysis.csv
+=== 2026-11-30T00:47:09.297Z END run=6820eaf8bed3 elapsed_ms=810 output_lines=80 retained=1 omitted=79 ===
+
+=== 2026-11-30T00:48:39.867Z PYTHON run=bb5e73057101 ===
+cwd: /home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal
+argv: ["/home/tobi/.local/share/micromamba/envs/ppt-master/bin/python", "/home/tobi/.agents/skills/ppt-master/scripts/project_manager.py", "validate", "/home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/projects/arthemis_server_20261129"]
+stdout:
+  [ERROR]
+    - design_spec.md schema: missing section 'layout_principles'
+    - design_spec.md schema: missing section 'icon_usage'
+    - design_spec.md schema: missing section 'image_resource_list'
+    - design_spec.md schema: missing section 'content_outline'
+  [WARN]
+  [ERROR] Project structure is invalid.
+=== 2026-11-30T00:48:40.534Z END run=bb5e73057101 elapsed_ms=667 output_lines=11 retained=7 omitted=4 ===
+
+=== 2026-11-30T00:49:12.639Z PYTHON run=ea332181ea0f ===
+cwd: /home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal
+argv: ["/home/tobi/.local/share/micromamba/envs/ppt-master/bin/python", "/home/tobi/.agents/skills/ppt-master/scripts/project_manager.py", "validate", "/home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/projects/arthemis_server_20261129"]
+stdout:
+  [WARN]
+  [OK] Project structure is valid, with warnings.
+=== 2026-11-30T00:49:13.331Z END run=ea332181ea0f elapsed_ms=691 output_lines=5 retained=2 omitted=3 ===
+
+=== 2026-11-30T00:52:24.518Z PYTHON run=b3b247d42088 ===
+cwd: /home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal
+argv: ["/home/tobi/.local/share/micromamba/envs/ppt-master/bin/python", "/home/tobi/.agents/skills/ppt-master/scripts/svg_quality_checker.py", "/home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/projects/arthemis_server_20261129", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [ERROR] P01.svg - Failed
+     viewBox: 0 0 1920 1080
+     [ERROR] Detected forbidden <style> element (use inline attributes instead)
+     [ERROR] Detected forbidden class attribute (use inline styles instead)
+     [ERROR] <text> uses unsupported text attribute 'class'; native PPTX export would ignore it
+     [ERROR] spec_lock typography-size recurrence: undeclared font-size 16 (111 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock.
+     [WARN] Noncanonical compact authoring: Embedded <style> blocks are not canonical authoring; write supported values on the element or a meaningful ancestor (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: class selectors are not canonical authoring; keep explicit standard SVG presentation attributes (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Recommendation: font-size value(s) 14px, 20px, 22px, 40px are converter-compatible; generated SVG should prefer unitless px values such as font-size="28". No change is required for export.
+     [WARN] Font stack exports non-PPT-safe typeface(s) to PPTX (latin=Inter): Inter, sans-serif
+     [WARN] 16 ungrouped top-level Slide-local element(s) in svg_output (<rect> #2, <text> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+     [WARN] page SVG is missing root data-pptx-page-role
+  [ERROR] P02.svg - Failed
+     viewBox: 0 0 1920 1080
+     [ERROR] Detected forbidden <style> element (use inline attributes instead)
+     [ERROR] Detected forbidden class attribute (use inline styles instead)
+     [ERROR] <text> uses unsupported text attribute 'class'; native PPTX export would ignore it
+     [ERROR] spec_lock typography-size recurrence: undeclared font-size 16 (111 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock.
+     [WARN] Noncanonical compact authoring: Embedded <style> blocks are not canonical authoring; write supported values on the element or a meaningful ancestor (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: class selectors are not canonical authoring; keep explicit standard SVG presentation attributes (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Recommendation: font-size value(s) 14px, 20px, 22px, 40px are converter-compatible; generated SVG should prefer unitless px values such as font-size="28". No change is required for export.
+     [WARN] 18 ungrouped top-level Slide-local element(s) in svg_output (<rect> #2, <text> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [ERROR] P03.svg - Failed
+     viewBox: 0 0 1920 1080
+     [ERROR] Detected forbidden <style> element (use inline attributes instead)
+     [ERROR] Detected forbidden class attribute (use inline styles instead)
+     [ERROR] <text> uses unsupported text attribute 'class'; native PPTX export would ignore it
+     [ERROR] spec_lock typography-size recurrence: undeclared font-size 16 (111 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock.
+     [WARN] Noncanonical compact authoring: Embedded <style> blocks are not canonical authoring; write supported values on the element or a meaningful ancestor (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: class selectors are not canonical authoring; keep explicit standard SVG presentation attributes (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Recommendation: font-size value(s) 14px, 20px, 22px, 40px are converter-compatible; generated SVG should prefer unitless px values such as font-size="28". No change is required for export.
+  [ERROR] P04.svg - Failed
+     viewBox: 0 0 1920 1080
+     [ERROR] Detected forbidden <style> element (use inline attributes instead)
+     [ERROR] Detected forbidden class attribute (use inline styles instead)
+     [ERROR] <text> uses unsupported text attribute 'class'; native PPTX export would ignore it
+     [ERROR] spec_lock typography-size recurrence: undeclared font-size 16 (111 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock.
+     [WARN] Noncanonical compact authoring: Embedded <style> blocks are not canonical authoring; write supported values on the element or a meaningful ancestor (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: class selectors are not canonical authoring; keep explicit standard SVG presentation attributes (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Recommendation: font-size value(s) 14px, 20px, 22px, 40px are converter-compatible; generated SVG should prefer unitless px values such as font-size="28". No change is required for export.
+  [ERROR] P05.svg - Failed
+     viewBox: 0 0 1920 1080
+     [ERROR] Detected forbidden <style> element (use inline attributes instead)
+     [ERROR] Detected forbidden class attribute (use inline styles instead)
+     [ERROR] <text> uses unsupported text attribute 'class'; native PPTX export would ignore it
+     [ERROR] spec_lock typography-size recurrence: undeclared font-size 16 (111 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock.
+     [WARN] Noncanonical compact authoring: Embedded <style> blocks are not canonical authoring; write supported values on the element or a meaningful ancestor (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: class selectors are not canonical authoring; keep explicit standard SVG presentation attributes (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Recommendation: font-size value(s) 14px, 20px, 22px, 40px are converter-compatible; generated SVG should prefer unitless px values such as font-size="28". No change is required for export.
+  [ERROR] P06.svg - Failed
+     viewBox: 0 0 1920 1080
+     [ERROR] Detected forbidden <style> element (use inline attributes instead)
+     [ERROR] Detected forbidden class attribute (use inline styles instead)
+     [ERROR] <text> uses unsupported text attribute 'class'; native PPTX export would ignore it
+     [ERROR] spec_lock typography-size recurrence: undeclared font-size 16 (111 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock.
+     [WARN] Noncanonical compact authoring: Embedded <style> blocks are not canonical authoring; write supported values on the element or a meaningful ancestor (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: class selectors are not canonical authoring; keep explicit standard SVG presentation attributes (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Recommendation: font-size value(s) 14px, 20px, 22px, 40px are converter-compatible; generated SVG should prefer unitless px values such as font-size="28". No change is required for export.
+  [ERROR] P07.svg - Failed
+     viewBox: 0 0 1920 1080
+     [ERROR] Detected forbidden <style> element (use inline attributes instead)
+     [ERROR] Detected forbidden class attribute (use inline styles instead)
+     [ERROR] <text> uses unsupported text attribute 'class'; native PPTX export would ignore it
+     [ERROR] <text> uses unsupported text attribute 'width'; native PPTX export would ignore it
+     [ERROR] spec_lock typography-size recurrence: undeclared font-size 16 (111 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock.
+     [WARN] Noncanonical compact authoring: Embedded <style> blocks are not canonical authoring; write supported values on the element or a meaningful ancestor (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: class selectors are not canonical authoring; keep explicit standard SVG presentation attributes (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Recommendation: font-size value(s) 14px, 20px, 22px, 40px are converter-compatible; generated SVG should prefer unitless px values such as font-size="28". No change is required for export.
+  [ERROR] P08.svg - Failed
+     viewBox: 0 0 1920 1080
+     [ERROR] Detected forbidden <style> element (use inline attributes instead)
+     [ERROR] Detected forbidden class attribute (use inline styles instead)
+     [ERROR] <text> uses unsupported text attribute 'class'; native PPTX export would ignore it
+     [ERROR] spec_lock typography-size recurrence: undeclared font-size 16 (111 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock.
+     [WARN] Noncanonical compact authoring: Embedded <style> blocks are not canonical authoring; write supported values on the element or a meaningful ancestor (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: class selectors are not canonical authoring; keep explicit standard SVG presentation attributes (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Recommendation: font-size value(s) 14px, 20px, 22px, 40px are converter-compatible; generated SVG should prefer unitless px values such as font-size="28". No change is required for export.
+  [ERROR] P09.svg - Failed
+     viewBox: 0 0 1920 1080
+     [ERROR] Detected forbidden <style> element (use inline attributes instead)
+     [ERROR] Detected forbidden class attribute (use inline styles instead)
+     [ERROR] <text> uses unsupported text attribute 'class'; native PPTX export would ignore it
+     [ERROR] spec_lock typography-size recurrence: undeclared font-size 16 (111 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock.
+     [WARN] Noncanonical compact authoring: Embedded <style> blocks are not canonical authoring; write supported values on the element or a meaningful ancestor (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: class selectors are not canonical authoring; keep explicit standard SVG presentation attributes (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Recommendation: font-size value(s) 14px, 20px, 22px, 40px are converter-compatible; generated SVG should prefer unitless px values such as font-size="28". No change is required for export.
+  [ERROR] P10.svg - Failed
+     viewBox: 0 0 1920 1080
+     [ERROR] Detected forbidden <style> element (use inline attributes instead)
+     [ERROR] Detected forbidden class attribute (use inline styles instead)
+     [ERROR] <text> uses unsupported text attribute 'class'; native PPTX export would ignore it
+     [ERROR] <text> uses unsupported text attribute 'width'; native PPTX export would ignore it
+     [ERROR] spec_lock typography-size recurrence: undeclared font-size 16 (111 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock.
+     [WARN] Noncanonical compact authoring: Embedded <style> blocks are not canonical authoring; write supported values on the element or a meaningful ancestor (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: class selectors are not canonical authoring; keep explicit standard SVG presentation attributes (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Recommendation: font-size value(s) 14px, 20px, 22px, 40px are converter-compatible; generated SVG should prefer unitless px values such as font-size="28". No change is required for export.
+  [ERROR] P11.svg - Failed
+     viewBox: 0 0 1920 1080
+     [ERROR] Detected forbidden <style> element (use inline attributes instead)
+     [ERROR] Detected forbidden class attribute (use inline styles instead)
+     [ERROR] <text> uses unsupported text attribute 'class'; native PPTX export would ignore it
+     [ERROR] <text> uses unsupported text attribute 'width'; native PPTX export would ignore it
+     [ERROR] spec_lock typography-size recurrence: undeclared font-size 16 (111 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock.
+     [WARN] Noncanonical compact authoring: Embedded <style> blocks are not canonical authoring; write supported values on the element or a meaningful ancestor (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: class selectors are not canonical authoring; keep explicit standard SVG presentation attributes (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Recommendation: font-size value(s) 14px, 20px, 22px, 40px are converter-compatible; generated SVG should prefer unitless px values such as font-size="28". No change is required for export.
+  [ERROR] P12.svg - Failed
+     viewBox: 0 0 1920 1080
+     [ERROR] Detected forbidden <style> element (use inline attributes instead)
+     [ERROR] Detected forbidden class attribute (use inline styles instead)
+     [ERROR] <text> uses unsupported text attribute 'class'; native PPTX export would ignore it
+     [ERROR] spec_lock typography-size recurrence: undeclared font-size 16 (111 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock.
+     [WARN] Noncanonical compact authoring: Embedded <style> blocks are not canonical authoring; write supported values on the element or a meaningful ancestor (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: class selectors are not canonical authoring; keep explicit standard SVG presentation attributes (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Recommendation: font-size value(s) 14px, 20px, 22px, 40px are converter-compatible; generated SVG should prefer unitless px values such as font-size="28". No change is required for export.
+  [ERROR] P13.svg - Failed
+     viewBox: 0 0 1920 1080
+     [ERROR] Detected forbidden <style> element (use inline attributes instead)
+     [ERROR] Detected forbidden class attribute (use inline styles instead)
+     [ERROR] <text> uses unsupported text attribute 'class'; native PPTX export would ignore it
+     [ERROR] spec_lock typography-size recurrence: undeclared font-size 16 (111 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock.
+     [WARN] Noncanonical compact authoring: Embedded <style> blocks are not canonical authoring; write supported values on the element or a meaningful ancestor (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: class selectors are not canonical authoring; keep explicit standard SVG presentation attributes (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Recommendation: font-size value(s) 14px, 20px, 22px, 40px are converter-compatible; generated SVG should prefer unitless px values such as font-size="28". No change is required for export.
+  [ERROR] P14.svg - Failed
+     viewBox: 0 0 1920 1080
+     [ERROR] Detected forbidden <style> element (use inline attributes instead)
+     [ERROR] Detected forbidden class attribute (use inline styles instead)
+     [ERROR] <text> uses unsupported text attribute 'class'; native PPTX export would ignore it
+     [ERROR] spec_lock typography-size recurrence: undeclared font-size 16 (111 occurrences) exceeds the sparse-display limit of 2 occurrences. Structural text must return to its declared role band; a genuinely recurring display treatment needs a justified named role in the Design Spec and spec_lock.
+     [WARN] Noncanonical compact authoring: Embedded <style> blocks are not canonical authoring; write supported values on the element or a meaningful ancestor (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: class selectors are not canonical authoring; keep explicit standard SVG presentation attributes (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Recommendation: font-size value(s) 14px, 20px, 22px, 40px are converter-compatible; generated SVG should prefer unitless px values such as font-size="28". No change is required for export.
+  [SUMMARY] Check Summary
+  Total files: 14
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 38 (100%)
+  Provenance categories:
+    blocking: 83         hard findings; gate also requires exit 0
+    introduced: 85       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 14 | text: 113 | images: 4 | icons: 0
+    Geometry: SVG elements 150 | native presets 0 | page-frame elements 0 | marker uses 0
+  [REPORT] JSON quality report exported: /home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/projects/arthemis_server_20261129/validation/svg_quality_report.json
+=== 2026-11-30T00:52:26.349Z END run=b3b247d42088 elapsed_ms=1831 output_lines=243 retained=161 omitted=82 ===
+
+=== 2026-11-30T00:54:01.609Z PYTHON run=f3cccd7f2b71 ===
+cwd: /home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal
+argv: ["/home/tobi/.local/share/micromamba/envs/ppt-master/bin/python", "/home/tobi/.agents/skills/ppt-master/scripts/svg_quality_checker.py", "/home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/projects/arthemis_server_20261129", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [WARN] P01.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (11 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): svg[1]:font-family None -> 'Arial, sans-serif'; text[4]:font-family 'Arial, sans-serif' -> None; text[5]:font-family 'Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] 16 ungrouped top-level Slide-local element(s) in svg_output (<rect> #2, <text> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 14
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 14 (100%)
+    [ERROR] With errors: 4 (28%)
+  Provenance categories:
+    blocking: 4          hard findings; gate also requires exit 0
+    introduced: 42       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 14 | text: 113 | images: 4 | icons: 0
+    Geometry: SVG elements 150 | native presets 0 | page-frame elements 0 | marker uses 0
+  [OK] spec_lock anchor comparison: no additional contextual colors/fonts or out-of-band font sizes
+  [REPORT] JSON quality report exported: /home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/projects/arthemis_server_20261129/validation/svg_quality_report.json
+=== 2026-11-30T00:54:03.255Z END run=f3cccd7f2b71 elapsed_ms=1646 output_lines=107 retained=19 omitted=88 ===
+
+=== 2026-11-30T00:55:22.177Z PYTHON run=723da1492988 ===
+cwd: /home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal
+argv: ["/home/tobi/.local/share/micromamba/envs/ppt-master/bin/python", "/home/tobi/.agents/skills/ppt-master/scripts/svg_quality_checker.py", "/home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/projects/arthemis_server_20261129", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [WARN] P01.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (11 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): svg[1]:font-family None -> 'Arial, sans-serif'; text[4]:font-family 'Arial, sans-serif' -> None; text[5]:font-family 'Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] 16 ungrouped top-level Slide-local element(s) in svg_output (<rect> #2, <text> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 14
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 14 (100%)
+    [ERROR] With errors: 4 (28%)
+  Provenance categories:
+    blocking: 4          hard findings; gate also requires exit 0
+    introduced: 42       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 14 | text: 113 | images: 4 | icons: 0
+    Geometry: SVG elements 150 | native presets 0 | page-frame elements 0 | marker uses 0
+  [OK] spec_lock anchor comparison: no additional contextual colors/fonts or out-of-band font sizes
+  [REPORT] JSON quality report exported: /home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/projects/arthemis_server_20261129/validation/svg_quality_report.json
+=== 2026-11-30T00:55:23.855Z END run=723da1492988 elapsed_ms=1678 output_lines=107 retained=19 omitted=88 ===
+
+=== 2026-11-30T00:58:52.968Z PYTHON run=4471b6d31ade ===
+cwd: /home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal
+argv: ["/home/tobi/.local/share/micromamba/envs/ppt-master/bin/python", "/home/tobi/.agents/skills/ppt-master/scripts/svg_quality_checker.py", "/home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/projects/arthemis_server_20261129", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [WARN] P01.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Visible text requires one direct root font-family default; semantic groups and text elements keep only real overrides (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (11 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): svg[1]:font-family None -> 'Arial, sans-serif'; text[4]:font-family 'Arial, sans-serif' -> None; text[5]:font-family 'Arial, sans-serif' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] 16 ungrouped top-level Slide-local element(s) in svg_output (<rect> #2, <text> #3, <text> #4, ...); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 14
+    [OK] Fully passed: 0 (0%)
+    [WARN] With warnings: 14 (100%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 42       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 14 | text: 113 | images: 4 | icons: 0
+    Geometry: SVG elements 150 | native presets 0 | page-frame elements 0 | marker uses 0
+  [OK] spec_lock anchor comparison: no additional contextual colors/fonts or out-of-band font sizes
+  [REPORT] JSON quality report exported: /home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/projects/arthemis_server_20261129/validation/svg_quality_report.json
+=== 2026-11-30T00:58:54.712Z END run=4471b6d31ade elapsed_ms=1743 output_lines=99 retained=19 omitted=80 ===
+
+=== 2026-11-30T00:59:19.082Z PYTHON run=aa46252dbc02 ===
+cwd: /home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal
+argv: ["/home/tobi/.local/share/micromamba/envs/ppt-master/bin/python", "/home/tobi/.agents/skills/ppt-master/scripts/finalize_svg.py", "/home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/projects/arthemis_server_20261129"]
+stdout:
+  [OK] Done!
+=== 2026-11-30T00:59:24.710Z END run=aa46252dbc02 elapsed_ms=5627 output_lines=12 retained=1 omitted=11 ===
+
+=== 2026-11-30T01:00:13.983Z PYTHON run=246f78383dd3 ===
+cwd: /home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal
+argv: ["/home/tobi/.local/share/micromamba/envs/ppt-master/bin/python", "/home/tobi/.agents/skills/ppt-master/scripts/svg_to_pptx.py", "/home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/projects/arthemis_server_20261129", "--no-notes"]
+stdout:
+  [Done] Saved: /home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/projects/arthemis_server_20261129/exports/arthemis_server_20261129_200015.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=14 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=42
+    [PPTX] /home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/projects/arthemis_server_20261129/exports/arthemis_server_20261129_200015.pptx
+    [REPORT] /home/tobi/Desktop/repos/uAnythings/c6/sistemasOperativos/proyectoFinal/projects/arthemis_server_20261129/validation/arthemis_server_20261129_200015.report.json
+=== 2026-11-30T01:00:15.995Z END run=246f78383dd3 elapsed_ms=2011 output_lines=51 retained=5 omitted=46 ===

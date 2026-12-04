@@ -1,0 +1,237 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{Abid2020}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=44d2a6595872a03c1192193ff6af9357}{%
+           family={Abid},
+           familyi={A\bibinitperiod},
+           given={Chaima},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9af917f0d03638db6302589ba2fcd862}{%
+           family={Alizadeh},
+           familyi={A\bibinitperiod},
+           given={Vahid},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=738909d537c45045f0e687825fe5c727}{%
+           family={Kessentini},
+           familyi={K\bibinitperiod},
+           given={Marouane},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c50da22cea59aeee0c29404bfa139307}{%
+           family={Nascimento\bibnamedelima Ferreira},
+           familyi={N\bibinitperiod\bibinitdelim F\bibinitperiod},
+           given={Thiago},
+           giveni={T\bibinitperiod},
+           givenun=0,
+           prefix={do},
+           prefixi={d\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=46f9f117e6f1078f5cdc5c462fba017e}{%
+           family={Dig},
+           familyi={D\bibinitperiod},
+           given={Danny},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{786d262fc6596c9fcd0687d40b6bc96d}
+      \strng{fullhash}{2b2c3c8d3f200a90ff66f810e9866268}
+      \strng{fullhashraw}{2b2c3c8d3f200a90ff66f810e9866268}
+      \strng{bibnamehash}{2b2c3c8d3f200a90ff66f810e9866268}
+      \strng{authorbibnamehash}{2b2c3c8d3f200a90ff66f810e9866268}
+      \strng{authornamehash}{786d262fc6596c9fcd0687d40b6bc96d}
+      \strng{authorfullhash}{2b2c3c8d3f200a90ff66f810e9866268}
+      \strng{authorfullhashraw}{2b2c3c8d3f200a90ff66f810e9866268}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Due to the growing complexity of software systems, there has been a dramatic increase and industry demand for tools and techniques on software refactoring in the last ten years, defined traditionally as a set of program transformations intended to improve the system design while preserving the behavior. Refactoring studies are expanded beyond code-level restructuring to be applied at different levels (architecture, model, requirements, etc.), adopted in many domains beyond the object-oriented paradigm (cloud computing, mobile, web, etc.), used in industrial settings and considered objectives beyond improving the design to include other non-functional requirements (e.g., improve performance, security, etc.). Thus, challenges to be addressed by refactoring work are, nowadays, beyond code transformation to include, but not limited to, scheduling the opportune time to carry refactoring, recommendations of specific refactoring activities, detection of refactoring opportunities, and testing the correctness of applied refactorings. Therefore, the refactoring research efforts are fragmented over several research communities, various domains, and objectives. To structure the field and existing research results, this paper provides a systematic literature review and analyzes the results of 3183 research papers on refactoring covering the last three decades to offer the most scalable and comprehensive literature review of existing refactoring research studies. Based on this survey, we created a taxonomy to classify the existing research, identified research trends, and highlighted gaps in the literature and avenues for further research.}
+      \field{month}{7}
+      \field{title}{30 Years of Software Refactoring Research:A Systematic Literature Review}
+      \field{year}{2020}
+    \endentry
+    \entry{Zakeri-Nasrabadi2024}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=a80d606bb0b884b7d58cde051b872ddc}{%
+           family={Zakeri-Nasrabadi},
+           familyi={Z\bibinithyphendelim N\bibinitperiod},
+           given={Morteza},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b4a3541fe00f21c07cc2ded6ee35ddd2}{%
+           family={Parsa},
+           familyi={P\bibinitperiod},
+           given={Saeed},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d291a3a4ba089ab28aff6ce4de495219}{%
+           family={Jafari},
+           familyi={J\bibinitperiod},
+           given={Sadegh},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier B.V.}%
+      }
+      \strng{namehash}{bc9da2250c2eb1cc1dc0e97b524b023a}
+      \strng{fullhash}{67d548cdc81aa74f7a4b2380c5484976}
+      \strng{fullhashraw}{67d548cdc81aa74f7a4b2380c5484976}
+      \strng{bibnamehash}{67d548cdc81aa74f7a4b2380c5484976}
+      \strng{authorbibnamehash}{67d548cdc81aa74f7a4b2380c5484976}
+      \strng{authornamehash}{bc9da2250c2eb1cc1dc0e97b524b023a}
+      \strng{authorfullhash}{67d548cdc81aa74f7a4b2380c5484976}
+      \strng{authorfullhashraw}{67d548cdc81aa74f7a4b2380c5484976}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Context: The quality of software systems is significantly influenced by design testability, an aspect often overlooked during the initial phases of software development. The implementation may deviate from its design, resulting in decreased testability at the integration and unit levels. Objective: The objective of this study is to automatically identify low-testable parts in object-orientated design and enhance them by refactoring to design patterns. The impact of various design metrics mainly coupling metrics on design testability is measured to select the most appropriate refactoring candidates. Method: The methodology involves creating a machine learning model for design testability prediction using a large dataset of Java classes, followed by developing an automated refactoring tool. The design classes are vectorized by ten design metrics and labeled with testability scores calculated from a mathematical model. The model computes testability based on code coverage and test suite size of classes that have already been tested via automatic tools. Conclusion: The proposed automated approach offers software developers the means to continuously evaluate and enhance design testability throughout the entire software development life cycle, mitigating the risk of testability issues stemming from design-to-implementation discrepancies.}
+      \field{issn}{09505849}
+      \field{journaltitle}{Information and Software Technology}
+      \field{month}{10}
+      \field{title}{Measuring and improving software testability at the design level}
+      \field{volume}{174}
+      \field{year}{2024}
+      \verb{doi}
+      \verb 10.1016/j.infsof.2024.107511
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{Abid2020}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=44d2a6595872a03c1192193ff6af9357}{%
+           family={Abid},
+           familyi={A\bibinitperiod},
+           given={Chaima},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9af917f0d03638db6302589ba2fcd862}{%
+           family={Alizadeh},
+           familyi={A\bibinitperiod},
+           given={Vahid},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=738909d537c45045f0e687825fe5c727}{%
+           family={Kessentini},
+           familyi={K\bibinitperiod},
+           given={Marouane},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c50da22cea59aeee0c29404bfa139307}{%
+           family={Nascimento\bibnamedelima Ferreira},
+           familyi={N\bibinitperiod\bibinitdelim F\bibinitperiod},
+           given={Thiago},
+           giveni={T\bibinitperiod},
+           givenun=0,
+           prefix={do},
+           prefixi={d\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=46f9f117e6f1078f5cdc5c462fba017e}{%
+           family={Dig},
+           familyi={D\bibinitperiod},
+           given={Danny},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{786d262fc6596c9fcd0687d40b6bc96d}
+      \strng{fullhash}{2b2c3c8d3f200a90ff66f810e9866268}
+      \strng{fullhashraw}{2b2c3c8d3f200a90ff66f810e9866268}
+      \strng{bibnamehash}{2b2c3c8d3f200a90ff66f810e9866268}
+      \strng{authorbibnamehash}{2b2c3c8d3f200a90ff66f810e9866268}
+      \strng{authornamehash}{786d262fc6596c9fcd0687d40b6bc96d}
+      \strng{authorfullhash}{2b2c3c8d3f200a90ff66f810e9866268}
+      \strng{authorfullhashraw}{2b2c3c8d3f200a90ff66f810e9866268}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Due to the growing complexity of software systems, there has been a dramatic increase and industry demand for tools and techniques on software refactoring in the last ten years, defined traditionally as a set of program transformations intended to improve the system design while preserving the behavior. Refactoring studies are expanded beyond code-level restructuring to be applied at different levels (architecture, model, requirements, etc.), adopted in many domains beyond the object-oriented paradigm (cloud computing, mobile, web, etc.), used in industrial settings and considered objectives beyond improving the design to include other non-functional requirements (e.g., improve performance, security, etc.). Thus, challenges to be addressed by refactoring work are, nowadays, beyond code transformation to include, but not limited to, scheduling the opportune time to carry refactoring, recommendations of specific refactoring activities, detection of refactoring opportunities, and testing the correctness of applied refactorings. Therefore, the refactoring research efforts are fragmented over several research communities, various domains, and objectives. To structure the field and existing research results, this paper provides a systematic literature review and analyzes the results of 3183 research papers on refactoring covering the last three decades to offer the most scalable and comprehensive literature review of existing refactoring research studies. Based on this survey, we created a taxonomy to classify the existing research, identified research trends, and highlighted gaps in the literature and avenues for further research.}
+      \field{month}{7}
+      \field{title}{30 Years of Software Refactoring Research:A Systematic Literature Review}
+      \field{year}{2020}
+    \endentry
+    \entry{Zakeri-Nasrabadi2024}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=a80d606bb0b884b7d58cde051b872ddc}{%
+           family={Zakeri-Nasrabadi},
+           familyi={Z\bibinithyphendelim N\bibinitperiod},
+           given={Morteza},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b4a3541fe00f21c07cc2ded6ee35ddd2}{%
+           family={Parsa},
+           familyi={P\bibinitperiod},
+           given={Saeed},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d291a3a4ba089ab28aff6ce4de495219}{%
+           family={Jafari},
+           familyi={J\bibinitperiod},
+           given={Sadegh},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier B.V.}%
+      }
+      \strng{namehash}{bc9da2250c2eb1cc1dc0e97b524b023a}
+      \strng{fullhash}{67d548cdc81aa74f7a4b2380c5484976}
+      \strng{fullhashraw}{67d548cdc81aa74f7a4b2380c5484976}
+      \strng{bibnamehash}{67d548cdc81aa74f7a4b2380c5484976}
+      \strng{authorbibnamehash}{67d548cdc81aa74f7a4b2380c5484976}
+      \strng{authornamehash}{bc9da2250c2eb1cc1dc0e97b524b023a}
+      \strng{authorfullhash}{67d548cdc81aa74f7a4b2380c5484976}
+      \strng{authorfullhashraw}{67d548cdc81aa74f7a4b2380c5484976}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Context: The quality of software systems is significantly influenced by design testability, an aspect often overlooked during the initial phases of software development. The implementation may deviate from its design, resulting in decreased testability at the integration and unit levels. Objective: The objective of this study is to automatically identify low-testable parts in object-orientated design and enhance them by refactoring to design patterns. The impact of various design metrics mainly coupling metrics on design testability is measured to select the most appropriate refactoring candidates. Method: The methodology involves creating a machine learning model for design testability prediction using a large dataset of Java classes, followed by developing an automated refactoring tool. The design classes are vectorized by ten design metrics and labeled with testability scores calculated from a mathematical model. The model computes testability based on code coverage and test suite size of classes that have already been tested via automatic tools. Conclusion: The proposed automated approach offers software developers the means to continuously evaluate and enhance design testability throughout the entire software development life cycle, mitigating the risk of testability issues stemming from design-to-implementation discrepancies.}
+      \field{issn}{09505849}
+      \field{journaltitle}{Information and Software Technology}
+      \field{month}{10}
+      \field{title}{Measuring and improving software testability at the design level}
+      \field{volume}{174}
+      \field{year}{2024}
+      \verb{doi}
+      \verb 10.1016/j.infsof.2024.107511
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

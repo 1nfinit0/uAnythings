@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" data-pptx-page-role="content">
+  <!-- Background -->
+  <rect width="1920" height="1080" fill="#F8FAFC"/>
+
+  <!-- Header Accent Bar -->
+  <rect x="80" y="60" width="8" height="64" fill="#2563EB" rx="4"/>
+
+  <!-- Header Text -->
+  <text x="108" y="95" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#0F172A">Verificación del Sistema Operativo</text>
+  <text x="108" y="125" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#64748B">Evidencia de instalación y diagnóstico mediante fastfetch</text>
+
+  <!-- Divider line -->
+  <line x1="80" y1="150" x2="1840" y2="150" stroke="#E2E8F0" stroke-width="2"/>
+
+  <rect x="80" y="240" width="950" height="110" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" rx="12"/>
+  <circle cx="120" cy="295" r="8" fill="#2563EB"/>
+  <text x="150" y="305" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#334155">Sistema Operativo verificado: NixOS 26.05 (Yarara).</text>
+
+  <rect x="80" y="380" width="950" height="110" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" rx="12"/>
+  <circle cx="120" cy="435" r="8" fill="#2563EB"/>
+  <text x="150" y="445" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#334155">Entorno listo para despliegue de servicios empresariales y control de recursos.</text>
+
+  <rect x="80" y="520" width="950" height="110" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" rx="12"/>
+  <circle cx="120" cy="575" r="8" fill="#2563EB"/>
+  <text x="150" y="585" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#334155">Kernel y arquitectura validados correctamente en el entorno de desarrollo.</text>
+
+  <rect x="1080" y="200" width="760" height="720" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" rx="12"/>
+  <image href="../images/fastfetch.png" data-pptx-image-key="fastfetch" x="1100" y="220" width="720" height="680" preserveAspectRatio="xMidYMid meet"/>
+
+  <!-- Footer -->
+  <text x="80" y="1030" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#64748B">Arthemis SAC — Proyecto Final de Sistemas Operativos (2026)</text>
+  <text x="1800" y="1030" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#64748B" text-anchor="end">P07</text>
+</svg>

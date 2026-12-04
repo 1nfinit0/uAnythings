@@ -1,0 +1,5 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+date
+hostname
+\PYG{n+nb}{pwd}
+\end{MintedVerbatim}

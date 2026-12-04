@@ -1,0 +1,5 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+mkdir\PYG{+w}{ }Carpeta\PYGZus{}Segura
+sudo\PYG{+w}{ }chown\PYG{+w}{ }estudiante1:proyecto\PYG{+w}{ }Carpeta\PYGZus{}Segura
+ls\PYG{+w}{ }\PYGZhy{}ld\PYG{+w}{ }Carpeta\PYGZus{}Segura
+\end{MintedVerbatim}

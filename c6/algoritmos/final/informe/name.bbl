@@ -1,0 +1,115 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{Yannakakis2018}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=cf368727b2920ced839da42cbd3e69a0}{%
+           family={Yannakakis},
+           familyi={Y\bibinitperiod},
+           given={Georgios\bibnamedelima N.},
+           giveni={G\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cbd110b21df9b90cd72ce148aa04de7f}{%
+           family={Togelius},
+           familyi={T\bibinitperiod},
+           given={Julian},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Springer International Publishing}%
+      }
+      \strng{namehash}{5066bbe41ac1e3f2fb13030c92091d34}
+      \strng{fullhash}{5066bbe41ac1e3f2fb13030c92091d34}
+      \strng{fullhashraw}{5066bbe41ac1e3f2fb13030c92091d34}
+      \strng{bibnamehash}{5066bbe41ac1e3f2fb13030c92091d34}
+      \strng{authorbibnamehash}{5066bbe41ac1e3f2fb13030c92091d34}
+      \strng{authornamehash}{5066bbe41ac1e3f2fb13030c92091d34}
+      \strng{authorfullhash}{5066bbe41ac1e3f2fb13030c92091d34}
+      \strng{authorfullhashraw}{5066bbe41ac1e3f2fb13030c92091d34}
+      \field{sortinit}{Y}
+      \field{sortinithash}{fd67ad5a9ef0f7456bdd9aab10fe1495}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{This is the first textbook dedicated to explaining how artificial intelligence (AI) techniques can be used in and for games. After introductory chapters that explain the background and key techniques in AI and games, the authors explain how to use AI to play games, to generate content for games and to model players. The book will be suitable for undergraduate and graduate courses in games, artificial intelligence, design, human-computer interaction, and computational intelligence, and also for self-study by industrial game developers and practitioners. The authors have developed a website (http://www.gameaibook.org) that complements the material covered in the book with up-to-date exercises, lecture slides and reading.}
+      \field{journaltitle}{Artificial Intelligence and Games}
+      \field{month}{2}
+      \field{title}{Artificial intelligence and games}
+      \field{year}{2018}
+      \field{pages}{1\bibrangedash 337}
+      \range{pages}{337}
+      \verb{doi}
+      \verb 10.1007/978-3-319-63519-4
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{Yannakakis2018}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=cf368727b2920ced839da42cbd3e69a0}{%
+           family={Yannakakis},
+           familyi={Y\bibinitperiod},
+           given={Georgios\bibnamedelima N.},
+           giveni={G\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cbd110b21df9b90cd72ce148aa04de7f}{%
+           family={Togelius},
+           familyi={T\bibinitperiod},
+           given={Julian},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Springer International Publishing}%
+      }
+      \strng{namehash}{5066bbe41ac1e3f2fb13030c92091d34}
+      \strng{fullhash}{5066bbe41ac1e3f2fb13030c92091d34}
+      \strng{fullhashraw}{5066bbe41ac1e3f2fb13030c92091d34}
+      \strng{bibnamehash}{5066bbe41ac1e3f2fb13030c92091d34}
+      \strng{authorbibnamehash}{5066bbe41ac1e3f2fb13030c92091d34}
+      \strng{authornamehash}{5066bbe41ac1e3f2fb13030c92091d34}
+      \strng{authorfullhash}{5066bbe41ac1e3f2fb13030c92091d34}
+      \strng{authorfullhashraw}{5066bbe41ac1e3f2fb13030c92091d34}
+      \field{sortinit}{Y}
+      \field{sortinithash}{fd67ad5a9ef0f7456bdd9aab10fe1495}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{This is the first textbook dedicated to explaining how artificial intelligence (AI) techniques can be used in and for games. After introductory chapters that explain the background and key techniques in AI and games, the authors explain how to use AI to play games, to generate content for games and to model players. The book will be suitable for undergraduate and graduate courses in games, artificial intelligence, design, human-computer interaction, and computational intelligence, and also for self-study by industrial game developers and practitioners. The authors have developed a website (http://www.gameaibook.org) that complements the material covered in the book with up-to-date exercises, lecture slides and reading.}
+      \field{journaltitle}{Artificial Intelligence and Games}
+      \field{month}{2}
+      \field{title}{Artificial intelligence and games}
+      \field{year}{2018}
+      \field{pages}{1\bibrangedash 337}
+      \range{pages}{337}
+      \verb{doi}
+      \verb 10.1007/978-3-319-63519-4
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

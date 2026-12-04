@@ -1,0 +1,6 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }vmstat
+\PYG{+w}{      }procs\PYG{+w}{ }\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}memory\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYG{+w}{ }\PYGZhy{}\PYGZhy{}\PYGZhy{}swap\PYGZhy{}\PYGZhy{}\PYG{+w}{ }\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}io\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYG{+w}{ }\PYGZhy{}system\PYGZhy{}\PYGZhy{}\PYG{+w}{ }\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}cpu\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}
+\PYG{+w}{       }r\PYG{+w}{  }b\PYG{+w}{   }swpd\PYG{+w}{   }free\PYG{+w}{   }buff\PYG{+w}{  }cache\PYG{+w}{   }si\PYG{+w}{   }so\PYG{+w}{    }bi\PYG{+w}{    }bo\PYG{+w}{   }\PYG{k}{in}\PYG{+w}{   }cs\PYG{+w}{ }us\PYG{+w}{ }sy\PYG{+w}{ }id\PYG{+w}{ }wa\PYG{+w}{ }st
+\PYG{+w}{       }\PYG{l+m}{1}\PYG{+w}{  }\PYG{l+m}{0}\PYG{+w}{      }\PYG{l+m}{0}\PYG{+w}{ }\PYG{l+m}{123456}\PYG{+w}{ }\PYG{l+m}{123456}\PYG{+w}{ }\PYG{l+m}{123456}\PYG{+w}{    }\PYG{l+m}{0}\PYG{+w}{    }\PYG{l+m}{0}\PYG{+w}{     }\PYG{l+m}{1}\PYG{+w}{     }\PYG{l+m}{1}\PYG{+w}{    }\PYG{l+m}{1}\PYG{+w}{    }\PYG{l+m}{1}\PYG{+w}{  }\PYG{l+m}{0}\PYG{+w}{  }\PYG{l+m}{0}\PYG{+w}{ }\PYG{l+m}{100}\PYG{+w}{  }\PYG{l+m}{0}\PYG{+w}{  }\PYG{l+m}{0}
+\end{MintedVerbatim}

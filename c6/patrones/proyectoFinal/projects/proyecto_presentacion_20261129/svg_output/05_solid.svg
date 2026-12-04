@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-page-role="content">
+  <rect width="1280" height="720" fill="#F8FAFC"/>
+  <rect x="80" y="60" width="1120" height="80" rx="8" fill="#1E293B"/>
+  <text x="120" y="112" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="32" font-weight="bold">4. Aplicación de Principios SOLID</text>
+
+  <rect x="80" y="180" width="350" height="220" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="110" y="225" fill="#0F172A" font-family="Arial, sans-serif" font-size="20" font-weight="bold">Single Responsibility (SRP)</text>
+  <text x="110" y="265" fill="#334155" font-family="Arial, sans-serif" font-size="15">
+    <tspan x="110" dy="0">Cada clase tiene una única</tspan>
+    <tspan x="110" dy="22">responsabilidad (ej. cálculo de</tspan>
+    <tspan x="110" dy="22">impuestos separado de la lógica</tspan>
+    <tspan x="110" dy="22">de empleado).</tspan>
+  </text>
+
+  <rect x="465" y="180" width="350" height="220" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="495" y="225" fill="#0F172A" font-family="Arial, sans-serif" font-size="20" font-weight="bold">Open/Closed (OCP)</text>
+  <text x="495" y="265" fill="#334155" font-family="Arial, sans-serif" font-size="15">
+    <tspan x="495" dy="0">Abierto a extensión, cerrado</tspan>
+    <tspan x="495" dy="22">a modificación. Nuevos tipos de</tspan>
+    <tspan x="495" dy="22">pago se añaden creando nuevas</tspan>
+    <tspan x="495" dy="22">clases Strategy.</tspan>
+  </text>
+
+  <rect x="850" y="180" width="350" height="220" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="880" y="225" fill="#0F172A" font-family="Arial, sans-serif" font-size="20" font-weight="bold">Liskov Substitution (LSP)</text>
+  <text x="880" y="265" fill="#334155" font-family="Arial, sans-serif" font-size="15">
+    <tspan x="880" dy="0">Las clases derivadas pueden</tspan>
+    <tspan x="880" dy="22">sustituir a sus clases base</tspan>
+    <tspan x="880" dy="22">sin alterar el correcto</tspan>
+    <tspan x="880" dy="22">funcionamiento del sistema.</tspan>
+  </text>
+
+  <rect x="270" y="430" width="350" height="220" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="300" y="475" fill="#0F172A" font-family="Arial, sans-serif" font-size="20" font-weight="bold">Interface Segregation (ISP)</text>
+  <text x="300" y="515" fill="#334155" font-family="Arial, sans-serif" font-size="15">
+    <tspan x="300" dy="0">Interfaces específicas y granulares</tspan>
+    <tspan x="300" dy="22">en lugar de interfaces gigantescas</tspan>
+    <tspan x="300" dy="22">que fuercen métodos no</tspan>
+    <tspan x="300" dy="22">utilizados.</tspan>
+  </text>
+
+  <rect x="655" y="430" width="350" height="220" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="685" y="475" fill="#0F172A" font-family="Arial, sans-serif" font-size="20" font-weight="bold">Dependency Inversion (DIP)</text>
+  <text x="685" y="515" fill="#334155" font-family="Arial, sans-serif" font-size="15">
+    <tspan x="685" dy="0">Módulos de alto nivel dependen</tspan>
+    <tspan x="685" dy="22">de abstracciones (interfaces)</tspan>
+    <tspan x="685" dy="22">y no de implementaciones</tspan>
+    <tspan x="685" dy="22">concretas.</tspan>
+  </text>
+</svg>

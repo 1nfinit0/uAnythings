@@ -1,0 +1,89 @@
+\vspace*{\fill}
+\section{\texorpdfstring{\centering INTRODUCCIÓN}{INTRODUCCIÓN}}
+
+  Los sistemas operativos son un componente fundamental en la infraestructura tecnológica de cualquier organización, ya que gestionan los recursos del hardware y proporcionan servicios esenciales para la ejecución de aplicaciones. En este contexto, Linux se ha consolidado como una opción preferida para servidores debido a su estabilidad, seguridad y flexibilidad. La implementación de un servidor Linux seguro es crucial para garantizar la protección de datos, la integridad del sistema y la continuidad operativa en entornos empresariales. Según \parencite{Shanbhag2025}, Linux lidera el despliegue de cargas de trabajo en servidores a nivel mundial con una participación del 82\%, y se espera que el gasto en infraestructura de servidores en Linux crezca a una tasa compuesta anual del 12\% para alcanzar los US\$192 mil millones para 2028. Esto resalta la importancia de comprender y aplicar prácticas de seguridad efectivas en la administración de servidores Linux, especialmente en un entorno empresarial donde la protección de la información es crítica.
+
+\vspace*{\fill}
+
+\newpage
+
+\subsection{Datos Generales}
+  \begin{table}[H]
+    \centering
+    \scriptsize
+    \setlength{\tabcolsep}{4pt}
+    \begin{tabular}{p{0.24\textwidth}p{0.46\textwidth}}
+      \hline
+      \textbf{Curso} & Sistemas Operativos \\
+
+      \textbf{Proyecto} & Administración y monitoreo de un servidor GNU/Linux \\
+
+      \textbf{Empresa} & Arthemis SAC\\
+
+      \textbf{Sistema Operativo} & NixOS \\
+
+      \textbf{Modalidad} & Proyecto Práctico \\
+
+      \textbf{Integrante} & Huatay Salcedo, Luis Elías \\
+
+      \textbf{Docente} & Ing. José Antonio Espinal Teves \\
+
+      \textbf{Año} & 2026 \\
+
+      \textbf{Contacto} & \url{support@arthemis.com} \\
+      \hline
+    \end{tabular}
+    \caption{Datos generales del proyecto.}
+  \end{table}
+\vspace{-1cm}
+\subsection{Resumen}
+
+  Este proyecto tiene como objetivo la implementación de un servidor Linux seguro para la administración de recursos, usuarios y archivos en la empresa Arthemis SAC. Se abordarán aspectos clave de la seguridad en servidores Linux, incluyendo la configuración de permisos, la gestión de usuarios y grupos, la protección de datos y la implementación de medidas preventivas contra amenazas cibernéticas. Además, se explorarán herramientas y técnicas para el monitoreo del servidor, asegurando su rendimiento óptimo y la detección temprana de posibles problemas. La implementación de este servidor seguro permitirá a Arthemis SAC mejorar su infraestructura tecnológica, garantizando la confidencialidad, integridad y disponibilidad de sus datos y servicios.
+
+\subsection*{\textbf{Palabras clave:}}
+  \textit{Servidor Linux, Seguridad, Administración de Recursos, Gestión de Usuarios, Protección de Datos, Monitoreo de Servidores.}
+
+\subsection{Problematización}
+
+  Según \parencite{Gonzlez-Rodrguez2024}, la gestión de procesos y recursos en servidores Linux es un desafío crítico para las organizaciones, ya que la falta de una administración centralizada puede llevar a problemas de seguridad y eficiencia. La empresa Arthemis SAC cuenta con aproximadamente 30 trabajadores distribuidos en las áreas de Administración, Sistemas y Ventas. Actualmente, los trabajadores almacenan archivos de forma independiente en distintas computadoras, memorias USB y servicios externos, lo que dificulta compartir información entre los miembros de cada área y aumenta el riesgo de pérdida o duplicidad de documentos. Además, la empresa no cuenta con una administración centralizada de usuarios, permisos y recursos informáticos, ni con un mecanismo adecuado para controlar qué trabajadores pueden acceder a determinados documentos. A esto se suma la ausencia de copias de seguridad periódicas de la información importante. Por esta razón, Arthemis SAC requiere implementar un servidor Linux centralizado que permita gestionar usuarios, grupos, archivos y permisos, además de supervisar los procesos y recursos utilizados por el sistema. El servidor también deberá implementar mecanismos básicos de seguridad y procedimientos para realizar copias de respaldo de la información empresarial.
+
+  \subsection{Problema General}
+  ¿Cómo implementar un servidor Linux que permita administrar de manera segura los usuarios, archivos, permisos, procesos y recursos informáticos de la empresa Arthemis SAC?
+
+  \begin{itemize}
+    \item ¿Cómo organizar los usuarios del servidor de acuerdo con las áreas de Administración, Sistemas y Ventas?
+    \item ¿Cómo controlar el acceso de los trabajadores a los archivos y directorios de cada área?
+    \item ¿Cómo monitorear los procesos, memoria, CPU y almacenamiento utilizados por el servidor?
+    \item ¿Cómo realizar copias de seguridad de la información empresarial?
+    \item ¿Cómo implementar mecanismos básicos de seguridad para reducir accesos no autorizados?
+    \item ¿Cómo verificar el correcto funcionamiento del servidor después de su implementación?
+  \end{itemize}
+
+\subsection{Objetivo General}
+
+Implementar un servidor Linux seguro que permita gestionar usuarios, grupos, archivos, permisos, procesos, recursos del sistema y copias de seguridad para la empresa Arthemis SAC, garantizando la protección de la información y la eficiencia en la administración de recursos informáticos.
+
+\subsection{Objetivos específicos}
+
+\begin{itemize}
+  \item Instalar y configurar Ubuntu Server como sistema operativo del servidor.
+  \item Crear usuarios y grupos correspondientes a las áreas de Administración, Sistemas y Ventas.
+  \item Configurar directorios y permisos de acceso según las responsabilidades de cada trabajador.
+  \item Implementar un servicio para compartir archivos dentro de la red empresarial.
+  \item Supervisar los procesos ejecutados en el servidor.
+  \item Monitorear el consumo de CPU, memoria RAM y almacenamiento.
+  \item Implementar copias de seguridad de los archivos importantes.
+  \item Configurar mecanismos básicos de seguridad mediante firewall y políticas de usuarios.
+  \item Comprobar el funcionamiento del servidor mediante diferentes pruebas.
+\end{itemize}
+
+
+
+\subsection{Justificación}
+
+  La implementación de un servidor Linux permitirá a Arthemis SAC mejorar la administración de sus recursos informáticos. Linux ofrece herramientas para gestionar usuarios, grupos, permisos, procesos, almacenamiento y servicios de red desde un único sistema. Mediante la implementación propuesta, cada trabajador tendrá una cuenta propia para ingresar al servidor y podrá acceder únicamente a los recursos correspondientes a su área. También será posible establecer carpetas compartidas para Administración, Sistemas y Ventas, reduciendo el riesgo de que información confidencial pueda ser visualizada o modificada por personas no autorizadas.
+
+  Para \parencite{Makka2026}, la seguridad en servidores Linux es un aspecto crítico que requiere atención constante, ya que las vulnerabilidades pueden ser explotadas por atacantes para comprometer la integridad y confidencialidad de los datos. La implementación de mecanismos de seguridad, como firewalls y políticas de usuarios, ayudará a proteger el servidor contra accesos no autorizados y posibles ataques cibernéticos.
+  
+  La implementación de copias de seguridad permitirá recuperar información importante ante fallas, eliminación accidental de archivos u otros incidentes. Finalmente, el monitoreo del servidor permitirá identificar problemas relacionados con el uso excesivo de memoria, CPU, almacenamiento o procesos.
+

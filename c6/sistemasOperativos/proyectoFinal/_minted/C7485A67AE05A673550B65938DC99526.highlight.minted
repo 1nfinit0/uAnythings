@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }lsblk
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }sudo\PYG{+w}{ }mkfs.ext4\PYG{+w}{ }/dev/sdb1
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }sudo\PYG{+w}{ }mount\PYG{+w}{ }/dev/sdb1\PYG{+w}{ }/mnt/datos
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }df\PYG{+w}{ }\PYGZhy{}h\PYG{+w}{ }/mnt/datos
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }sudo\PYG{+w}{ }umount\PYG{+w}{ }/mnt/datos
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }sudo\PYG{+w}{ }fsck\PYG{+w}{ }\PYGZhy{}n\PYG{+w}{ }/dev/sdb1
+\end{MintedVerbatim}

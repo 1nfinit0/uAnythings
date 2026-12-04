@@ -1,0 +1,5 @@
+PROYECTO ALPHA
+Objetivo: Desarrollar un sistema de gestion.
+Requisito 1: Inicio de sesion.
+Requisito 2: Gestion de usuarios.
+Requisito 3: Generacion de informes.

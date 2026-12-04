@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" data-pptx-page-role="content">
+  <!-- Background -->
+  <rect width="1920" height="1080" fill="#F8FAFC"/>
+
+  <!-- Header Accent Bar -->
+  <rect x="80" y="60" width="8" height="64" fill="#2563EB" rx="4"/>
+
+  <!-- Header Text -->
+  <text x="108" y="95" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#0F172A">Objetivos del Proyecto</text>
+  <text x="108" y="125" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#64748B">Metas orientadas a la optimización y seguridad de la infraestructura TI</text>
+
+  <!-- Divider line -->
+  <line x1="80" y1="150" x2="1840" y2="150" stroke="#E2E8F0" stroke-width="2"/>
+
+  <rect x="120" y="220" width="1680" height="100" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" rx="12"/>
+  <circle cx="160" cy="270" r="8" fill="#2563EB"/>
+  <text x="190" y="280" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#334155">Objetivo General: Implementar un servidor Linux seguro para la gestión integral de recursos, usuarios y respaldos en Arthemis SAC.</text>
+
+  <rect x="120" y="345" width="1680" height="100" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" rx="12"/>
+  <circle cx="160" cy="395" r="8" fill="#2563EB"/>
+  <text x="190" y="405" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#334155">Objetivos Específicos:</text>
+
+  <rect x="120" y="470" width="1680" height="100" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" rx="12"/>
+  <circle cx="160" cy="520" r="8" fill="#2563EB"/>
+  <text x="190" y="530" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#334155">  1. Instalar y configurar NixOS como sistema operativo base.</text>
+
+  <rect x="120" y="595" width="1680" height="100" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" rx="12"/>
+  <circle cx="160" cy="645" r="8" fill="#2563EB"/>
+  <text x="190" y="655" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#334155">  2. Crear usuarios y grupos corporativos por área.</text>
+
+  <rect x="120" y="720" width="1680" height="100" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" rx="12"/>
+  <circle cx="160" cy="770" r="8" fill="#2563EB"/>
+  <text x="190" y="780" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#334155">  3. Configurar permisos estrictos de acceso a archivos.</text>
+
+  <rect x="120" y="845" width="1680" height="100" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" rx="12"/>
+  <circle cx="160" cy="895" r="8" fill="#2563EB"/>
+  <text x="190" y="905" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#334155">  4. Establecer servicios de red, monitoreo y copias de seguridad.</text>
+
+  <!-- Footer -->
+  <text x="80" y="1030" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#64748B">Arthemis SAC — Proyecto Final de Sistemas Operativos (2026)</text>
+  <text x="1800" y="1030" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#64748B" text-anchor="end">P05</text>
+</svg>

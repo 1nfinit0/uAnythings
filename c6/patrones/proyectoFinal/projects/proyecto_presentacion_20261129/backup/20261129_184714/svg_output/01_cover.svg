@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-page-role="cover">
+  <rect width="1280" height="720" fill="#0F172A"/>
+  <text x="100" y="160" fill="#38BDF8" font-family="Arial, sans-serif" font-size="24" font-weight="600">UNIVERSIDAD TECNOLÓGICA DEL PERÚ</text>
+  <text x="100" y="210" fill="#94A3B8" font-family="Arial, sans-serif" font-size="20">Facultad de Ingeniería • Patrones de Diseño</text>
+  <text x="100" y="320" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="36" font-weight="bold">
+    <tspan x="100" dy="0">REFACTORIZACIÓN DE CÓDIGO EN UN</tspan>
+    <tspan x="100" dy="50">SISTEMA DE NÓMINAS APLICANDO</tspan>
+    <tspan x="100" dy="50">PATRONES DE DISEÑO Y PRINCIPIOS SOLID</tspan>
+  </text>
+  <text x="100" y="560" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="18">Autores: Huatay Salcedo, Luis (U71809640) | Pérez Izquierdo, Piero (U24222168)</text>
+  <text x="100" y="600" fill="#94A3B8" font-family="Arial, sans-serif" font-size="16">Docente: Miguel Ángel, Robledo Coveñas</text>
+</svg>

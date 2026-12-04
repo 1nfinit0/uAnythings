@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content">
+  <rect id="bgRect" width="1280" height="720" fill="#F8FAFC" data-pptx-role="background"/>
+  <rect id="headerRect" x="0" y="0" width="1280" height="130" fill="#0F172A" data-pptx-role="header"/>
+  
+  <g id="headerGroup" data-pptx-bounds="80 20 1120 90">
+    <text x="80" y="55" font-family="Arial" font-size="36" font-weight="bold" fill="#FFFFFF">The Core Problem</text>
+    <text x="80" y="95" font-family="Arial" font-size="18" fill="#38BDF8">Emergent Gameplay vs. Static Pathfinding</text>
+  </g>
+  
+  <g id="contentGroup" data-pptx-bounds="80 160 1120 520">
+    <g id="item_0" transform="translate(80, 220)">
+      <rect id="card_0" width="1120" height="80" rx="8" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+      <circle cx="30" cy="40" r="10" fill="#2563EB"/>
+      <text x="60" y="48" font-family="Arial" font-size="20" fill="#0F172A">In modern sandbox games, players modify environments (destroying walls, building bridges, digging).</text>
+    </g>
+    <g id="item_1" transform="translate(80, 315)">
+      <rect id="card_1" width="1120" height="80" rx="8" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+      <circle cx="30" cy="40" r="10" fill="#2563EB"/>
+      <text x="60" y="48" font-family="Arial" font-size="20" fill="#0F172A">Traditional pathfinders (A*, NavMesh) rely on pre-computed static geometry graphs.</text>
+    </g>
+    <g id="item_2" transform="translate(80, 410)">
+      <rect id="card_2" width="1120" height="80" rx="8" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+      <circle cx="30" cy="40" r="10" fill="#2563EB"/>
+      <text x="60" y="48" font-family="Arial" font-size="20" fill="#0F172A">When a player alters the world, recalculating global paths from scratch causes massive CPU spikes.</text>
+    </g>
+    <g id="item_3" transform="translate(80, 505)">
+      <rect id="card_3" width="1120" height="80" rx="8" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+      <circle cx="30" cy="40" r="10" fill="#2563EB"/>
+      <text x="60" y="48" font-family="Arial" font-size="20" fill="#0F172A">Result: NPCs get stuck, puzzle logic breaks, and player immersion is shattered.</text>
+    </g>
+  </g>
+</svg>

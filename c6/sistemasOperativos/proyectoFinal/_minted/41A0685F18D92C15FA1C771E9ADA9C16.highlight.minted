@@ -1,0 +1,6 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+ls
+ls\PYG{+w}{ }\PYGZhy{}l
+\PYG{n+nb}{cd}
+\PYG{n+nb}{pwd}
+\end{MintedVerbatim}

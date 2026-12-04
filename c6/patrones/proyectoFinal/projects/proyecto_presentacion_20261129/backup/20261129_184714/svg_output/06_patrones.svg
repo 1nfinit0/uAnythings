@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-page-role="content">
+  <rect width="1280" height="720" fill="#F8FAFC"/>
+  <rect x="80" y="60" width="1120" height="80" rx="8" fill="#1E293B"/>
+  <text x="120" y="112" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="32" font-weight="bold">5. Implementación de Patrones de Diseño</text>
+
+  <rect x="80" y="180" width="350" height="460" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="110" y="235" fill="#0F172A" font-family="Arial, sans-serif" font-size="22" font-weight="bold">Factory Method</text>
+  <text x="110" y="290" fill="#334155" font-family="Arial, sans-serif" font-size="16">
+    <tspan x="110" dy="0">• Encapsula la creación de</tspan>
+    <tspan x="110" dy="28">  instancias de empleados.</tspan>
+    <tspan x="110" dy="28">• Evita acoplamiento con</tspan>
+    <tspan x="110" dy="28">  constructores concretos.</tspan>
+    <tspan x="110" dy="28">• Facilita la extensión a</tspan>
+    <tspan x="110" dy="28">  nuevas modalidades.</tspan>
+  </text>
+
+  <rect x="465" y="180" width="350" height="460" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="495" y="235" fill="#0F172A" font-family="Arial, sans-serif" font-size="22" font-weight="bold">Adapter Pattern</text>
+  <text x="495" y="290" fill="#334155" font-family="Arial, sans-serif" font-size="16">
+    <tspan x="495" dy="0">• Integra pasarelas de pago</tspan>
+    <tspan x="495" dy="28">  y sistemas externos.</tspan>
+    <tspan x="495" dy="28">• Traduce interfaces</tspan>
+    <tspan x="495" dy="28">  incompatibles sin alterar</tspan>
+    <tspan x="495" dy="28">  el núcleo de nóminas.</tspan>
+  </text>
+
+  <rect x="850" y="180" width="350" height="460" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="880" y="235" fill="#0F172A" font-family="Arial, sans-serif" font-size="22" font-weight="bold">Strategy Pattern</text>
+  <text x="880" y="290" fill="#334155" font-family="Arial, sans-serif" font-size="16">
+    <tspan x="880" dy="0">• Reemplaza los bloques</tspan>
+    <tspan x="880" dy="28">  if-else de cálculo salarial.</tspan>
+    <tspan x="880" dy="28">• Permite intercambiar</tspan>
+    <tspan x="880" dy="28">  algoritmos en tiempo de</tspan>
+    <tspan x="880" dy="28">  ejecución de forma limpia.</tspan>
+  </text>
+</svg>

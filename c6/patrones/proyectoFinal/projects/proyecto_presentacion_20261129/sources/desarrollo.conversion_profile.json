@@ -1,0 +1,28 @@
+{
+  "schema": "ppt-master.source_to_md.profile.v1",
+  "converter": "doc_to_md.py",
+  "conversion_type": "tex",
+  "source": {
+    "path": "/home/tobi/Desktop/repos/uAnythings/c6/patrones/proyectoFinal/components/desarrollo/desarrollo.tex",
+    "name": "desarrollo.tex",
+    "suffix": ".tex",
+    "kind": "file",
+    "exists": true,
+    "size_bytes": 2827
+  },
+  "outputs": {
+    "markdown": "desarrollo.md",
+    "asset_dir": "",
+    "image_manifest": "",
+    "image_count": 0
+  },
+  "markdown": {
+    "line_count": 84,
+    "char_count": 5540,
+    "heading_count": 26,
+    "table_count": 0,
+    "image_ref_count": 0,
+    "link_count": 0
+  },
+  "warnings": []
+}

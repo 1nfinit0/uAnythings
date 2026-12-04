@@ -1,0 +1,19 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }fastfetch
+\PYG{+w}{      }OS:\PYG{+w}{ }NixOS\PYG{+w}{ }\PYG{l+m}{26}.05\PYG{+w}{ }\PYG{o}{(}Yarara\PYG{o}{)}
+\PYG{+w}{      }Kernel:\PYG{+w}{ }\PYG{l+m}{6}.5.11
+\PYG{+w}{      }Uptime:\PYG{+w}{ }1h\PYG{+w}{ }23m
+\PYG{+w}{      }Packages:\PYG{+w}{ }\PYG{l+m}{1234}\PYG{+w}{ }\PYG{o}{(}nix\PYG{o}{)}
+\PYG{+w}{      }Shell:\PYG{+w}{ }bash\PYG{+w}{ }\PYG{l+m}{5}.2.15
+\PYG{+w}{      }Resolution:\PYG{+w}{ }1920x1080
+\PYG{+w}{      }DE:\PYG{+w}{ }GNOME\PYG{+w}{ }\PYG{l+m}{44}.0
+\PYG{+w}{      }WM:\PYG{+w}{ }Mutter
+\PYG{+w}{      }WM\PYG{+w}{ }Theme:\PYG{+w}{ }Adwaita
+\PYG{+w}{      }Theme:\PYG{+w}{ }Adwaita\PYG{+w}{ }\PYG{o}{[}GTK2/3\PYG{o}{]}
+\PYG{+w}{      }Icons:\PYG{+w}{ }Adwaita\PYG{+w}{ }\PYG{o}{[}GTK2/3\PYG{o}{]}
+\PYG{+w}{      }Terminal:\PYG{+w}{ }gnome\PYGZhy{}terminal
+\PYG{+w}{      }CPU:\PYG{+w}{ }Intel\PYG{+w}{ }Core\PYG{+w}{ }i7\PYGZhy{}9700K\PYG{+w}{ }\PYG{o}{(}\PYG{l+m}{8}\PYG{o}{)}\PYG{+w}{ }@\PYG{+w}{ }\PYG{l+m}{4}.900GHz
+\PYG{+w}{      }GPU:\PYG{+w}{ }NVIDIA\PYG{+w}{ }GeForce\PYG{+w}{ }GTX\PYG{+w}{ }\PYG{l+m}{1080}\PYG{+w}{ }Ti
+\PYG{+w}{      }Memory:\PYG{+w}{ }16GB\PYG{+w}{ }/\PYG{+w}{ }32GB
+\PYG{+w}{      }Virtualization:\PYG{+w}{ }KVM
+\end{MintedVerbatim}

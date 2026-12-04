@@ -1,0 +1,100 @@
+{
+  "proyecto": {
+    "nombre": "Proyecto Final - Diseño de Patrones",
+    "objetivo": "Diseñar soluciones de software aplicando patrones de diseño, principios SOLID y programación orientada a objetos para resolver problemas mediante arquitecturas modulares y sostenibles."
+  },
+  "requisitos_obligatorios": {
+    "solid": {
+      "minimo_para_maxima_calificacion": 4,
+      "recomendado": 5,
+      "criterios": [
+        "Aplicar entre 4 y 5 principios SOLID.",
+        "Explicar la utilidad de cada principio.",
+        "Describir el problema que resuelve cada principio.",
+        "Demostrar cómo mejora la calidad del software.",
+        "Comparar la implementación anterior versus la implementación aplicando SOLID.",
+        "Mostrar evidencia en el código."
+      ]
+    },
+    "patrones": {
+      "creacionales": {
+        "cantidad_minima": 1,
+        "criterios": [
+          "Implementar al menos un patrón creacional.",
+          "Explicar su funcionamiento.",
+          "Presentar diagrama UML.",
+          "Mostrar evidencia en el código.",
+          "Explicar qué mejora aporta al proyecto."
+        ]
+      },
+      "estructurales": {
+        "cantidad_minima": 1,
+        "criterios": [
+          "Implementar al menos un patrón estructural.",
+          "Justificar su uso.",
+          "Mostrar evidencia en el código.",
+          "Explicar qué mejora aporta al proyecto."
+        ]
+      },
+      "comportamiento": {
+        "cantidad_minima": 1,
+        "criterios": [
+          "Implementar al menos un patrón de comportamiento.",
+          "Presentar diagrama UML.",
+          "Mostrar evidencia en el código.",
+          "Explicar qué problema resuelve."
+        ]
+      }
+    },
+    "presentacion": {
+      "criterios": [
+        "Explicar claramente el problema resuelto por cada patrón.",
+        "Demostrar dominio de los principios SOLID aplicados.",
+        "Presentar ejemplos claros.",
+        "Justificar las decisiones de diseño.",
+        "Mostrar relación entre el problema y la solución implementada."
+      ]
+    }
+  },
+  "evidencias_requeridas": [
+    "Código fuente con aplicación de principios SOLID.",
+    "Código fuente con al menos un patrón creacional.",
+    "Código fuente con al menos un patrón estructural.",
+    "Código fuente con al menos un patrón de comportamiento.",
+    "Diagramas UML de los patrones que lo requieran.",
+    "Comparación entre implementación sin SOLID y con SOLID.",
+    "Explicación escrita o verbal de cada patrón y principio aplicado."
+  ],
+  "criterios_de_evaluacion": {
+    "aplicacion_principios_solid": {
+      "puntaje_maximo": 7
+    },
+    "patrones_creacionales": {
+      "puntaje_maximo": 3
+    },
+    "patrones_estructurales": {
+      "puntaje_maximo": 3
+    },
+    "patrones_de_comportamiento": {
+      "puntaje_maximo": 3
+    },
+    "presentacion_y_explicacion": {
+      "puntaje_maximo": 4
+    }
+  },
+  "puntaje_total_maximo": 20,
+  "checklist_final": [
+    "Aplico al menos 4 principios SOLID.",
+    "Explico utilidad y beneficios de cada principio SOLID.",
+    "Muestro evidencia en código de cada principio.",
+    "Incluyo un patrón creacional implementado.",
+    "Incluyo un patrón estructural implementado.",
+    "Incluyo un patrón de comportamiento implementado.",
+    "Presento UML para los patrones requeridos.",
+    "Justifico cada patrón seleccionado.",
+    "Explico el problema que resuelve cada patrón.",
+    "Muestro mejoras obtenidas gracias a los patrones.",
+    "Realizo comparación antes y después de aplicar SOLID.",
+    "Realizo una presentación clara y con ejemplos."
+  ]
+}

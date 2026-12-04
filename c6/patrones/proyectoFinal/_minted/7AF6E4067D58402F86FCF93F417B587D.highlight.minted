@@ -1,0 +1,21 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{+w}{  }\PYG{k+kd}{public}\PYG{+w}{ }\PYG{k+kt}{double}\PYG{+w}{ }\PYG{n+nf}{calculateGrossSalary}\PYG{p}{(}\PYG{n}{Employee}\PYG{+w}{ }\PYG{n}{employee}\PYG{p}{)}\PYG{+w}{ }\PYG{p}{\PYGZob{}}
+\PYG{+w}{  }\PYG{c+c1}{// DEFICIENCIA OCP + STRATEGY:}
+\PYG{+w}{  }\PYG{c+c1}{//}
+\PYG{+w}{  }\PYG{c+c1}{// La clase conoce todos los tipos de trabajador}
+\PYG{+w}{  }\PYG{c+c1}{// y sus respectivos algoritmos de calculo.}
+\PYG{+w}{  }\PYG{c+c1}{//}
+\PYG{+w}{  }\PYG{c+c1}{// Si agregamos un trabajador por comision,}
+\PYG{+w}{  }\PYG{c+c1}{// tendremos que modificar este metodo.}
+\PYG{+w}{    }\PYG{k}{if}\PYG{+w}{ }\PYG{p}{(}\PYG{n}{employee}\PYG{p}{.}\PYG{n+na}{getType}\PYG{p}{().}\PYG{n+na}{equals}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}MONTHLY\PYGZdq{}}\PYG{p}{))}\PYG{+w}{ }\PYG{p}{\PYGZob{}}
+\PYG{+w}{      }\PYG{k}{return}\PYG{+w}{ }\PYG{n}{employee}\PYG{p}{.}\PYG{n+na}{getBaseSalary}\PYG{p}{();}
+\PYG{+w}{    }\PYG{p}{\PYGZcb{}}\PYG{+w}{ }\PYG{k}{else}\PYG{+w}{ }\PYG{k}{if}\PYG{+w}{ }\PYG{p}{(}\PYG{n}{employee}\PYG{p}{.}\PYG{n+na}{getType}\PYG{p}{().}\PYG{n+na}{equals}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}HOURLY\PYGZdq{}}\PYG{p}{))}\PYG{+w}{ }\PYG{p}{\PYGZob{}}
+\PYG{+w}{      }\PYG{k}{return}\PYG{+w}{ }\PYG{n}{employee}\PYG{p}{.}\PYG{n+na}{getHourlyRate}\PYG{p}{()}
+\PYG{+w}{           }\PYG{o}{*}\PYG{+w}{ }\PYG{n}{employee}\PYG{p}{.}\PYG{n+na}{getHoursWorked}\PYG{p}{();}
+\PYG{+w}{    }\PYG{p}{\PYGZcb{}}\PYG{+w}{ }\PYG{k}{else}\PYG{+w}{ }\PYG{p}{\PYGZob{}}
+\PYG{+w}{      }\PYG{k}{throw}\PYG{+w}{ }\PYG{k}{new}\PYG{+w}{ }\PYG{n}{IllegalArgumentException}\PYG{p}{(}
+\PYG{+w}{          }\PYG{l+s}{\PYGZdq{}Tipo de trabajador desconocido\PYGZdq{}}
+\PYG{+w}{      }\PYG{p}{);}
+\PYG{+w}{    }\PYG{p}{\PYGZcb{}}
+\PYG{+w}{  }\PYG{p}{\PYGZcb{}}
+\end{MintedVerbatim}

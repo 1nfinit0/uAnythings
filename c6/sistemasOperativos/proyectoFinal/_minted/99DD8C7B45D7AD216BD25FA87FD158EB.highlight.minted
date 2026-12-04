@@ -1,0 +1,4 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+mkdir\PYG{+w}{ }\PYGZhy{}p\PYG{+w}{ }Espacio\PYGZus{}Compartido/\PYG{o}{\PYGZob{}}Documentos,Multimedia,Respaldos\PYG{o}{\PYGZcb{}}
+ls\PYG{+w}{ }\PYGZhy{}R\PYG{+w}{ }Espacio\PYGZus{}Compartido
+\end{MintedVerbatim}

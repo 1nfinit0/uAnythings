@@ -1,0 +1,61 @@
+\section{Problemática}
+Se presenta el caso de un sistema de nóminas que ha sido desarrollado y mantenido durante varios años, acumulando una considerable deuda técnica. El código existente carece de una estructura clara y presenta un alto grado de acoplamiento entre las clases, lo que dificulta su mantenimiento y evolución. Además, la falta de aplicación de principios SOLID y patrones de diseño ha llevado a una
+disminución en la calidad del código, afectando la eficiencia y la legibilidad del sistema.
+
+\subsection{Definciencias del código original}
+Aquí se explica cada deficiencia de código original asociado a la refactorización.
+\subsection{Necesidad de la refactorización}
+\begin{figure}[H]
+  \centering
+  \begin{minipage}{0.8\linewidth}
+  \begin{minted}[frame=lines, linenos, breaklines, fontsize=\small]{java}
+  public double calculateGrossSalary(Employee employee) {
+  // DEFICIENCIA OCP + STRATEGY:
+  //
+  // La clase conoce todos los tipos de trabajador
+  // y sus respectivos algoritmos de calculo.
+  //
+  // Si agregamos un trabajador por comision,
+  // tendremos que modificar este metodo.
+    if (employee.getType().equals("MONTHLY")) {
+      return employee.getBaseSalary();
+    } else if (employee.getType().equals("HOURLY")) {
+      return employee.getHourlyRate()
+           * employee.getHoursWorked();
+    } else {
+      throw new IllegalArgumentException(
+          "Tipo de trabajador desconocido"
+      );
+    }
+  }
+  \end{minted}
+  \end{minipage}
+  \caption{\centering Ejemplo de código Java que muestra la lógica anterior a al aplicación de principios SOLID.}
+  \label{fig:codigo_modelo9}
+\end{figure}
+\section{Propuesta de Solución}
+Aquí se explica la propuesta de solución para refactorizar el código del sistema de nóminas, aplicando principios SOLID y patrones de diseño.
+\subsection{Objetivo puntual de cada refactorizaicón}
+\subsection{Funcionalidad del sistema que se refactoriza}
+\subsection{Arquitectura y organización de clases}
+\subsubsection{Diagrama UML original del sistema}
+\subsubsection{Diagrama UML refactorizado del sistema}
+\subsubsection{Diagramas UML de cada patrón}
+\section{Aplicaición de principios SOLID}
+Cada fragmento de código sin factorizar y refactorizado explicando la aplicación de cada principio.
+\subsection{Single Responsability Principle}
+\subsection{Open/clone Principle}
+\subsection{Liskov Substitution Principle}
+\subsection{Interface Segregation Principle}
+\subsection{Dependency Inversion Principle}
+\section{Implementación de los patrones de diseño}
+\subsection{Factory Method}
+\subsection{Adapter}
+\subsection{Strategy}
+\section{Implementación y Funcionamiento}
+\subsection{Descripción de la ejecución}
+\subsection{Resultados}
+\section{Comparación}
+\subsection{Modularidad y manteninbilidad}
+\section{Conclusiones}
+

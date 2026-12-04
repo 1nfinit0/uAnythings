@@ -1,0 +1,15 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }ps\PYG{+w}{ }aux
+\PYG{+w}{      }USER\PYG{+w}{       }PID\PYG{+w}{ }\PYGZpc{}CPU\PYG{+w}{ }\PYGZpc{}MEM\PYG{+w}{    }VSZ\PYG{+w}{   }RSS\PYG{+w}{ }TTY\PYG{+w}{      }STAT\PYG{+w}{ }START\PYG{+w}{   }TIME\PYG{+w}{ }COMMAND
+\PYG{+w}{      }tobi\PYG{+w}{     }\PYG{l+m}{12345}\PYG{+w}{  }\PYG{l+m}{0}.0\PYG{+w}{  }\PYG{l+m}{0}.1\PYG{+w}{  }\PYG{l+m}{123456}\PYG{+w}{  }\PYG{l+m}{1234}\PYG{+w}{ }pts/0\PYG{+w}{    }S+\PYG{+w}{   }\PYG{l+m}{13}:15\PYG{+w}{   }\PYG{l+m}{0}:00\PYG{+w}{ }bash
+\PYG{+w}{      }tobi\PYG{+w}{     }\PYG{l+m}{12346}\PYG{+w}{  }\PYG{l+m}{0}.0\PYG{+w}{  }\PYG{l+m}{0}.1\PYG{+w}{  }\PYG{l+m}{123456}\PYG{+w}{  }\PYG{l+m}{1234}\PYG{+w}{ }pts/0\PYG{+w}{    }S+\PYG{+w}{   }\PYG{l+m}{13}:15\PYG{+w}{   }\PYG{l+m}{0}:00\PYG{+w}{ }top
+\PYG{+w}{      }tobi\PYG{+w}{     }\PYG{l+m}{12347}\PYG{+w}{  }\PYG{l+m}{0}.0\PYG{+w}{  }\PYG{l+m}{0}.1\PYG{+w}{  }\PYG{l+m}{123456}\PYG{+w}{  }\PYG{l+m}{1234}\PYG{+w}{ }pts/0\PYG{+w}{    }S+\PYG{+w}{   }\PYG{l+m}{13}:15\PYG{+w}{   }\PYG{l+m}{0}:00\PYG{+w}{ }sleep\PYG{+w}{ }\PYG{l+m}{100}
+\PYG{+w}{    }nix@tobi:\PYGZti{}\PYGZdl{}\PYG{+w}{ }top\PYG{+w}{ }\PYGZhy{}b
+\PYG{+w}{      }top\PYG{+w}{ }\PYGZhy{}\PYG{+w}{ }\PYG{l+m}{13}:15:00\PYG{+w}{ }up\PYG{+w}{  }\PYG{l+m}{1}:23,\PYG{+w}{  }\PYG{l+m}{1}\PYG{+w}{ }user,\PYG{+w}{  }load\PYG{+w}{ }average:\PYG{+w}{ }\PYG{l+m}{0}.00,\PYG{+w}{ }\PYG{l+m}{0}.01,\PYG{+w}{ }\PYG{l+m}{0}.05
+\PYG{+w}{      }Tasks:\PYG{+w}{  }\PYG{l+m}{50}\PYG{+w}{ }total,\PYG{+w}{   }\PYG{l+m}{1}\PYG{+w}{ }running,\PYG{+w}{  }\PYG{l+m}{49}\PYG{+w}{ }sleeping,\PYG{+w}{   }\PYG{l+m}{0}\PYG{+w}{ }stopped,\PYG{+w}{   }\PYG{l+m}{0}\PYG{+w}{ }zombie
+\PYG{+w}{      }KiB\PYG{+w}{ }Mem\PYG{+w}{ }:\PYG{+w}{  }\PYG{l+m}{123456}\PYG{+w}{ }total
+\PYG{+w}{      }KiB\PYG{+w}{ }Swap:\PYG{+w}{  }\PYG{l+m}{123456}\PYG{+w}{ }total,\PYG{+w}{  }\PYG{l+m}{123456}\PYG{+w}{ }free,\PYG{+w}{  }\PYG{l+m}{123456}\PYG{+w}{ }used.\PYG{+w}{  }\PYG{l+m}{123456}\PYG{+w}{ }avail\PYG{+w}{ }Mem
+\PYG{+w}{      }PID\PYG{+w}{ }USER\PYG{+w}{      }PR\PYG{+w}{  }NI\PYG{+w}{  }VIRT\PYG{+w}{    }RES\PYG{+w}{    }SHR\PYG{+w}{ }S\PYG{+w}{  }\PYGZpc{}CPU\PYG{+w}{ }\PYGZpc{}MEM\PYG{+w}{     }TIME+\PYG{+w}{ }COMMAND
+\PYG{+w}{      }\PYG{l+m}{12345}\PYG{+w}{ }tobi\PYG{+w}{      }\PYG{l+m}{20}\PYG{+w}{   }\PYG{l+m}{0}\PYG{+w}{  }\PYG{l+m}{123456}\PYG{+w}{  }\PYG{l+m}{1234}\PYG{+w}{  }\PYG{l+m}{1234}\PYG{+w}{ }S\PYG{+w}{   }\PYG{l+m}{0}.0\PYG{+w}{  }\PYG{l+m}{0}.1\PYG{+w}{   }\PYG{l+m}{0}:00.00\PYG{+w}{ }bash
+\PYG{+w}{      }\PYG{l+m}{12346}\PYG{+w}{ }tobi\PYG{+w}{      }\PYG{l+m}{20}\PYG{+w}{   }\PYG{l+m}{0}\PYG{+w}{  }\PYG{l+m}{123456}\PYG{+w}{  }\PYG{l+m}{1234}\PYG{+w}{  }\PYG{l+m}{1234}\PYG{+w}{ }S\PYG{+w}{   }\PYG{l+m}{0}.0\PYG{+w}{  }\PYG{l+m}{0}.1\PYG{+w}{   }\PYG{l+m}{0}:00.00\PYG{+w}{ }top
+\end{MintedVerbatim}

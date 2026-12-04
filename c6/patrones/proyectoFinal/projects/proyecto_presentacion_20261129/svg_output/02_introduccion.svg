@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" data-pptx-page-role="content">
+  <rect width="1280" height="720" fill="#F8FAFC"/>
+  <rect x="80" y="60" width="1120" height="80" rx="8" fill="#1E293B"/>
+  <text x="120" y="112" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="32" font-weight="bold">1. Introducción y Fundamentos</text>
+  
+  <rect x="80" y="180" width="530" height="460" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="120" y="235" fill="#0F172A" font-family="Arial, sans-serif" font-size="24" font-weight="bold">Propósito de la Refactorización</text>
+  <text x="120" y="290" fill="#334155" font-family="Arial, sans-serif" font-size="18">
+    <tspan x="120" dy="0">• Mejorar la calidad, mantenibilidad y legibilidad</tspan>
+    <tspan x="120" dy="36">  del código sin alterar su comportamiento externo.</tspan>
+    <tspan x="120" dy="54">• Enfoque en sistemas heredados mediante</tspan>
+    <tspan x="120" dy="36">  Principios SOLID y Patrones de Diseño.</tspan>
+  </text>
+
+  <rect x="670" y="180" width="530" height="460" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="710" y="235" fill="#0F172A" font-family="Arial, sans-serif" font-size="24" font-weight="bold">Evidencia Científica</text>
+  <text x="710" y="290" fill="#334155" font-family="Arial, sans-serif" font-size="18">
+    <tspan x="710" dy="0">• Abid (2020): SOLID en sistemas con 20 años de</tspan>
+    <tspan x="710" dy="36">  deuda técnica reduce complejidad y acoplamiento.</tspan>
+    <tspan x="710" dy="54">• Zakeri-Nasrabadi (2024): Automatización y</tspan>
+    <tspan x="710" dy="36">  Factory Method mejoran la capacidad de prueba</tspan>
+    <tspan x="710" dy="36">  hasta en un 19.11%.</tspan>
+  </text>
+</svg>
